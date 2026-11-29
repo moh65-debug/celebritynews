@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "to7c3qmv0",
+        "title": "Indonesian Cinema’s Next Chapter Is Reaching the World ‘Without Losing Our Cultural Identity,’ Says JAFF Market Director Linda Gozali",
+        "excerpt": "Indonesia’s film industry has momentum at home. JAFF Market director Linda Gozali wants to help it travel. Gozali runs the industry market attached to the Jogja-Netpac Asian Film Festival (JAFF), now in its third edition. The 2024 launch tested whether Indone…",
+        "content": "<p>Indonesia’s film industry has momentum at home. JAFF Market director Linda Gozali wants to help it travel. Gozali runs the industry market attached to the Jogja-Netpac Asian Film Festival (JAFF), now in its third edition. The 2024 launch tested whether Indone…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://variety.com/wp-content/uploads/2026/11/Linda-Gozali.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://variety.com/2026/film/markets-festivals/indonesian-cinema-next-chapter-global-jaff-market-1236959893/"
+    },
+    {
+        "id": "85i6mxuyk",
+        "title": "Custom Health Engages Yorkville Ives & Co. as Capital Markets Advisor to Advance U.S. Capital Markets Strategy, and Amends YA II PN Promissory Note",
+        "excerpt": "Custom Health has engaged Yorkville Ives & Co., LLC (\"Yorkville Ives\"), a U.S.-based registered broker-dealer and member FINRA and SIPC, as financial advisor to support the Company's U.S. capital markets strategy.Kelowna, British Columbia--(Newsfile Corp. - N…",
+        "content": "<p>Custom Health has engaged Yorkville Ives & Co., LLC (\"Yorkville Ives\"), a U.S.-based registered broker-dealer and member FINRA and SIPC, as financial advisor to support the Company's U.S. capital markets strategy.Kelowna, British Columbia--(Newsfile Corp. - N…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://api.newsfilecorp.com/newsinfo/326277/531",
+        "date": "Nov 28, 2026",
+        "url": "https://www.cantechletter.com/newswires/custom-health-engages-yorkville-ives-co-as-capital-markets-advisor-to-advance-u-s-capital-markets-strategy-and-amends-ya-ii-pn-promissory-note/"
+    },
+    {
+        "id": "g8l384ef8",
+        "title": "China’s DeepSeek raises concerns over AI control, assessment finds",
+        "excerpt": "DeepSeek's AI shutdown resistance raises global regulatory concerns, potentially impacting international market access and US-China tech tensions.\nThe post China’s DeepSeek raises concerns over AI control, assessment finds appeared first on Crypto Briefing.",
+        "content": "<p>DeepSeek's AI shutdown resistance raises global regulatory concerns, potentially impacting international market access and US-China tech tensions.\nThe post China’s DeepSeek raises concerns over AI control, assessment finds appeared first on Crypto Briefing.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/28000513/library-china-s-deepseek-raises-concerns-over-ai-control-assessm-800x450.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://cryptobriefing.com/deepseek-v4-pro-ai-control-concerns/"
+    },
+    {
+        "id": "qsxr2f937",
+        "title": "The new agronomist at the counter: How AI is reshaping what rural India buys",
+        "excerpt": "AI-empowered rural retailers transform conversations into smarter, location-aware farming purchases, boosting productivity and farmer income in Bharat.",
+        "content": "<p>AI-empowered rural retailers transform conversations into smarter, location-aware farming purchases, boosting productivity and farmer income in Bharat.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/6z7snz/article71753629.ece/alternates/LANDSCAPE_1200/IMG_agriculture_and_AI_2_1_LAFHICUT.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/the-new-agronomist-at-the-counter-how-ai-is-reshaping-what-rural-india-buys/article71751962.ece"
+    },
+    {
+        "id": "859hnuiva",
+        "title": "They Always Start The Story In The Middle",
+        "excerpt": "Photo Credit:\n \n ChatGPTBy Kevin FinnCan you imagine what this country would be like, if we simply had a news media that reported things objectively?",
+        "content": "<p>Photo Credit:\n \n ChatGPTBy Kevin FinnCan you imagine what this country would be like, if we simply had a news media that reported things objectively?</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://images.americanthinker.com/oo/oogbtrhn2qmc9xttsmlk_1200.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://www.americanthinker.com/articles/2026/11/they-always-start-the-story-in-the-middle/"
+    },
+    {
+        "id": "9872c3kg7",
+        "title": "In 2025, Nvidia CEO warned everyone that not robots, but what may exactly take away their jobs; Elon Musk just publicly agreed with him",
+        "excerpt": "Elon Musk publicly endorsed Jensen Huang's warning regarding job displacement due to artificial intelligence. Huang emphasized that workers using AI may replace those who do not adapt to the technology. He also highlighted the opportunity for expanding the wo…",
+        "content": "<p>Elon Musk publicly endorsed Jensen Huang's warning regarding job displacement due to artificial intelligence. Huang emphasized that workers using AI may replace those who do not adapt to the technology. He also highlighted the opportunity for expanding the wo…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136238662/136238662.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/in-2025-nvidia-ceo-warned-everyone-that-not-robots-but-what-may-exactly-take-away-their-jobs-elon-musk-just-publicly-agreed-with-him/articleshow/136238639.cms"
+    },
+    {
+        "id": "9v4jch307",
+        "title": "Warframe: Tau Officially Confirmed For December 9 Release",
+        "excerpt": "Digital Extremes held its latest Devstream for both Warframe and Soulframe this afternoon, confirming that Warframe: Tau will be released on December 9. Essentially, they gave players the final pieces of info heading into the update about all the content on t…",
+        "content": "<p>Digital Extremes held its latest Devstream for both Warframe and Soulframe this afternoon, confirming that Warframe: Tau will be released on December 9. Essentially, they gave players the final pieces of info heading into the update about all the content on t…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://bleedingcool.com/wp-content/uploads/2026/10/Warframe-Tau-Screenshot-10-1200x675.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://bleedingcool.com/games/warframe-tau-officially-confirmed-for-december-9-release/"
+    },
+    {
+        "id": "40d98xzx8",
+        "title": "Books of the year 2026: Critics’ and authors’ favourite reads",
+        "excerpt": "From literary fiction to crime, history, biography, sport, music and children’s books, a selection of great recommendations for book lovers",
+        "content": "<p>From literary fiction to crime, history, biography, sport, music and children’s books, a selection of great recommendations for book lovers</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://www.irishtimes.com/resizer/v2/SUNUE2JXT5F5PHNZWWPGFYBBII.jpg?auth=d4fa2684c1a4672f806e0da12416bf9ef19e517955376cff5ec574e5fbfcce3a&smart=true&width=1600&height=900",
+        "date": "Nov 28, 2026",
+        "url": "https://www.irishtimes.com/culture/books/2026/11/28/books-of-the-year-2026-our-critics-and-authors-favourites/"
+    },
+    {
+        "id": "27qotrpua",
+        "title": "In 1974, farmers digging a well in China discovered 8,000 terracotta warriors: Why has Emperor Qin Shi Huang’s tomb been opened yet?",
+        "excerpt": "In 1974, Chinese farmers accidentally discovered the Terracotta Army while digging for a well near Xi'an. This remarkable finding revealed nearly 8,000 life-sized clay warriors, horses, and chariots, guarding the tomb of Qin Shi Huang. Though excavations have…",
+        "content": "<p>In 1974, Chinese farmers accidentally discovered the Terracotta Army while digging for a well near Xi'an. This remarkable finding revealed nearly 8,000 life-sized clay warriors, horses, and chariots, guarding the tomb of Qin Shi Huang. Though excavations have…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136237503/136237503.jpg",
+        "date": "Nov 28, 2026",
+        "url": "https://timesofindia.indiatimes.com/etimes/trending/in-1974-farmers-digging-a-well-in-china-discovered-8000-terracotta-warriors-why-has-emperor-qin-shi-huangs-tomb-been-opened-yet/articleshow/136237473.cms"
+    },
+    {
+        "id": "bs0tnn2uk",
+        "title": "Jennifer Lawrence wore over $22,000 in jewelry with this $59 T-shirt",
+        "excerpt": "The 100% cotton, classic crewneck short-sleeve tee is not overly fitted nor too relaxed, making it the Goldilocks of T-shirts. While it comes in a variety of hues, Lawrence's choice of the maroon shade is a limited-edition seasonal color we only found on the …",
+        "content": "<p>The 100% cotton, classic crewneck short-sleeve tee is not overly fitted nor too relaxed, making it the Goldilocks of T-shirts. While it comes in a variety of hues, Lawrence's choice of the maroon shade is a limited-edition seasonal color we only found on the …</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://pagesix.com/wp-content/uploads/sites/3/2026/11/150229390.jpg?quality=75&strip=all&w=1200",
+        "date": "Nov 28, 2026",
+        "url": "https://pagesix.com/2026/11/27/style/jennifer-lawrences-leset-margo-tee-is-on-sale-for-black-friday/"
+    },
+    {
         "id": "2ap7azukn",
         "title": "Whose company is it anyway? Gender, inheritance and entitlement at play.",
         "excerpt": "The legal notice issued by Dr. Lakshmi Venu to Mr. Venu Srinivasan has opened up a critical conversation about inheritance rights amidst media scrutiny. The family arrangement from March 2024 details asset distribution that questions the validity of current c…",
