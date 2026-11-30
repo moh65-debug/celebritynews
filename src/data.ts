@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "48174l3jz",
+        "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+        "excerpt": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+        "content": "<p>Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108560115-1795787470816-gettyimages-1178748290-f0268869.jpeg?v=1795787490&w=1200&h=675",
+        "date": "Nov 29, 2026",
+        "url": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html"
+    },
+    {
+        "id": "dwihgcy79",
+        "title": "AI climate models trained on deliberately unrealistic data: MIT method raises questions about reliability of climate projections for policy decisions",
+        "excerpt": "In a striking departure from conventional scientific methodology, researchers at the Massachusetts Institute of Technology have developed a technique that trains artificial intelligence climate models on deliberately fabricated, physically impossible scenario…",
+        "content": "<p>In a striking departure from conventional scientific methodology, researchers at the Massachusetts Institute of Technology have developed a technique that trains artificial intelligence climate models on deliberately fabricated, physically impossible scenario…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Puppet-Control-Manipulate-Activity-Arm-Assist-Attached.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-ai-climate-models-trained-on-deliberately-unrealistic-data.html"
+    },
+    {
+        "id": "wixowtpkk",
+        "title": "How a French Philosopher’s Warnings About Speed and Power Describe Today’s AI Race",
+        "excerpt": "With the race to build artificial intelligence systems smarter than any human has come a boom in “accidents.”\nThe post How a French Philosopher’s Warnings About Speed and Power Describe Today’s AI Race appeared first on The Good Men Project.",
+        "content": "<p>With the race to build artificial intelligence systems smarter than any human has come a boom in “accidents.”\nThe post How a French Philosopher’s Warnings About Speed and Power Describe Today’s AI Race appeared first on The Good Men Project.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://goodmenproject.com/wp-content/uploads/2026/11/hand-touching-humanoid-ai-robot.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://goodmenproject.com/featured-content/how-a-french-philosophers-warnings-about-speed-and-power-describe-todays-ai-race/"
+    },
+    {
+        "id": "2iagancyb",
+        "title": "ExxonMobil’s deepwater discovery in Angola: A testament to ongoing hydrocarbon exploration",
+        "excerpt": "Offshore oil and gas operations in the Gulf of Mexico release over double the official estimates of potent greenhouse gases, exposing regulatory corruption and the urgent need for independent studies to protect environmental and human health. ExxonMobil’s mas…",
+        "content": "<p>Offshore oil and gas operations in the Gulf of Mexico release over double the official estimates of potent greenhouse gases, exposing regulatory corruption and the urgent need for independent studies to protect environmental and human health. ExxonMobil’s mas…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/471087466-bohrturm-oelplattform-offshore-tanker1.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-exxonmobil-deepwater-discovery-angola-testament-hydrocarbon-exploration.html"
+    },
+    {
+        "id": "v85ruk36o",
+        "title": "Ohio hospital’s shift to AI monitoring sparks outrage, raises safety concerns",
+        "excerpt": "Mercy Health-Springfield Regional Medical Center is phasing out human telemetry monitor technicians, replacing them with AI-powered software that sends patient data directly to nurses. The decision ignited community outrage and renewed debate about patient sa…",
+        "content": "<p>Mercy Health-Springfield Regional Medical Center is phasing out human telemetry monitor technicians, replacing them with AI-powered software that sends patient data directly to nurses. The decision ignited community outrage and renewed debate about patient sa…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Radiology-Technician-Hospital-Machine.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-ohio-hospital-shift-ai-monitoring-sparks-outrage.html"
+    },
+    {
+        "id": "rpqt1fysr",
+        "title": "Russia-UAE Trade Surges 56% to Historic High, Signaling Strategic Shift in Global Commerce",
+        "excerpt": "As Western sanctions tighten around Russia, the country is forging deeper economic ties with unexpected partners. On Friday, Russian Foreign Minister Sergei Lavrov announced that trade between Russia and the United Arab Emirates (UAE) grew by 56% in 2023, rea…",
+        "content": "<p>As Western sanctions tighten around Russia, the country is forging deeper economic ties with unexpected partners. On Friday, Russian Foreign Minister Sergei Lavrov announced that trade between Russia and the United Arab Emirates (UAE) grew by 56% in 2023, rea…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/russian-diesel-sanctions-energy-trade-6580-f1eab9a8-original.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-russia-uae-trade-surges-to-historic-high.html"
+    },
+    {
+        "id": "lth1nd84j",
+        "title": "Ukraine Vows No War in Libya, As Sybiha Clarifies Targeted Actions Against Russian Assets in Benghazi",
+        "excerpt": "On Thursday, Nov. 26, Ukrainian Foreign Minister Andrii Sybiha engaged in a critical diplomatic exchange with Libya’s Acting Foreign Minister Al-Taher Salem Al-Baour, addressing recent tensions at the port of Benghazi. The call came amid growing speculation t…",
+        "content": "<p>On Thursday, Nov. 26, Ukrainian Foreign Minister Andrii Sybiha engaged in a critical diplomatic exchange with Libya’s Acting Foreign Minister Al-Taher Salem Al-Baour, addressing recent tensions at the port of Benghazi. The call came amid growing speculation t…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/Libya-Africa-Map.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-ukraine-no-war-libya-sybiha-clarifies-actions.html"
+    },
+    {
+        "id": "v3o5k26yp",
+        "title": "Trump’s tariff war escalates as China, EU and allies push back",
+        "excerpt": "The Trump administration’s tariffs are not a legitimate trade policy but a coordinated globalist attack designed to punish nations like China and India for maintaining independent foreign policies and refusing to bow to the control of transnational oligarchs …",
+        "content": "<p>The Trump administration’s tariffs are not a legitimate trade policy but a coordinated globalist attack designed to punish nations like China and India for maintaining independent foreign policies and refusing to bow to the control of transnational oligarchs …</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/11/2026-02-25-HR-Report-Trump-tariffs-V.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html"
+    },
+    {
+        "id": "a7o1fwp6b",
+        "title": "Indonesia highlights waqf as instrument for social development",
+        "excerpt": "Youth and Sports Minister Erick Thohir promoted the role of waqf, an Islamic endowment, in supporting social development while opening the 2026 Waqf Run ...",
+        "content": "<p>Youth and Sports Minister Erick Thohir promoted the role of waqf, an Islamic endowment, in supporting social development while opening the 2026 Waqf Run ...</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/11/29/20261129_055810.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://en.antaranews.com/news/446139/indonesia-highlights-waqf-as-instrument-for-social-development"
+    },
+    {
+        "id": "wosen76at",
+        "title": "Tamil films find recognition at IFFI",
+        "excerpt": "Having a film screened at a prestigious festival is one thing, but seeing it connect with audiences from different backgrounds is another.",
+        "content": "<p>Having a film screened at a prestigious festival is one thing, but seeing it connect with audiences from different backgrounds is another.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136260521/136260521.jpg",
+        "date": "Nov 29, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/tamil/movies/news/tamil-films-find-recognition-at-iffi/articleshow/136260450.cms"
+    },
+    {
         "id": "to7c3qmv0",
         "title": "Indonesian Cinema’s Next Chapter Is Reaching the World ‘Without Losing Our Cultural Identity,’ Says JAFF Market Director Linda Gozali",
         "excerpt": "Indonesia’s film industry has momentum at home. JAFF Market director Linda Gozali wants to help it travel. Gozali runs the industry market attached to the Jogja-Netpac Asian Film Festival (JAFF), now in its third edition. The 2024 launch tested whether Indone…",
