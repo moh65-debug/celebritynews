@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "c7p1j7cfv",
+        "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
+        "excerpt": "Apple today announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions.\n\n\n\n\n\nThe partnerships cover older reporting as well as breaking news, giving ‌Siri‌ more material to consult when …",
+        "content": "<p>Apple today announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions.\n\n\n\n\n\nThe partnerships cover older reporting as well as breaking news, giving ‌Siri‌ more material to consult when …</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://images.macrumors.com/t/TVDDTaQ4ZmnjCQloh1kHn5JkTus=/1600x0/article-new/2026/11/Siri-AI-Icon.jpeg",
+        "date": "Nov 30, 2026",
+        "url": "https://www.macrumors.com/2026/11/30/news-deals-to-improve-siri-ai/"
+    },
+    {
+        "id": "7tzx4dj3h",
+        "title": "Nvidia unveils NVHBM custom memory for AWS Trainium4 and Feynman GPUs",
+        "excerpt": "Nvidia's NVHBM could redefine AI chip efficiency, fostering tighter integration and innovation across cloud and GPU ecosystems.\nThe post Nvidia unveils NVHBM custom memory for AWS Trainium4 and Feynman GPUs appeared first on Crypto Briefing.",
+        "content": "<p>Nvidia's NVHBM could redefine AI chip efficiency, fostering tighter integration and innovation across cloud and GPU ecosystems.\nThe post Nvidia unveils NVHBM custom memory for AWS Trainium4 and Feynman GPUs appeared first on Crypto Briefing.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30090849/library-nvidia-unveils-nvhbm-custom-memory-for-aws-trainium4-and-800x450.jpg",
+        "date": "Nov 30, 2026",
+        "url": "https://cryptobriefing.com/nvidia-nvhbm-aws-trainium4-feynman/"
+    },
+    {
+        "id": "mljzqxyr8",
+        "title": "The ghost in the boycott machine",
+        "excerpt": "Amazon’s $7.5 billion deal for Israeli AI startup Decart proves the boycott movement is riding on Israeli rails. Opinion.",
+        "content": "<p>Amazon’s $7.5 billion deal for Israeli AI startup Decart proves the boycott movement is riding on Israeli rails. Opinion.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://2.a7.org/files/pictures/000/1231128.jpg",
+        "date": "Nov 30, 2026",
+        "url": "https://www.israelnationalnews.com/news/437473"
+    },
+    {
+        "id": "4shbgmogx",
+        "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
+        "excerpt": "On a rainy November morning, I find myself back in the New York area for yet another Amazon launch event. But instead of dropping me off at a Tribeca showroom, my Uber pulls up to a vast expanse of gray buildings. \"Is it a mall?\" the driver asks. \"No,\" I repl…",
+        "content": "<p>On a rainy November morning, I find myself back in the New York area for yet another Amazon launch event. But instead of dropping me off at a Tribeca showroom, my Uber pulls up to a vast expanse of gray buildings. \"Is it a mall?\" the driver asks. \"No,\" I repl…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268858_Eero_Robot_Wifi_Deployment_AKrales_0345.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "date": "Nov 30, 2026",
+        "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi"
+    },
+    {
+        "id": "d6itzxqne",
+        "title": "Micron vs Nvidia: Is the Memory Maker a Better Buy Than the AI Chip Giant?",
+        "excerpt": "The post Micron vs Nvidia: Is the Memory Maker a Better Buy Than the AI Chip Giant? appeared first on 24/7 Wall St..\nMicron Technology (NASDAQ:MU) or Nvidia (NASDAQ:NVDA): which one deserves a place in a retirement portfolio heading into December 2026? The tw…",
+        "content": "<p>The post Micron vs Nvidia: Is the Memory Maker a Better Buy Than the AI Chip Giant? appeared first on 24/7 Wall St..\nMicron Technology (NASDAQ:MU) or Nvidia (NASDAQ:NVDA): which one deserves a place in a retirement portfolio heading into December 2026? The tw…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.biztoc.com/b6a754500a4ab961_s.webp",
+        "date": "Nov 30, 2026",
+        "url": "https://biztoc.com/x/b6a754500a4ab961"
+    },
+    {
+        "id": "19iomo0tl",
+        "title": "Nvidia creates chief compliance officer role and begins evaluating candidates",
+        "excerpt": "Nvidia's new compliance role could enhance risk management, aligning governance with strategic needs amid complex global regulations.\nThe post Nvidia creates chief compliance officer role and begins evaluating candidates appeared first on Crypto Briefing.",
+        "content": "<p>Nvidia's new compliance role could enhance risk management, aligning governance with strategic needs amid complex global regulations.\nThe post Nvidia creates chief compliance officer role and begins evaluating candidates appeared first on Crypto Briefing.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.cryptobriefing.com/wp-content/uploads/2026/11/30090742/library-nvidia-creates-chief-compliance-officer-role-and-begins--800x450.jpg",
+        "date": "Nov 30, 2026",
+        "url": "https://cryptobriefing.com/nvidia-chief-compliance-officer-role/"
+    },
+    {
+        "id": "nnnghbuv1",
+        "title": "India’s GDP grows 7.9 pc in Q2; country remains ‘global bright spot,’ says PM Modi",
+        "excerpt": "Manufacturing, services drive growth; experts flag emerging concerns around inflation, agricultural performance and the sustainability of consumption momentum",
+        "content": "<p>Manufacturing, services drive growth; experts flag emerging concerns around inflation, agricultural performance and the sustainability of consumption momentum</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://thefederal.com/h-upload/2024/12/25/378561-gdpgrowth",
+        "date": "Nov 30, 2026",
+        "url": "https://thefederal.com/category/business/indias-gdp-grows-79-pc-in-q2-country-remains-global-bright-spot-says-pm-modi-264546"
+    },
+    {
+        "id": "z1mxua83u",
+        "title": "How rich is India?",
+        "excerpt": "How rich is India? The difficulty is deciding which numbers deserve to be called wealth. GDP is a flow; wealth is a stock.",
+        "content": "<p>How rich is India? The difficulty is deciding which numbers deserve to be called wealth. GDP is a flow; wealth is a stock.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136298637/136298637.jpg",
+        "date": "Nov 30, 2026",
+        "url": "https://timesofindia.indiatimes.com/toi-blogs/policy-prices/how-rich-is-india/articleshow/136298600.cms"
+    },
+    {
+        "id": "zs1swznwp",
+        "title": "Creative Destruction: 9/11, Enron, and American Bitcoin",
+        "excerpt": "“The process of transformation, even if it brings revolutionary change, is likely to be a long one, absent some catastrophic and catalyzing event — like a new Pearl Harbor.”— REBUILDING AMERICA’S DEFENSES: Strategy, Forces and Resources for a New Century by T…",
+        "content": "<p>“The process of transformation, even if it brings revolutionary change, is likely to be a long one, absent some catastrophic and catalyzing event — like a new Pearl Harbor.”— REBUILDING AMERICA’S DEFENSES: Strategy, Forces and Resources for a New Century by T…</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://activistpost.com/wp-content/uploads/2026/11/istockphoto-1332373834-612x612-1.jpg",
+        "date": "Nov 30, 2026",
+        "url": "https://activistpost.com/creative-destruction-9-11-enron-and-american-bitcoin/"
+    },
+    {
+        "id": "mmvpgr330",
+        "title": "Skeletal muscle relaxant activity of Tithonia diversifolia in mice and mechanistic insights from molecular docking studies",
+        "excerpt": "Background Musculoskeletal disorders are a leading cause of disability worldwide, and currently available muscle relaxants are associated with adverse effects such as sedation, dependence, and organ toxicity. Tithonia diversifolia is traditionally used for th…",
+        "content": "<p>Background Musculoskeletal disorders are a leading cause of disability worldwide, and currently available muscle relaxants are associated with adverse effects such as sedation, dependence, and organ toxicity. Tithonia diversifolia is traditionally used for th…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0363698.g007&size=inline",
+        "date": "Nov 30, 2026",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0363698"
+    },
+    {
         "id": "48174l3jz",
         "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
         "excerpt": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
