@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "yd1j81lq1",
+        "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+        "excerpt": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
+        "content": "<p>The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108182038-1754428092261-gettyimages-2227968862-raa-donaldtr250805_npHP0.jpeg?v=1754428127&w=1200&h=675",
+        "date": "Dec 1, 2026",
+        "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+    },
+    {
+        "id": "22qf28mb4",
+        "title": "Man accidentally records his own face while stealing Meta smart glasses in Canada; police release footage to identify suspect",
+        "excerpt": "A man in Canada allegedly walked into an eyewear store to steal a pair of Ray-Ban Meta smart glasses but ended up recording his own face using the device,",
+        "content": "<p>A man in Canada allegedly walked into an eyewear store to steal a pair of Ray-Ban Meta smart glasses but ended up recording his own face using the device,</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136347121/136347121.jpg",
+        "date": "Dec 1, 2026",
+        "url": "https://timesofindia.indiatimes.com/world/rest-of-world/man-accidentally-records-his-own-face-while-stealing-meta-smart-glasses-in-canada-police-release-footage-to-identify-suspect/articleshow/136347024.cms"
+    },
+    {
+        "id": "h8ut0tbl3",
+        "title": "Wish nonalcoholic beer was better? AI is here to help | CNN",
+        "excerpt": "As alcohol sales decline, nonalcoholic beers are gaining popularity with drinkers and nondrinkers alike. A lot of them don’t taste very good.",
+        "content": "<p>As alcohol sales decline, nonalcoholic beers are gaining popularity with drinkers and nondrinkers alike. A lot of them don’t taste very good.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://media.cnn.com/api/v1/images/stellar/prod/54021370.jpg?c=original",
+        "date": "Dec 1, 2026",
+        "url": "https://www.cnn.com/2026/12/01/health/ai-nonalcoholic-beer-wine-wellness"
+    },
+    {
+        "id": "2a6leomyx",
+        "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+        "excerpt": "There are clear national security concerns with Jensen Huang, which raise serious questions about the role Nvidia plays in the global AI industry and America’s economic security.",
+        "content": "<p>There are clear national security concerns with Jensen Huang, which raise serious questions about the role Nvidia plays in the global AI industry and America’s economic security.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images.theconversation.com/files/775405/original/file-20261201-62-b8ls8s.jpg?ixlib=rb-4.1.1&rect=0%2C71%2C1024%2C512&q=45&auto=format&w=1356&h=668&fit=crop",
+        "date": "Dec 1, 2026",
+        "url": "https://theconversation.com/how-export-controls-on-nvidia-chips-are-supposed-to-work-to-protect-us-national-security-297357"
+    },
+    {
+        "id": "n54t6c5cn",
+        "title": "29-Years-Owned, Modified 1975 BMW 2002 4-Speed",
+        "excerpt": "This 1975 BMW 2002 is finished in Inka Orange over a black interior and was acquired by the seller in 1997. It was refurbished in the 2000s with a bare-metal repaint along with installation of a replacement 2.0-liter M10 inline-four, which utilizes JE pistons…",
+        "content": "<p>This 1975 BMW 2002 is finished in Inka Orange over a black interior and was acquired by the seller in 1997. It was refurbished in the 2000s with a bare-metal repaint along with installation of a replacement 2.0-liter M10 inline-four, which utilizes JE pistons…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://bringatrailer.com/wp-content/uploads/2026/10/2002-11-scaled-copy-2026-11-17-wf3-0311acf68b9c8a0474bf3416c7c414d7.jpg",
+        "date": "Dec 1, 2026",
+        "url": "https://bringatrailer.com/listing/1975-bmw-2002-153/"
+    },
+    {
+        "id": "afpcryfcu",
+        "title": "Fantasy Football Kicker Rankings: Week 13 2026",
+        "excerpt": "Four field goals can turn a disappointing offensive performance into a fantasy success story. Houston demonstrated this against Baltimore, where Ka’imi Fairbairn was pivotal in transforming a frustrating regulation game into an overtime victory. Meanwhile, Ja…",
+        "content": "<p>Four field goals can turn a disappointing offensive performance into a fantasy success story. Houston demonstrated this against Baltimore, where Ka’imi Fairbairn was pivotal in transforming a frustrating regulation game into an overtime victory. Meanwhile, Ja…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/b0cc4e7deaedff56ba9558f0f5d3cd986008d3b7b08368e93eb886fd736eff28/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F2cc64f9fc072dc750243bb695a4a6b5a.jpg_up.jpg",
+        "date": "Dec 1, 2026",
+        "url": "https://clutchpoints.com/fantasy-sports/fantasy-football-kicker-rankings-week-13-2026"
+    },
+    {
+        "id": "mubwvu98e",
+        "title": "Why are some schools so strict on uniforms?",
+        "excerpt": "School uniforms have traditionally been viewed as promoting equity among students. But strict enforcement can exclude students, too.",
+        "content": "<p>School uniforms have traditionally been viewed as promoting equity among students. But strict enforcement can exclude students, too.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://images.theconversation.com/files/774651/original/file-20261126-62-duudco.jpg?ixlib=rb-4.1.1&rect=0%2C908%2C8640%2C4320&q=45&auto=format&w=1356&h=668&fit=crop",
+        "date": "Dec 1, 2026",
+        "url": "https://theconversation.com/why-are-some-schools-so-strict-on-uniforms-297531"
+    },
+    {
+        "id": "7rw1wbqin",
+        "title": "A New Height of Updo Was All the Rage at the 2026 Gotham Film Awards",
+        "excerpt": "Inde Navarrette, Zoe Saldaña, Sarah Pidgeon and Cara Delevingne wore mid-level hairdos to the 2026 Gotham Film Awards on Monday.",
+        "content": "<p>Inde Navarrette, Zoe Saldaña, Sarah Pidgeon and Cara Delevingne wore mid-level hairdos to the 2026 Gotham Film Awards on Monday.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://wwd.com/wp-content/uploads/2026/12/Untitled-Design-2.jpg",
+        "date": "Dec 1, 2026",
+        "url": "https://wwd.com/pop-culture/celebrity-news/mid-level-updo-hair-2026-gotham-film-awards-1239473326/"
+    },
+    {
+        "id": "nfnk17r2v",
+        "title": "Nigeria must raise $70bn locally to fund energy transition – FG",
+        "excerpt": "The FG says Nigeria must mobilise $70bn domestically by 2035 to meet its climate commitments, as it cannot rely solely on international funding.\n\nRead More: https://punchng.com/nigeria-must-raise-70bn-locally-to-fund-energy-transition-fg/",
+        "content": "<p>The FG says Nigeria must mobilise $70bn domestically by 2035 to meet its climate commitments, as it cannot rely solely on international funding.\n\nRead More: https://punchng.com/nigeria-must-raise-70bn-locally-to-fund-energy-transition-fg/</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/01200118/892322_1796151678-1200x630.webp",
+        "date": "Dec 1, 2026",
+        "url": "https://punchng.com/nigeria-must-raise-70bn-locally-to-fund-energy-transition-fg/"
+    },
+    {
+        "id": "1odero01x",
+        "title": "Randhawa breaks silence on ticket snub: ‘Your MLA is still here’",
+        "excerpt": "Kuljit Singh Randhawa breaks silence after AAP denies Derabassi ticket to field Sunny Ahluwalia; vows to stay active, urges supporters to back party.",
+        "content": "<p>Kuljit Singh Randhawa breaks silence after AAP denies Derabassi ticket to field Sunny Ahluwalia; vows to stay active, urges supporters to back party.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+        "date": "Dec 1, 2026",
+        "url": "https://timesofindia.indiatimes.com/city/chandigarh/randhawa-breaks-silence-on-ticket-snub-your-mla-is-still-here/articleshow/136346250.cms"
+    },
+    {
         "id": "c7p1j7cfv",
         "title": "Apple Announces News Publisher Deals to Improve Siri AI Answers",
         "excerpt": "Apple today announced commercial agreements with news publishers that will let Siri AI draw on their journalism when answering users' questions.\n\n\n\n\n\nThe partnerships cover older reporting as well as breaking news, giving ‌Siri‌ more material to consult when …",
