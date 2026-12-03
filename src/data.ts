@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "9gp328mdi",
+        "title": "Gretchen Carlson: We 'Might Get to an Impeachment' of Trump Over Nvidia",
+        "excerpt": "Former Fox News host Gretchen Carlson said Wednesday on CNN’s “The Lead” that the Nvidia controversy might lead to the impeachment of President Donald Trump. Anchor Jake Tapper said, “Republicans breaking with Trump quite strongly, and notably on the Nvidia\nT…",
+        "content": "<p>Former Fox News host Gretchen Carlson said Wednesday on CNN’s “The Lead” that the Nvidia controversy might lead to the impeachment of President Donald Trump. Anchor Jake Tapper said, “Republicans breaking with Trump quite strongly, and notably on the Nvidia\nT…</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://media.breitbart.com/media/2023/04/GD-640x335.jpg",
+        "date": "Dec 2, 2026",
+        "url": "https://www.breitbart.com/clips/2026/12/02/gretchen-carlson-we-might-get-to-an-impeachment-of-trump-over-nvidia/"
+    },
+    {
+        "id": "bum3sqlig",
+        "title": "‘What?’ Jake Tapper Doesn’t Buy Energy Secretary’s Claim That Trump Is ‘All About Restricting’ Technology To China",
+        "excerpt": "CNN's Jake Tapper expressed strong skepticism on Wednesday as he questioned Energy Secretary Chris Wright about the Nvidia scandal. \nThe post ‘What?’ Jake Tapper Doesn’t Buy Energy Secretary’s Claim That Trump Is ‘All About Restricting’ Technology To China fi…",
+        "content": "<p>CNN's Jake Tapper expressed strong skepticism on Wednesday as he questioned Energy Secretary Chris Wright about the Nvidia scandal. \nThe post ‘What?’ Jake Tapper Doesn’t Buy Energy Secretary’s Claim That Trump Is ‘All About Restricting’ Technology To China fi…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.mediaite.com/wp-content/uploads/2026/12/Screen-Shot-2026-12-02-at-3-23-58-PM-1200x900.jpg",
+        "date": "Dec 2, 2026",
+        "url": "https://www.mediaite.com/media/tv/what-jake-tapper-doesnt-buy-energy-secretarys-claim-that-trump-is-all-about-restricting-technology-to-china/"
+    },
+    {
+        "id": "xn5rkx4zl",
+        "title": "Trump and Democrats are uniting behind a popular new policy. It could backfire.",
+        "excerpt": "For millennia, one political idea has united people of myriad creeds, colors, and nationalities: The money lenders should charge lower interest rates. All of the world’s Abrahamic religions — and many of its ancient civilizations — have prohibited usury. This…",
+        "content": "<p>For millennia, one political idea has united people of myriad creeds, colors, and nationalities: The money lenders should charge lower interest rates. All of the world’s Abrahamic religions — and many of its ancient civilizations — have prohibited usury. This…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://platform.vox.com/wp-content/uploads/sites/2/2026/12/gettyimages-2296961066.jpg?quality=90&strip=all&crop=0,10.73964536456,100,78.520709270879",
+        "date": "Dec 2, 2026",
+        "url": "https://www.vox.com/politics/513008/credit-card-cap-apr-interest-rates-trump-democrats"
+    },
+    {
+        "id": "vjrz9omc1",
+        "title": "[Dec 3 US Market Daily] Semiconductors fall 2.59% for first drop in four sessions; health care and financials rise, Dow gains for a seventh straight day, S&P 500 -0.04%",
+        "excerpt": "As of the Wed, Dec 2 US close. On Wednesday, Dec 2, the S&P 500 fell 0.04% to 7,401.26, its first decline in four sessions. The Philadelphia Semiconductor Index dropped 2.59% and Nvidia fell 3.00%, but health care and financial stocks rose and the Dow gained …",
+        "content": "<p>As of the Wed, Dec 2 US close. On Wednesday, Dec 2, the S&P 500 fell 0.04% to 7,401.26, its first decline in four sessions. The Philadelphia Semiconductor Index dropped 2.59% and Nvidia fell 3.00%, but health care and financial stocks rose and the Dow gained …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://letter.alllever.app/assets/og-en.png?v=d44659ad94",
+        "date": "Dec 2, 2026",
+        "url": "https://letter.alllever.app/en/us/daily/2026-12-03/"
+    },
+    {
+        "id": "2lptt9erm",
+        "title": "Republican Sen. Tom Cotton blasts Jensen Huang’s Nvidia comeback: ‘In bed with communist China’",
+        "excerpt": "\"In the end, it's not really a matter for the Senate who Jensen Huang was sleeping with; it's whether Jensen Huang and Nvidia were in bed with communist China,\" Sen. Tom Cotton (R-Ark.) told The Post.",
+        "content": "<p>\"In the end, it's not really a matter for the Senate who Jensen Huang was sleeping with; it's whether Jensen Huang and Nvidia were in bed with communist China,\" Sen. Tom Cotton (R-Ark.) told The Post.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/150735871.jpg?quality=75&strip=all&w=1200",
+        "date": "Dec 2, 2026",
+        "url": "https://nypost.com/2026/12/02/us-news/republican-sen-tom-cotton-blasts-jensen-huangs-nvidia-comeback-in-bed-with-communist-china/"
+    },
+    {
+        "id": "2rmcles6b",
+        "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+        "excerpt": "The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.",
+        "content": "<p>The \"Mad Money\" host analyzed Berkshire Hathaway's equity portfolio in the wake of Warren Buffett's death.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108215481-17611540922025-10-22t171448z_1301432688_rc23hhat3eu6_rtrmadp_0_usa-stocks.jpeg?v=1761154112&w=1200&h=675",
+        "date": "Dec 2, 2026",
+        "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html"
+    },
+    {
+        "id": "bhzn7ctb6",
+        "title": "33k-Mile 2014 Porsche 911 Carrera 4S Cabriolet X51",
+        "excerpt": "This 2014 Porsche 911 Carrera 4S cabriolet is finished in Rhodium Silver Metallic over Espresso leather and was specified with over $63k in optional features including the X51 Exclusive Powerkit. Power is provided by a 3.8-liter flat-six that drives all four …",
+        "content": "<p>This 2014 Porsche 911 Carrera 4S cabriolet is finished in Rhodium Silver Metallic over Espresso leather and was specified with over $63k in optional features including the X51 Exclusive Powerkit. Power is provided by a 3.8-liter flat-six that drives all four …</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://bringatrailer.com/wp-content/uploads/2026/10/2014_porsche_911-carrera-4s-cabriolet_2014_porsche_911-carrera-4s-cabriolet_59ef2f84-57d8-4f2e-ab03-8a57be2ba89c-dqOju4-75cb520c65825027f182c5983d767b76-ad-24207c20e87ec46d9fb9c14c19fe461a.jpg",
+        "date": "Dec 2, 2026",
+        "url": "https://bringatrailer.com/listing/2014-porsche-911-carrera-4s-cabriolet-15/"
+    },
+    {
+        "id": "0kbwz1k2j",
+        "title": "As Longevity Becomes Wellness’ Biggest Obsession, Here’s What to Know Before Investing in Supplements",
+        "excerpt": "Kourtney Kardashian Barker's foray into cellular wellness comes courtesy of Lemme NAD+, a capsule formulated with NMN, resveratrol, and spermidine to support healthy aging.",
+        "content": "<p>Kourtney Kardashian Barker's foray into cellular wellness comes courtesy of Lemme NAD+, a capsule formulated with NMN, resveratrol, and spermidine to support healthy aging.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://wwd.com/wp-content/uploads/2026/12/Best-Supplements-WWD-2026.png",
+        "date": "Dec 2, 2026",
+        "url": "https://wwd.com/shop/shop-beauty/longevity-supplements-nad-collagen-peptides-aging-buy-1239476806/"
+    },
+    {
+        "id": "kjcia4h1r",
+        "title": "Taylor Swift Dazzles at Gala, 'Scream' Icons on Film's Legacy, More Top Stories",
+        "excerpt": "Get a rundown of Us‘ top stories making headlines in celebrity news, sports and entertainment on December 2, 2026. Here are the key takeaways: • Taylor Swift stepped out in a $5,000 pink tweed Valentino mini dress featuring a rhinestone-embroidered choker, pa…",
+        "content": "<p>Get a rundown of Us‘ top stories making headlines in celebrity news, sports and entertainment on December 2, 2026. Here are the key takeaways: • Taylor Swift stepped out in a $5,000 pink tweed Valentino mini dress featuring a rhinestone-embroidered choker, pa…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.usmagazine.com/wp-content/uploads/2026/12/Taylor-Swift-Dazzles-at-Gala-Skeet-Ulrich-and-Matthew-Lillard-on-Scream-Legacy-More-Top-Stories.jpg?crop=0px%2C0px%2C2000px%2C1051px&resize=1200%2C630&quality=86&strip=all",
+        "date": "Dec 2, 2026",
+        "url": "https://www.usmagazine.com/celebrity-news/news/taylor-swift-dazzles-at-gala-and-more-top-us-stories/"
+    },
+    {
+        "id": "ptkj070em",
+        "title": "Exclusive Video — Resistance Members Inside Iran: Regime No Longer Seen as ‘Invincible,’ Say Iranians Must Topple It Themselves",
+        "excerpt": "Iran’s deepening economic crisis, devastating military losses, and escalating domestic repression have eroded the Islamic Republic’s aura of invincibility and fueled a growing belief among ordinary Iranians that the regime can be overthrown.\nThe post Exclusiv…",
+        "content": "<p>Iran’s deepening economic crisis, devastating military losses, and escalating domestic repression have eroded the Islamic Republic’s aura of invincibility and fueled a growing belief among ordinary Iranians that the regime can be overthrown.\nThe post Exclusiv…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://media.breitbart.com/media/2026/12/Iran-videos-640x335.jpg",
+        "date": "Dec 2, 2026",
+        "url": "https://www.breitbart.com/politics/2026/12/02/exclusive-resistance-members-inside-iran-regime-no-longer-seen-as-invincible-say-iranians-must-topple-it-themselves/"
+    },
+    {
         "id": "yd1j81lq1",
         "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
         "excerpt": "The crypto market, despite its seeming maturation, still remains vulnerable to volatility and financial risks that have long plagued the sector.",
