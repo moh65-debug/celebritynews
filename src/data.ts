@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "lrh0rb504",
+        "title": "Accenture, Jio to form new company with USD 480 mn investment for AI-led autonomous offerings",
+        "excerpt": "Accenture and Jio Platforms will invest an initial $240 million each to establish an equally owned company focused on developing AI-driven autonomous products for global enterprises. Expected to begin operations by mid-to-late 2027, the venture will initially…",
+        "content": "<p>Accenture and Jio Platforms will invest an initial $240 million each to establish an equally owned company focused on developing AI-driven autonomous products for global enterprises. Expected to begin operations by mid-to-late 2027, the venture will initially…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://asset.peoplematters.in/images/9e6ff35a-cfbb-42b6-a091-7ef3d8430c4a.webp",
+        "date": "Dec 3, 2026",
+        "url": "https://www.peoplematters.in/news/business/accenture-jio-to-form-new-company-with-usd-480-mn-investment-for-ai-led-autonomous-offerings-53709"
+    },
+    {
+        "id": "a97a8m07n",
+        "title": "UNIKAMA, Sakuranesia explore cooperation to develop human resources",
+        "excerpt": "The University of PGRI Malang Foundation (UNIKAMA) and the Sakuranesia Foundation are exploring cooperation in human resource development and sustainable ...",
+        "content": "<p>The University of PGRI Malang Foundation (UNIKAMA) and the Sakuranesia Foundation are exploring cooperation in human resource development and sustainable ...</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/03/1000325875.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://en.antaranews.com/news/447235/unikama-sakuranesia-explore-cooperation-to-develop-human-resources"
+    },
+    {
+        "id": "kv496ou7k",
+        "title": "Cyber security and quantum warning - how worried should we be?",
+        "excerpt": "The US government warns firms should upgrade their cyber-security in response to advances in technology.",
+        "content": "<p>The US government warns firms should upgrade their cyber-security in response to advances in technology.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/da62/live/d7b90700-eefd-11f1-a5b4-fff2d6983830.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o"
+    },
+    {
+        "id": "3nkjh332s",
+        "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
+        "excerpt": "Solana’s March 2027 quantum security target puts the spotlight on a difficult question: how can users secure existing assets without disrupting staking, DeFi or custody?",
+        "content": "<p>Solana’s March 2027 quantum security target puts the spotlight on a difficult question: how can users secure existing assets without disrupting staking, DeFi or custody?</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://www.newsbtc.com/wp-content/uploads/2026/12/solana-quantum-security-featured.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://www.newsbtc.com/altcoin-news/solana-quantum-security-march-2027/"
+    },
+    {
+        "id": "hxjizvy0l",
+        "title": "Joe Scarborough Warns Trump More Interested in His Nvidia ‘Cut’ Than National Security: ‘Biggest Lie of All’",
+        "excerpt": "Scarborough argued Trump was more concerned with scoring revenue from Nvidia's exports than preventing Beijing from gaining ground in the global AI race.\nThe post Joe Scarborough Warns Trump More Interested in His Nvidia ‘Cut’ Than National Security: ‘Biggest…",
+        "content": "<p>Scarborough argued Trump was more concerned with scoring revenue from Nvidia's exports than preventing Beijing from gaining ground in the global AI race.\nThe post Joe Scarborough Warns Trump More Interested in His Nvidia ‘Cut’ Than National Security: ‘Biggest…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.mediaite.com/wp-content/uploads/2026/12/Scarborough-1.jpeg",
+        "date": "Dec 3, 2026",
+        "url": "https://www.mediaite.com/media/tv/joe-scarborough-warns-trump-more-interested-in-his-nvidia-cut-than-national-security-biggest-lie-of-all/"
+    },
+    {
+        "id": "vkhjqnx70",
+        "title": "Britain says AI advances pose encryption threat but risk not immediate",
+        "excerpt": "LONDON, Dec 3 : Britain agrees with the assessment by the US National Security Agency that recent advances by leading AI companies pose a significant threat to encryption but the risk is not immediate or widespread, Prime Minister Andy Burnham's office said.U…",
+        "content": "<p>LONDON, Dec 3 : Britain agrees with the assessment by the US National Security Agency that recent advances by leading AI companies pose a significant threat to encryption but the risk is not immediate or widespread, Prime Minister Andy Burnham's office said.U…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://dam.mediacorp.sg/image/upload/s--DdcAyEaH--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-03T124326Z_2_LYNXMPEMB214S_RTROPTP_3_AI-ENCRYPTION.JPG?itok=G_WXwbhB",
+        "date": "Dec 3, 2026",
+        "url": "https://www.channelnewsasia.com/business/britain-says-ai-advances-pose-encryption-threat-risk-not-immediate-6602501"
+    },
+    {
+        "id": "amv1emrp2",
+        "title": "JustTeam tops 1,700 teams to win the largest quantum coding championship",
+        "excerpt": "‘Our current task is to improve various processes by a few percent or even by tens of percent,’ says Anton Trubnikov after JustTeam won QHack 2026.",
+        "content": "<p>‘Our current task is to improve various processes by a few percent or even by tens of percent,’ says Anton Trubnikov after JustTeam won QHack 2026.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://media.thenextweb.com/2026/12/justteam-qhack-2026-winners-graphic.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://thenextweb.com/news/justteam-qhack-2026-quantum-coding-championship"
+    },
+    {
+        "id": "w6fzsj9xe",
+        "title": "Inside United Airlines’ New A321XLR With Polaris Suites, Premium Plus, And An Economy Snack Bar",
+        "excerpt": "I recently had the opportunity to tour United Airlines’ new Airbus A321XLR at Washington Dulles and walk through each cabin. With the aircraft now flying across the Atlantic to Amsterdam and Dublin, let’s take a closer look at its new Polaris suites, Premium …",
+        "content": "<p>I recently had the opportunity to tour United Airlines’ new Airbus A321XLR at Washington Dulles and walk through each cabin. With the aircraft now flying across the Atlantic to Amsterdam and Dublin, let’s take a closer look at its new Polaris suites, Premium …</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://liveandletsfly.com/wp-content/uploads/2026/12/United-Airlines-A321XLR-cabin-tour-15.jpeg",
+        "date": "Dec 3, 2026",
+        "url": "https://liveandletsfly.com/united-airlines-a321xlr-cabin-tour/"
+    },
+    {
+        "id": "e1e33rmsw",
+        "title": "A new deep-sea fish species, an 8 cm cardinalfish, has been named from a single specimen found inside another fish's stomach off Japan in 1984, after it sat unnoticed in a Tokyo museum for 42 years",
+        "excerpt": "In July 1984, a remarkable discovery occurred off Kita-iwo Island in Japan when a beardfish was caught, revealing a new species, Epigonus masamunei, found in its stomach. This unique fish showcases characteristics of deep-sea life, yet remains unseen in its n…",
+        "content": "<p>In July 1984, a remarkable discovery occurred off Kita-iwo Island in Japan when a beardfish was caught, revealing a new species, Epigonus masamunei, found in its stomach. This unique fish showcases characteristics of deep-sea life, yet remains unseen in its n…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136378133/136378133.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://timesofindia.indiatimes.com/science/wildlife/a-new-deep-sea-fish-species-an-8-cm-cardinalfish-has-been-named-from-a-single-specimen-found-inside-another-fishs-stomach-off-japan-in-1984-after-it-sat-unnoticed-in-a-tokyo-museum-for-42-years/articleshow/136377945.cms"
+    },
+    {
+        "id": "hgu9e1y98",
+        "title": "Avinash Narkar celebrates 31 years of marriage with Aishwarya Narkar; shares heartfelt note calling every breath ‘indebted’ to his wife",
+        "excerpt": "Avinash Narkar recently marked his 31st wedding anniversary with Aishwarya Narkar, cherishing their enduring bond. He expressed deep gratitude for Aishwarya's role in their life journey. Their romance began in the theatre before they tied the knot in December…",
+        "content": "<p>Avinash Narkar recently marked his 31st wedding anniversary with Aishwarya Narkar, cherishing their enduring bond. He expressed deep gratitude for Aishwarya's role in their life journey. Their romance began in the theatre before they tied the knot in December…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136418507/136418507.jpg",
+        "date": "Dec 3, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/marathi/movies/news/avinash-narkar-celebrates-31-years-of-marriage-with-aishwarya-narkar-shares-heartfelt-note-calling-every-breath-indebted-to-his-wife/articleshow/136418508.cms"
+    },
+    {
         "id": "9gp328mdi",
         "title": "Gretchen Carlson: We 'Might Get to an Impeachment' of Trump Over Nvidia",
         "excerpt": "Former Fox News host Gretchen Carlson said Wednesday on CNN’s “The Lead” that the Nvidia controversy might lead to the impeachment of President Donald Trump. Anchor Jake Tapper said, “Republicans breaking with Trump quite strongly, and notably on the Nvidia\nT…",
