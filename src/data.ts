@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "iwed7niwb",
+        "title": "SA man who killed mother 'doesn't expect forgiveness', court hears",
+        "excerpt": "A man who murdered his mother for drug money has confronted relatives in court, telling them he would \"have to live with this for the rest of my life\".",
+        "content": "<p>A man who murdered his mother for drug money has confronted relatives in court, telling them he would \"have to live with this for the rest of my life\".</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://live-production.wcms.abc-cdn.net.au/2f4b3f4adb2a3806af7e0f787d4ae9a3?impolicy=wcms_crop_resize&cropH=362&cropW=644&xPos=312&yPos=56&width=862&height=485",
+        "date": "Dec 4, 2026",
+        "url": "https://www.abc.net.au/news/2026-12-04/bo-de-simone-apologises-for-murdering-mother-linda-simon/107460976"
+    },
+    {
+        "id": "vtd8mvavc",
+        "title": "China to humanoid robot makers: Make sure your machines do not romance with users; add ‘one-click’ button to …",
+        "excerpt": "China plans to implement new ethical design standards for humanoid robots, mandating a one-click emotional off switch. Users must provide explicit consent for any intimate physical contact with these robots. The proposal aims to prevent emotional dependency o…",
+        "content": "<p>China plans to implement new ethical design standards for humanoid robots, mandating a one-click emotional off switch. Users must provide explicit consent for any intimate physical contact with these robots. The proposal aims to prevent emotional dependency o…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136442105/136442105.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/china-to-humanoid-robot-makers-make-sure-your-machines-do-not-romance-with-users-add-one-click-button-to-/articleshow/136442045.cms"
+    },
+    {
+        "id": "zgs0f6rh8",
+        "title": "What would parenting by AI look like? | Aeon Essays",
+        "excerpt": "\"At least it remembers\n\nParents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry\"",
+        "content": "<p>\"At least it remembers\n\nParents fear what AI will do to children. But for some, it’s the only steady presence they have – and that’s the real worry\"</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images.aeonmedia.co/images/67889061-dbb5-4c47-87eb-21851f330133/essay-gettyimages-1950705233.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://aeon.co/essays/what-would-parenting-by-ai-look-like"
+    },
+    {
+        "id": "hv5yt5156",
+        "title": "Dobinsons bakery to stay at Westfield Belconnen after rent row",
+        "excerpt": "Dobinsons will stay at Westfield Belconnen after a last-minute reprieve from a planned pre-Christmas closure over a proposed rent rise.",
+        "content": "<p>Dobinsons will stay at Westfield Belconnen after a last-minute reprieve from a planned pre-Christmas closure over a proposed rent rise.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://www.canberratimes.com.au/images/transform/v1/crop/frm/231012065/b595bde8-61ba-4dd9-afa5-f7d076e0cf9d.jpg/r1_0_1919_1079_w1920_h1080_fmax.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://www.canberratimes.com.au/story/9403432/dobinsons-bakery-to-stay-at-westfield-belconnen-after-rent-row/"
+    },
+    {
+        "id": "irkdp61a0",
+        "title": "A day before, Cloudflare joined Apple, Google, Microsoft and Oracle asking companies to move to ‘new encryption’; its CEO Matthew Prince said: My hunch is that …",
+        "excerpt": "Matthew Prince, CEO of Cloudflare, has voiced significant apprehensions about the potential risks posed by AI to current cryptographic frameworks. Recent advisories from US cybersecurity agencies highlight the urgency for organizations to adopt updated encryp…",
+        "content": "<p>Matthew Prince, CEO of Cloudflare, has voiced significant apprehensions about the potential risks posed by AI to current cryptographic frameworks. Recent advisories from US cybersecurity agencies highlight the urgency for organizations to adopt updated encryp…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136441994/136441994.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-day-before-cloudflare-joined-apple-google-microsoft-and-oracle-asking-companies-to-move-to-new-encryption-its-ceo-matthew-prince-said-my-hunch-is-that-/articleshow/136441963.cms"
+    },
+    {
+        "id": "ehutj98o5",
+        "title": "Panthers Pick Up Tourney Victory",
+        "excerpt": "MIDDLEBURY, VT – The Middlebury women’s hockey team won this year’s Panther/Cardinal Classic over the fellow host school, Plattsburgh. The two teams each won their games on day 1 on Saturday, and then met up with each other on Sunday, the tournament’s final d…",
+        "content": "<p>MIDDLEBURY, VT – The Middlebury women’s hockey team won this year’s Panther/Cardinal Classic over the fellow host school, Plattsburgh. The two teams each won their games on day 1 on Saturday, and then met up with each other on Sunday, the tournament’s final d…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/ea065ba2441325294d4322aa1a8472739326b53c00a3b8db8ecaf579c309a08c/lightyear_networkapi/resizefill_w900_h506%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwfff_burlington_articles_537%2F92807d7a6b79f921fc00ab9dca7e5646.jpg_up.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://www.mychamplainvalley.com/local-sports/panthers-pick-up-tourney-victory/"
+    },
+    {
+        "id": "ohvqbwo2g",
+        "title": "More than 5,000 objects from a former US mayor's private collection are heading to auction; from Wild West relics and signed baseballs to antique weapons and medieval armour, the January sale promises an extraordinary treasure trove",
+        "excerpt": "Mark your calendars for January 14, 2027! The auction of former Harrisburg Mayor Stephen R. Reed's impressive collection, which includes over 5,000 artefacts, will take place online. Amidst controversy over his controversial collection methods and public fund…",
+        "content": "<p>Mark your calendars for January 14, 2027! The auction of former Harrisburg Mayor Stephen R. Reed's impressive collection, which includes over 5,000 artefacts, will take place online. Amidst controversy over his controversial collection methods and public fund…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136438984/136438984.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://timesofindia.indiatimes.com/world/us/more-than-5000-objects-from-a-former-us-mayors-private-collection-are-heading-to-auction-from-wild-west-relics-and-signed-baseballs-to-antique-weapons-and-medieval-armour-the-january-sale-promises-an-extraordinary-treasure-trove/articleshow/136438965.cms"
+    },
+    {
+        "id": "hs4ctqv69",
+        "title": "Jeff Passan and the MLB Lockout: Who Benefits From Every Leak?",
+        "excerpt": "Whenever an insider breaks news during a labor dispute, my first question isn't necessarily what was reported. It's why somebody wanted that information reported at that particular moment. Who benefits from that information becoming public? Why did that parti…",
+        "content": "<p>Whenever an insider breaks news during a labor dispute, my first question isn't necessarily what was reported. It's why somebody wanted that information reported at that particular moment. Who benefits from that information becoming public? Why did that parti…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/c27c664e6940bc4eeb07ca7270f40ce6d8c67245aae3530dbe3b5e7cd5b29235/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarrett_media_699%2Ff86562a5eded283794aace2d9f9533cf.jpg_up.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://barrettmedia.com/2026/12/04/jeff-passan-and-the-mlb-lockout-who-benefits-from-every-leak/"
+    },
+    {
+        "id": "gwkxifzum",
+        "title": "Major Storm Soaks Southern California",
+        "excerpt": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+        "content": "<p>A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=1440&h=960&fit=clip",
+        "date": "Dec 4, 2026",
+        "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+    },
+    {
+        "id": "hr1yf1q3e",
+        "title": "Why Stephen A. Smith, Kathryn Tappen, and Joe Fortenbaugh Are 3 of My Favorites in Sports Media",
+        "excerpt": "Cowboys fans across the world must cringe when Stephen A. Smith gleefully reacts to another inexplicable Dallas loss. My reaction? Please give me more. The post Why Stephen A. Smith, Kathryn Tappen, and Joe Fortenbaugh Are 3 of My Favorites in Sports Media ap…",
+        "content": "<p>Cowboys fans across the world must cringe when Stephen A. Smith gleefully reacts to another inexplicable Dallas loss. My reaction? Please give me more. The post Why Stephen A. Smith, Kathryn Tappen, and Joe Fortenbaugh Are 3 of My Favorites in Sports Media ap…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/0c42b0fa5f2c3181ac914ca306b89c3da2708a41e860ca261d2e5f03fd3da108/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarrett_media_699%2F3e7ec72c1a24b0e5d82ad1d4e1366641.jpg_up.jpg",
+        "date": "Dec 4, 2026",
+        "url": "https://barrettmedia.com/2026/12/04/stephen-a-smith-joe-fortenbaugh-favorite/"
+    },
+    {
         "id": "lrh0rb504",
         "title": "Accenture, Jio to form new company with USD 480 mn investment for AI-led autonomous offerings",
         "excerpt": "Accenture and Jio Platforms will invest an initial $240 million each to establish an equally owned company focused on developing AI-driven autonomous products for global enterprises. Expected to begin operations by mid-to-late 2027, the venture will initially…",
