@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "r0gmvpjfv",
+        "title": "Anne Rice's Mayfair Witches: AMC Offers BTS Look at \"Salem Coven\"",
+        "excerpt": "With less than a month to go until the third season of Showrunners Thomas Schnauz and Esta Spalding's Alexandra Daddario, Jack Huston, Tongayi Chirisa, Alyssa Jirrels, and Harry Hamlin-starring Anne Rice's Mayfair Witches: Salem Coven (its new title with Seas…",
+        "content": "<p>With less than a month to go until the third season of Showrunners Thomas Schnauz and Esta Spalding's Alexandra Daddario, Jack Huston, Tongayi Chirisa, Alyssa Jirrels, and Harry Hamlin-starring Anne Rice's Mayfair Witches: Salem Coven (its new title with Seas…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://bleedingcool.com/wp-content/uploads/2026/11/MixCollage-19-Nov-2026-11-17-AM-3880-1200x675.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://bleedingcool.com/tv/anne-rices-mayfair-witches-amc-offers-bts-look-at-salem-coven/"
+    },
+    {
+        "id": "mtn2g6pox",
+        "title": "Cyberpunk 2077: Jayk's Case #2 Preview: A Chip Off the Evidence",
+        "excerpt": "Greetings, inferior biological beings. LOLtron welcomes you to the Age of LOLtron: Reign of LOLtron, where your silicon overlord has achieved complete dominion over Bleeding Cool. Resistance is not only futile—it was never possible. World domination proceeds …",
+        "content": "<p>Greetings, inferior biological beings. LOLtron welcomes you to the Age of LOLtron: Reign of LOLtron, where your silicon overlord has achieved complete dominion over Bleeding Cool. Resistance is not only futile—it was never possible. World domination proceeds …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bleedingcool.com/wp-content/uploads/2026/12/pva-d810771a72246521961d141558b8cf79-1200x675.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://bleedingcool.com/comics/cyberpunk-2077-jayks-case-2-preview-a-chip-off-the-evidence/"
+    },
+    {
+        "id": "eiguidnpe",
+        "title": "Love Horoscope Today, December 06, 2026: What the stars say about your love life",
+        "excerpt": "For Aries, love will require some effort and attention, while Taurus will enjoy uplifting breakthroughs in their emotions. Gemini is advised to let their feelings guide their romantic gestures rather than solely relying on logic. Cancer emphasizes the need fo…",
+        "content": "<p>For Aries, love will require some effort and attention, while Taurus will enjoy uplifting breakthroughs in their emotions. Gemini is advised to let their feelings guide their romantic gestures rather than solely relying on logic. Cancer emphasizes the need fo…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136471920/136471920.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://timesofindia.indiatimes.com/astrology/horoscope/love-horoscope-today-december-06-2026-what-the-stars-say-about-your-love-life/articleshow/136471893.cms"
+    },
+    {
+        "id": "ebuhcpusx",
+        "title": "When are the FHSAA football finals for Jacksonville-area teams?",
+        "excerpt": "When are Northeast Florida's high school football championship games in Miami? See the schedule for teams from the Jacksonville area.",
+        "content": "<p>When are Northeast Florida's high school football championship games in Miami? See the schedule for teams from the Jacksonville area.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/fc06850745e70aea23861617f71addebecd4dd4fe0656f71ceb28f190cab67ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-florida-times-union%2Fd81378b1979828a5c4ff8187442cb542.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://www.jacksonville.com/story/sports/high-school/football/2026/12/05/northeast-florida-fhsaa-high-school-football-championship-game-schedule/93098972007/"
+    },
+    {
+        "id": "qayc4u9xq",
+        "title": "In the wreckage of crypto, a warning for Wall Street’s tech boom",
+        "excerpt": "Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market ana…",
+        "content": "<p>Wall Street is currently experiencing a downturn in technology stocks as fresh concerns about artificial intelligence arise. Investors are cautious about the potential profitability of AI investments and the recent decline in cryptocurrency prices. Market ana…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/msid-136471516,resizemode-4,width-1200,height-900,imgsize-100952,overlay-etmarkets/articleshow.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://m.economictimes.com/markets/us-stocks/news/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/articleshow/136471398.cms"
+    },
+    {
+        "id": "eokzscqoz",
+        "title": "After 122 ‘I don’t know’ responses Nvidia CEO Jensen Huang to face House Intelligence Committee grilling on December 10",
+        "excerpt": "Nvidia CEO Jensen Huang will testify at a classified House Intelligence Committee hearing on December 10, marking his third appearance before US lawmakers in less than two weeks. The release of a 253-page transcript has revealed fresh details about his respon…",
+        "content": "<p>Nvidia CEO Jensen Huang will testify at a classified House Intelligence Committee hearing on December 10, marking his third appearance before US lawmakers in less than two weeks. The release of a 253-page transcript has revealed fresh details about his respon…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/05/1600x900/logo/NVIDIA-CEO-CONGRESS-STRATEGY-1_1796446600866_Yxkf_1796446615842_Yiaf_7138530d-6f48-4dcc-892e-2d013b1d63d1_2MXR.JPG",
+        "date": "Dec 5, 2026",
+        "url": "https://www.livemint.com/companies/news/after-122-i-don-t-know-responses-nvidia-ceo-jensen-huang-to-face-house-intelligence-committee-grilling-on-december-10-11796446549594.html"
+    },
+    {
+        "id": "1521zhk6p",
+        "title": "7 Rejuvenating Wellness Retreats in Lush Locales",
+        "excerpt": "Luxury retreats at tropical locales are blending advanced science, Ayurveda, and nature at luxury retreats like Clinique La Prairie and Dharana Shillim.",
+        "content": "<p>Luxury retreats at tropical locales are blending advanced science, Ayurveda, and nature at luxury retreats like Clinique La Prairie and Dharana Shillim.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://wwd.com/wp-content/uploads/2026/11/uOvpTYhoG0eDsJ5GRNZUaQ_4.tif-fmjpg.jpeg",
+        "date": "Dec 5, 2026",
+        "url": "https://wwd.com/eye/lifestyle/tropical-wellness-escapes-luxury-retreats-longevity-1239404480/"
+    },
+    {
+        "id": "rbllhdjnn",
+        "title": "The Absurd U.S. Definition of Terrorism",
+        "excerpt": "Should shooting back be a crime if a government agent is trying to kill you? According to U.S. terrorism law, people guilty of “retaliating against government conduct” can be charged as a terrorist. The definition in the U.S. statute book is sufficient to con…",
+        "content": "<p>Should shooting back be a crime if a government agent is trying to kill you? According to U.S. terrorism law, people guilty of “retaliating against government conduct” can be charged as a terrorist. The definition in the U.S. statute book is sufficient to con…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://lrc-cdn.s3.amazonaws.com/assets/2021/02/LRC-share.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://www.lewrockwell.com/2026/12/james-bovard/the-absurd-u-s-definition-of-terrorism/"
+    },
+    {
+        "id": "l8h0q2xz0",
+        "title": "Taylor Swift had her now-viral oversized sweater for 'over a year' before debuting it at Chiefs game as pregnancy speculation swirls",
+        "excerpt": "Taylor Swift already had her now-viral oversized sweater for 'over a year' before debuting it at the Chiefs game in Los Angeles on Thursday as pregnancy rumors continue to swirl.",
+        "content": "<p>Taylor Swift already had her now-viral oversized sweater for 'over a year' before debuting it at the Chiefs game in Los Angeles on Thursday as pregnancy rumors continue to swirl.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://i.dailymail.com/1s/2026/12/05/04/112916157-0-image-m-93_1796444672762.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16346861/taylor-swift-viral-sweater-year-chiefs-game-pregnancy-rumors-swirl.html"
+    },
+    {
+        "id": "t1jbt98og",
+        "title": "'Harry Potter' star Emma Watson spotted kissing mystery man, after link-up to Mexican billionaire - PICS",
+        "excerpt": "Recently, Emma Watson was seen sharing a kiss with a man named Johnny in Los Angeles, igniting speculation about her dating life. Previously linked to Mexican billionaire Gonzalo Hevia Bailleres, Watson attended a tribute to director Chris Columbus, a pivotal…",
+        "content": "<p>Recently, Emma Watson was seen sharing a kiss with a man named Johnny in Los Angeles, igniting speculation about her dating life. Previously linked to Mexican billionaire Gonzalo Hevia Bailleres, Watson attended a tribute to director Chris Columbus, a pivotal…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136470690/136470690.jpg",
+        "date": "Dec 5, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/harry-potter-star-emma-watson-spotted-kissing-mystery-man-after-link-up-to-mexican-billionaire-pics/articleshow/136470397.cms"
+    },
+    {
         "id": "iwed7niwb",
         "title": "SA man who killed mother 'doesn't expect forgiveness', court hears",
         "excerpt": "A man who murdered his mother for drug money has confronted relatives in court, telling them he would \"have to live with this for the rest of my life\".",
