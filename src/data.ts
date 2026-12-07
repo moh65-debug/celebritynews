@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "c0qt8qxcg",
+        "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+        "excerpt": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+        "content": "<p>A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/106576205-1591994034788tempuslab_2018.jpg?v=1776442423&w=1200&h=675",
+        "date": "Dec 6, 2026",
+        "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+    },
+    {
+        "id": "o1oufhbwx",
+        "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+        "excerpt": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+        "content": "<p>The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108563240-1796294200709-gettyimages-2193470324-dsc04985copy.jpeg?v=1796294225&w=1200&h=675",
+        "date": "Dec 6, 2026",
+        "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+    },
+    {
+        "id": "qkiyu1hs8",
+        "title": "Maxell Solid-State Battery Adopted in Yokogawa Industrial Controller",
+        "excerpt": "The all-solid-state battery PSB401010H, mass produced by Maxell, Ltd., has been adopted for the OpreX Universal Autonomous Control System programmable logic controller (PLC) launched by Yokogawa Electric Corporation, Maxell said in a company announcement [1].…",
+        "content": "<p>The all-solid-state battery PSB401010H, mass produced by Maxell, Ltd., has been adopted for the OpreX Universal Autonomous Control System programmable logic controller (PLC) launched by Yokogawa Electric Corporation, Maxell said in a company announcement [1].…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/all-solid-state-battery-maxell-yokogawa-7750-efde72b1-original.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.naturalnews.com/2026-12-06-maxell-solid-state-battery-adopted-industrial-controller.html"
+    },
+    {
+        "id": "lc0cpzo30",
+        "title": "AI Cryptography Advances Prompt Bitcoin Encryption Concerns",
+        "excerpt": "Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their transition to stronger encryption standards, citing unnamed “r…",
+        "content": "<p>Bitcoin fell as much as about 15% to a level not seen for more than two years after the National Security Agency (NSA) warned Wednesday that operators of sensitive networks should accelerate their transition to stronger encryption standards, citing unnamed “r…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ai-cryptography-bitcoin-crypto-markets-7735-255c0891-original.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.naturalnews.com/2026-12-06-ai-cryptography-advances-prompt-bitcoin-encryption-concerns.html"
+    },
+    {
+        "id": "pu6bdwwq6",
+        "title": "'I think Éric Cantona has found the key to a happy life'",
+        "excerpt": "David Tryhorn is the co-director of Cantona: Flower of Evil, the definitive documentary about Éric Cantona's years at Manchester United and his bond with manager Alex Ferguson.",
+        "content": "<p>David Tryhorn is the co-director of Cantona: Flower of Evil, the definitive documentary about Éric Cantona's years at Manchester United and his bond with manager Alex Ferguson.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://www.rte.ie/images/00256c5f-1600.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.rte.ie/entertainment/2026/1206/1601124-i-think-eric-cantona-has-found-the-key-to-a-happy-life/"
+    },
+    {
+        "id": "wltx6fa69",
+        "title": "No Peace, No Deal: Iran Vows to Keep Strait Closed Until U.S. Meets Seven Conditions",
+        "excerpt": "Tehran will not make concessions to Washington on the issue of opening the Strait of Hormuz, regardless of statements by the U.S. leadership on an agreement with Iran, Iran’s Supreme National Security Council head Mohsen Rezaei said on Friday, according to Sp…",
+        "content": "<p>Tehran will not make concessions to Washington on the issue of opening the Strait of Hormuz, regardless of statements by the U.S. leadership on an agreement with Iran, Iran’s Supreme National Security Council head Mohsen Rezaei said on Friday, according to Sp…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/strait-of-hormuz-iran-united-states-7748-11f8d1dc-original.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.naturalnews.com/2026-12-06-iran-keep-strait-closed-until-us-meets-conditions.html"
+    },
+    {
+        "id": "94fuwj85i",
+        "title": "Ukrainian Forces Lose Hold Over Donbas Settlements, Russian Military Says",
+        "excerpt": "Russian troops liberated the village of Petrovskoye in the Donetsk People’s Republic, located southwest of Dobropolye, according to a Russian Ministry of Defense statement reported on Dec. 4, 2026 [1]. Over the past seven days, Russian forces secured four set…",
+        "content": "<p>Russian troops liberated the village of Petrovskoye in the Donetsk People’s Republic, located southwest of Dobropolye, according to a Russian Ministry of Defense statement reported on Dec. 4, 2026 [1]. Over the past seven days, Russian forces secured four set…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/donbass-donetsk-peoples-republic-russian-defense-ministry-7749-0c07226c-original_121743638.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.naturalnews.com/2026-12-06-russian-military-ukrainian-forces-lose-donbas-settlements.html"
+    },
+    {
+        "id": "s7n6hdlvd",
+        "title": "River Valley gets early bragging rights in Marion County girls hoops",
+        "excerpt": "River Valley went to Marion Harding Dec. 5 for its second Marion County rivalry game in the span of three days. Here's how the girls game went.",
+        "content": "<p>River Valley went to Marion Harding Dec. 5 for its second Marion County rivalry game in the span of three days. Here's how the girls game went.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/a127f3fe9fe1ebc94864b511d733688c6274b54820cc97eed4d425cb51e9a1ff/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-marion-star%2Fe725ea55e5ae4ec1ae78d2be7a51c4cf.jpg_up.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.marionstar.com/story/sports/high-school/basketball/girls/2026/12/06/river-valley-takes-care-of-two-marion-county-rivals-to-open-moac-girls-hoops-harding-pleasant-2026/93025788007/"
+    },
+    {
+        "id": "0j87td1mk",
+        "title": "31 Days, 31 Lists: 2026 Funny Picture Books",
+        "excerpt": "Since comedy is subjective and explaining it is akin to dissecting a frog, let’s just admit right up front that these are picture books that I, Betsy Bird, find funny. Not everyone will. And there will be books that were published this year that you may have …",
+        "content": "<p>Since comedy is subjective and explaining it is akin to dissecting a frog, let’s just admit right up front that these are picture books that I, Betsy Bird, find funny. Not everyone will. And there will be books that were published this year that you may have …</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://afuse8production.slj.com/wp-content/uploads/2026/06/Stampede.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://afuse8production.slj.com/2026/12/06/31-days-31-lists-2026-funny-picture-books/"
+    },
+    {
+        "id": "2izbcyzdp",
+        "title": "Pilates Anytime - Pilates Returns to Life | Episode 4 (30 mins) - Level N/A",
+        "excerpt": "The man is gone. The name lives on. In the final episode of this 4 part documentary series, witness the final chapter of Joseph Pilates, and discover how a man few people knew became a name the whole world would say. Hear heartfelt recollections from those wh…",
+        "content": "<p>The man is gone. The name lives on. In the final episode of this 4 part documentary series, witness the final chapter of Joseph Pilates, and discover how a man few people knew became a name the whole world would say. Hear heartfelt recollections from those wh…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://images.pilatesanytime.com/2026/11/12/large_PilatesReturnsToLife_EP_4_alt-52469.jpg",
+        "date": "Dec 6, 2026",
+        "url": "https://www.pilatesanytime.com/workshop-view/6568/video/Pilates-Pilates-Returns-to-Life-Episode-4-by-Pilates-Anytime"
+    },
+    {
         "id": "r0gmvpjfv",
         "title": "Anne Rice's Mayfair Witches: AMC Offers BTS Look at \"Salem Coven\"",
         "excerpt": "With less than a month to go until the third season of Showrunners Thomas Schnauz and Esta Spalding's Alexandra Daddario, Jack Huston, Tongayi Chirisa, Alyssa Jirrels, and Harry Hamlin-starring Anne Rice's Mayfair Witches: Salem Coven (its new title with Seas…",
