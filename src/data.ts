@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "wugnlbnr7",
+        "title": "Who slept worst last night: Lawrence Stroll",
+        "excerpt": "Money can buy the best people and the finest facilities, but not success: Christian Nimmervoll on Lawrence Stroll's troubled Aston Martin empire",
+        "content": "<p>Money can buy the best people and the finest facilities, but not success: Christian Nimmervoll on Lawrence Stroll's troubled Aston Martin empire</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/83510a378c5af0f07bce1f5b2a797e99644542323a54c32a65ab1997d4a206d6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F977e2c8a651e1bf0725dda368fe78667.jpg_up.jpg",
+        "date": "Dec 7, 2026",
+        "url": "https://www.motorsport.com/f1/news/who-slept-worst-last-night-lawrence-stroll/10881206/"
+    },
+    {
+        "id": "bh99xcti7",
+        "title": "End of the crypto era? The blow that crushed bitcoin - and boosted cybersecurity stocks",
+        "excerpt": "AI hacking fears sent the leading cryptocurrency down 46% this year. Standard Chartered halved its price forecast, while the US considers broad restrictions on AI companies.",
+        "content": "<p>AI hacking fears sent the leading cryptocurrency down 46% this year. Standard Chartered halved its price forecast, while the US considers broad restrictions on AI companies.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749588",
+        "date": "Dec 7, 2026",
+        "url": "https://www.jpost.com/business-and-innovation/all-news/article-917368"
+    },
+    {
+        "id": "4ajvudk0x",
+        "title": "Meet the 23-year-old automator trying to outrun the AI tsunami",
+        "excerpt": "A 23-year-old junior hire survived her startup's layoffs, using AI to do the work of an entire team. Now she's trying to outrun her own obsolescence.",
+        "content": "<p>A 23-year-old junior hire survived her startup's layoffs, using AI to do the work of an entire team. Now she's trying to outrun her own obsolescence.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://i.insider.com/6b119c4ec7bb376ccbdddd5f?width=1200&format=jpeg",
+        "date": "Dec 7, 2026",
+        "url": "https://www.businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12"
+    },
+    {
+        "id": "jthc9p5al",
+        "title": "Stock Market Liquidity Is Draining. 36 Years Of Data.",
+        "excerpt": "We built a stock market liquidity index from 12 Fed, credit, and flow measures and tested it against every month since 1990.\r\n\n\r\n\n\n\n\n\n<!-- /wp:separator -->\n\r\n\nMy colleague, Albert Edwards at Société Générale, asked a pointed question recently in one of his \"…",
+        "content": "<p>We built a stock market liquidity index from 12 Fed, credit, and flow measures and tested it against every month since 1990.\r\n\n\r\n\n\n\n\n\n<!-- /wp:separator -->\n\r\n\nMy colleague, Albert Edwards at Société Générale, asked a pointed question recently in one of his \"…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://realinvestmentadvice.com/wp-content/uploads/2026/11/Stock-Makret-Liquidity-Index-Draining-e1794753761618.png",
+        "date": "Dec 7, 2026",
+        "url": "https://realinvestmentadvice.com/resources/blog/stock-market-liquidity-is-draining-what-does-it-mean/"
+    },
+    {
+        "id": "c6w5p2qxr",
+        "title": "Fortescue a step closer to building outback data centre",
+        "excerpt": "Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.",
+        "content": "<p>Andrew Forrest's AI ambitions move closer to reality as Fortescue secures environmental approval for its first data centre in Western Australia's Pilbara.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://live-production.wcms.abc-cdn.net.au/17e70c07cad52d7bedf26f6eed45118d?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+        "date": "Dec 7, 2026",
+        "url": "https://www.abc.net.au/news/2026-12-07/fortescue-environmental-approval-for-solomon-data-centre/107471022"
+    },
+    {
+        "id": "j3v557vs0",
+        "title": "Nikkei 225 Today: Japanese Stocks Slip as AI Fears Hit SoftBank While Kioxia Jumps on Massive Buyback Plan",
+        "excerpt": "Japan's Nikkei 225 fell 0.54% as concerns over AI investment returns pressured technology shares, while SoftBank declined, Kioxia jumped on a buyback plan and markets watched central banks.",
+        "content": "<p>Japan's Nikkei 225 fell 0.54% as concerns over AI investment returns pressured technology shares, while SoftBank declined, Kioxia jumped on a buyback plan and markets watched central banks.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://d.ibtimes.com.au/en/full/1895331/10-nikkei-225-stocks-analysts-are-watching-2026.jpg?w=1600&h=900&q=88&f=29a7c2d36026f4b8213ce3289ae5956f",
+        "date": "Dec 7, 2026",
+        "url": "https://www.ibtimes.com.au/japanese-shares-fall-ai-investment-concerns-1879956"
+    },
+    {
+        "id": "65f01oym1",
+        "title": "Hanukkah Sameach to Diaspora Jews who put it in the window",
+        "excerpt": "The point is for your children to see the candles, yes. It’s also for them to see you put them in the window, proud to be Jewish and unafraid of whoever sees them.",
+        "content": "<p>The point is for your children to see the candles, yes. It’s also for them to see you put them in the window, proud to be Jewish and unafraid of whoever sees them.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://2.a7.org/files/pictures/000/1140840.jpg",
+        "date": "Dec 7, 2026",
+        "url": "https://www.israelnationalnews.com/news/438039"
+    },
+    {
+        "id": "hovwbgflr",
+        "title": "The quantum fix that could catapult Bitcoin back higher",
+        "excerpt": "Quantum computing threatens Bitcoin’s security and could push its price towards $US20,000, but a successful upgrade to its network could trigger a sharp recovery.",
+        "content": "<p>Quantum computing threatens Bitcoin’s security and could push its price towards $US20,000, but a successful upgrade to its network could trigger a sharp recovery.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://images.thenightly.com.au/publication/C-23261119/b701e574574a2a616ea6d0444c9a337c567fbc25-16x9-x0y184w3213h1807.webp?imwidth=1200",
+        "date": "Dec 7, 2026",
+        "url": "https://thenightly.com.au/business/the-quantum-fix-that-could-catapult-bitcoin-back-higher-as-hacking-fears-cloud-tokens-price-c-23261119"
+    },
+    {
+        "id": "bkjshhqjq",
+        "title": "The no pros - the EFL managers bucking the trend",
+        "excerpt": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
+        "content": "<p>BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/9608881435c1a237d0a4c86a8088118963fd4bd021d361e443fdfadb00bcace8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F6b5992299c30f5ffb99cc4ded9f3726b.png",
+        "date": "Dec 7, 2026",
+        "url": "https://www.bbc.com/sport/football/articles/ck9d79l63e0yo"
+    },
+    {
+        "id": "oomvfywk6",
+        "title": "The no pros - the EFL managers bucking the trend",
+        "excerpt": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
+        "content": "<p>BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f286/live/143e5fc0-ed98-11f1-a094-5fdc692f3e33.png",
+        "date": "Dec 7, 2026",
+        "url": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo"
+    },
+    {
         "id": "c0qt8qxcg",
         "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
         "excerpt": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
