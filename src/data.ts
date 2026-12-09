@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "cdmkaypqn",
+        "title": "Bill Gates Says Slowing AI Might Be Wise, Warns of Cyberattacks at a Level Never Seen in History as Risks Grow",
+        "excerpt": "Bill Gates says a temporary slowdown in AI development may be worthwhile as increasingly powerful tools raise the risk of cyberattacks, biological weapons and disruption.",
+        "content": "<p>Bill Gates says a temporary slowdown in AI development may be worthwhile as increasingly powerful tools raise the risk of cyberattacks, biological weapons and disruption.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://d.ibtimes.com.au/en/full/1891735/bill-gates-reveals-he-didnt-feel-successful-decades.jpg?w=1600&h=900&q=88&f=10b291d258603c94487ffc048170babc",
+        "date": "Dec 8, 2026",
+        "url": "https://www.ibtimes.com.au/bill-gates-ai-slowdown-cyberattack-risks-1880069"
+    },
+    {
+        "id": "nhqxf8nk7",
+        "title": "Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests",
+        "excerpt": "Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enfor…",
+        "content": "<p>Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enfor…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://res.infoq.com/articles/dependable-ai-sealed-decision-manifests/en/smallimage/dependable-ai-sealed-decision-manifests-thumbnail-1796215145601.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/"
+    },
+    {
+        "id": "hefxe4i8w",
+        "title": "iQoo 16 and 16s launched in Malaysia: Up to 8,300mAh battery and Snapdragon 8 Elite Extreme Gen 6, from RM3,199",
+        "excerpt": "iQoo has officially launched its latest flagship smartphones in Malaysia with the arrival of the iQoo 16 and iQoo 16s. Besides offering flagship-level performance, the new devices boast massive batteries with capacities of over 7,500mAh, utilising second-gene…",
+        "content": "<p>iQoo has officially launched its latest flagship smartphones in Malaysia with the arrival of the iQoo 16 and iQoo 16s. Besides offering flagship-level performance, the new devices boast massive batteries with capacities of over 7,500mAh, utilising second-gene…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://soyacincau.com/wp-content/uploads/2026/12/261208-iQoo-16-malaysia-2-scaled.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://soyacincau.com/2026/12/08/iqoo-16-and-16s-malaysia-launch-price-specs-promo/"
+    },
+    {
+        "id": "af67in9nm",
+        "title": "RoboSense Reports Third Quarter 2026 Unaudited Financial Results",
+        "excerpt": "RoboSense Technology Co., Ltd (\"RoboSense\" or the \"Company\") (HKEX: 02498), a pioneering robotics technology platform company for Physical ...",
+        "content": "<p>RoboSense Technology Co., Ltd (\"RoboSense\" or the \"Company\") (HKEX: 02498), a pioneering robotics technology platform company for Physical ...</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/08/ROBOSENSE.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://en.antaranews.com/news/448443/robosense-reports-third-quarter-2026-unaudited-financial-results"
+    },
+    {
+        "id": "yvl2a5ct6",
+        "title": "Mastercard research finds Africa's SMEs are ready to grow, with nine in 10 seeing value in support to turn ambition into progress",
+        "excerpt": "Mastercard research finds Africa's SMEs are ready to grow, with nine in 10 seeing value in support to turn ambition into progresscitizen.co.za",
+        "content": "<p>Mastercard research finds Africa's SMEs are ready to grow, with nine in 10 seeing value in support to turn ambition into progresscitizen.co.za</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://media.citizen.co.za/wp-content/uploads/2026/12/SME-Case-study_SA-scaled.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://www.citizen.co.za/business/mastercard-research-finds-africas-smes-are-ready-to-grow-with-nine-in-10-seeing-value-in-support-to-turn-ambition-into-progress/"
+    },
+    {
+        "id": "13lbm5bjp",
+        "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+        "excerpt": "The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation",
+        "content": "<p>The Federal Reserve is nearly certain to lift its key interest rate this week and will likely signal at least one additional rate hike to come next year to combat worsening inflation</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://i.abcnewsfe.com/a/edd00809-fa46-4ded-8153-1ac00fa06b5f/wirestory_f0124787a6628befee2be98e9ec5fd77_16x9.jpg?w=1600",
+        "date": "Dec 8, 2026",
+        "url": "https://abcnews.com/Business/wireStory/fed-interest-rate-hike-anticipated-inflation-remaining-stubbornly-138745697"
+    },
+    {
+        "id": "flwk9jpey",
+        "title": "Mamdani wants higher taxes on the wealthy to pay for child care and free buses",
+        "excerpt": "(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city’s highest earners and most profitable companies, escalating his plan to target the wealthy a day after Governor Kathy Hochul proposed levies …",
+        "content": "<p>(Bloomberg) -- New York City Mayor Zohran Mamdani is calling for more than $8 billion a year in new taxes on the city’s highest earners and most profitable companies, escalating his plan to target the wealthy a day after Governor Kathy Hochul proposed levies …</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/03914293f28c1362ca33202286768f1d2b9636fff5cd198a3ae656256e8e1d01/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F67b4405d2f1db4f71ecdc5994669173c.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://finance.yahoo.com/economy/policy/articles/mamdani-seeks-8-billion-tax-090000871.html"
+    },
+    {
+        "id": "q6sy36kym",
+        "title": "The miracle that made the Immaculate Virgin patroness of Spain and its infantry",
+        "excerpt": "In 1585 a miracle attributed to the Immaculate Conception allowed the Spanish troops to win the Battle of Empel in Holland.",
+        "content": "<p>In 1585 a miracle attributed to the Immaculate Conception allowed the Spanish troops to win the Battle of Empel in Holland.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://cdn1.ewtn.com/image/upload/images/Immaculate_Conception_by_Peter_Paul_Rubens_CNA",
+        "date": "Dec 8, 2026",
+        "url": "https://www.ewtnnews.com/world/europe/the-miracle-that-made-the-immaculate-virgin-patroness-of-spain-and-its-infantry"
+    },
+    {
+        "id": "wk2lah24g",
+        "title": "Canada's Governor General says Gaza war crimes allegations 'very credible, very plausible'",
+        "excerpt": "Gov. Gen. Louise Arbour told CBC News that allegations of war crimes and crimes against humanity in Gaza are \"very credible, very plausible\" and that the conflict reflects the international community's failure to uphold the rules of war. She was speaking on t…",
+        "content": "<p>Gov. Gen. Louise Arbour told CBC News that allegations of war crimes and crimes against humanity in Gaza are \"very credible, very plausible\" and that the conflict reflects the international community's failure to uphold the rules of war. She was speaking on t…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://i.cbc.ca/ais/0309b537-40c6-4471-ba1a-e13448bb4aa8,1796684781824/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C155%2C2100%2C1181%29%3B",
+        "date": "Dec 8, 2026",
+        "url": "https://www.cbc.ca/news/world/louise-arbour-mideast-gaza-9.7451008"
+    },
+    {
+        "id": "fq59zpk8i",
+        "title": "Kalidas Jayaram makes his entry to Bigg Boss Malayalam 8; Grand Finale week to get a star-studded touch with Many Many Happy Returns team",
+        "excerpt": "Kalidas Jayaram, alongside his co-stars, is set to make a special appearance in the Bigg Boss house during the exhilarating Grand Finale week. As contestants gear up for the ultimate showdown, the arrival of these famous faces is sure to elevate the excitemen…",
+        "content": "<p>Kalidas Jayaram, alongside his co-stars, is set to make a special appearance in the Bigg Boss house during the exhilarating Grand Finale week. As contestants gear up for the ultimate showdown, the arrival of these famous faces is sure to elevate the excitemen…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136553613/136553613.jpg",
+        "date": "Dec 8, 2026",
+        "url": "https://timesofindia.indiatimes.com/tv/news/malayalam/kalidas-jayaram-makes-his-entry-to-bigg-boss-malayalam-8-grand-finale-week-to-get-a-star-studded-touch-with-many-many-happy-returns-team/articleshow/136553586.cms"
+    },
+    {
         "id": "wugnlbnr7",
         "title": "Who slept worst last night: Lawrence Stroll",
         "excerpt": "Money can buy the best people and the finest facilities, but not success: Christian Nimmervoll on Lawrence Stroll's troubled Aston Martin empire",
