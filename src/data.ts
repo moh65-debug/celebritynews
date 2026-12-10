@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "vigavvifz",
+        "title": "US indicts Megaspeed intermediary in Chinese Nvidia chip scam",
+        "excerpt": "Nvidia is at the heart of an ongoing scandal following revelations of CEO Jensen Huang's extramarital affairs, including with Alice Huang -- the former Megaspeed boss and suspected Chinese spy.\nThe post US indicts Megaspeed intermediary in Chinese Nvidia chip…",
+        "content": "<p>Nvidia is at the heart of an ongoing scandal following revelations of CEO Jensen Huang's extramarital affairs, including with Alice Huang -- the former Megaspeed boss and suspected Chinese spy.\nThe post US indicts Megaspeed intermediary in Chinese Nvidia chip…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.digitaljournal.com/wp-content/uploads/2026/12/1242cd3a9c33ed2933c6ea6f0cb0e4817456de4a-1.jpg",
+        "date": "Dec 9, 2026",
+        "url": "https://www.digitaljournal.com/article/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam/"
+    },
+    {
+        "id": "zcwatd6fp",
+        "title": "Congress moves to tighten chip sales to China as scrutiny of Nvidia grows",
+        "excerpt": "Congressional negotiators in the House and Senate have included provisions from three measures aimed at tightening restrictions on US chip sales to China in competing versions of an annual defense policy bill, even as broader negotiations over the legislation…",
+        "content": "<p>Congressional negotiators in the House and Senate have included provisions from three measures aimed at tightening restrictions on US chip sales to China in competing versions of an annual defense policy bill, even as broader negotiations over the legislation…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/11a3a0e48d4890c3fa7fa73a2b2aac624d3017c6dc26570016ec970661257298/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F3152dbe5-f680-4c59-b743-2eb500e933a5_3d50bab6b98724c728feedcba4307a7ceac74ffedfc108a9585e461fae2b8121.jpg",
+        "date": "Dec 9, 2026",
+        "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"
+    },
+    {
+        "id": "qexjq9o2o",
+        "title": "Iran in public shutdown over flu outbreak and gas shortages",
+        "excerpt": "Some shops and cafes are open in the capital Tehran despite the shutdown [AFP via Getty Images]\r\n\nTens of millions of people across Iran are observing an impromptu shutdown declared by the government over fuel shortages exacerbated by a war with the US and Is…",
+        "content": "<p>Some shops and cafes are open in the capital Tehran despite the shutdown [AFP via Getty Images]\r\n\nTens of millions of people across Iran are observing an impromptu shutdown declared by the government over fuel shortages exacerbated by a war with the US and Is…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg",
+        "date": "Dec 9, 2026",
+        "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o"
+    },
+    {
+        "id": "gb4d92jui",
+        "title": "EY launches Techathon 7.0, invites students to build voice-first AI solutions for India",
+        "excerpt": "EY is excited to unveil the seventh edition of its Techathon, which is dedicated to fostering innovation through voice-first AI solutions. This competition encourages students to tackle practical issues faced by individuals who speak various languages. Regist…",
+        "content": "<p>EY is excited to unveil the seventh edition of its Techathon, which is dedicated to fostering innovation through voice-first AI solutions. This competition encourages students to tackle practical issues faced by individuals who speak various languages. Regist…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136593735/136593735.jpg",
+        "date": "Dec 9, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/ey-launches-techathon-7-0-invites-students-to-build-voice-first-ai-solutions-for-india/articleshow/136593723.cms"
+    },
+    {
+        "id": "y5wjmqlz9",
+        "title": "CPSEs must become technology creators, boost local sourcing: IOC chairman",
+        "excerpt": "Indian Oil Chairman A S Sahney urged CPSEs to focus on research and development, company-wide AI adoption and domestic procurement to strengthen MSMEs and local supply chains",
+        "content": "<p>Indian Oil Chairman A S Sahney urged CPSEs to focus on research and development, company-wide AI adoption and domestic procurement to strengthen MSMEs and local supply chains</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/09/full/1796820336-7509.jpg",
+        "date": "Dec 9, 2026",
+        "url": "https://www.business-standard.com/companies/news/cpses-must-become-technology-creators-boost-local-sourcing-ioc-chairman-126120900993_1.html"
+    },
+    {
+        "id": "vo10vxqp6",
+        "title": "Wednesday: Hili dialogue",
+        "excerpt": "Welcome to a Hump Day (“Сярэдзіна тыдня” in Belarusian): Wednesday, December 9, 2026. It’s the fifth full day of Hanukah, which ends at sundown on Saturday, and National Pastry Day. Here’s a selection from the Modern Pastry Shop at Boston’s North End, my favo…",
+        "content": "<p>Welcome to a Hump Day (“Сярэдзіна тыдня” in Belarusian): Wednesday, December 9, 2026. It’s the fifth full day of Hanukah, which ends at sundown on Saturday, and National Pastry Day. Here’s a selection from the Modern Pastry Shop at Boston’s North End, my favo…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://whyevolutionistrue.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-2.02.58-PM.png",
+        "date": "Dec 9, 2026",
+        "url": "https://whyevolutionistrue.com/2026/12/09/wednesday-hili-dialogue-609/"
+    },
+    {
+        "id": "3b0xsc3s3",
+        "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
+        "excerpt": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them wit…",
+        "content": "<p>Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them wit…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://www.sciencedaily.com/images/1920/remotely-triggered-earthquakes.webp",
+        "date": "Dec 9, 2026",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
+    },
+    {
+        "id": "d5vjm1964",
+        "title": "Proposed SEC Rule on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4: A Comment from ICGN",
+        "excerpt": "This post is based on a comment letter submitted to the SEC regarding the SEC’s proposal on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4, by the International Corporate Governance Network (ICGN). Below is an excerpt of the letter with mi…",
+        "content": "<p>This post is based on a comment letter submitted to the SEC regarding the SEC’s proposal on Rescinding Shareholder Proposal Rule 14a-8 and Amending Rule 14a-4, by the International Corporate Governance Network (ICGN). Below is an excerpt of the letter with mi…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://corpgov.law.harvard.edu/wp-content/uploads/2021/03/new-shield-facebook.png",
+        "date": "Dec 9, 2026",
+        "url": "https://corpgov.law.harvard.edu/2026/12/09/proposed-sec-rule-on-rescinding-shareholder-proposal-rule-14a-8-and-amending-rule-14a-4-a-comment-from-icgn/"
+    },
+    {
+        "id": "urf2npa7g",
+        "title": "The Curious Case of the Nova Vulgata, Part 3: A Three-Year Cycle of Something Nearly Inspired",
+        "excerpt": "This is the third part of an ongoing series by Fr Romano Tommasi on the New Vulgate and its use (or lack thereof) as a liturgical text in the post-Conciliar Rite. Click here to read part one and part two.\nPaul VI holding a gospel book on his visit to Colombia…",
+        "content": "<p>This is the third part of an ongoing series by Fr Romano Tommasi on the New Vulgate and its use (or lack thereof) as a liturgical text in the post-Conciliar Rite. Click here to read part one and part two.\nPaul VI holding a gospel book on his visit to Colombia…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkkcNTAnR0fvsuSt_jidVqSF6nRoi5FW_iVYtD17NS2jnfFI1REOUowc_Ikr-uVkNBmyV804xc-iW0MXW_erMnwSWeSeE7wAZgifG4sRXO-jj1pOvKJ9oOEggfGdnlHelIiUeV-UbHuliS3H07nmZwx13n8Xcwpt3zbn9SUsJyBy1iDAAuzqsx/w1200-h630-p-k-no-nu/image.png",
+        "date": "Dec 9, 2026",
+        "url": "https://www.newliturgicalmovement.org/2026/12/the-curious-case-of-nova-vulgata-part-3.html"
+    },
+    {
+        "id": "oi9z2xzik",
+        "title": "FULL LIST: Blord, Tinubu lead Google’s most searched Nigerians in 2026",
+        "excerpt": "BLord and President Tinubu top Google’s 2026 Year in Search list of trending Nigerians, ahead of Aliko Dangote. See the full list of top trending people.\n\nRead More: https://punchng.com/full-list-blord-tinubu-lead-googles-most-searched-nigerians-in-2026/",
+        "content": "<p>BLord and President Tinubu top Google’s 2026 Year in Search list of trending Nigerians, ahead of Aliko Dangote. See the full list of top trending people.\n\nRead More: https://punchng.com/full-list-blord-tinubu-lead-googles-most-searched-nigerians-in-2026/</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/01/20070020/WhatsApp-Image-2026-01-20-at-2.15.49-AM-1200x630.jpeg",
+        "date": "Dec 9, 2026",
+        "url": "https://punchng.com/full-list-blord-tinubu-lead-googles-most-searched-nigerians-in-2026/"
+    },
+    {
         "id": "cdmkaypqn",
         "title": "Bill Gates Says Slowing AI Might Be Wise, Warns of Cyberattacks at a Level Never Seen in History as Risks Grow",
         "excerpt": "Bill Gates says a temporary slowdown in AI development may be worthwhile as increasingly powerful tools raise the risk of cyberattacks, biological weapons and disruption.",
