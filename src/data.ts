@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "6wjiuf5u7",
+        "title": "Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears",
+        "excerpt": "Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears\nThe Nasdaq Composite Index (^IXIC) heads into Thursday’s open on the defensive. AI financing worries and an inflation report due this morning are pulling technology futures lower. T…",
+        "content": "<p>Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears\nThe Nasdaq Composite Index (^IXIC) heads into Thursday’s open on the defensive. AI financing worries and an inflation report due this morning are pulling technology futures lower. T…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.biztoc.com/f81add3581599e57_s.webp",
+        "date": "Dec 10, 2026",
+        "url": "https://biztoc.com/x/f81add3581599e57"
+    },
+    {
+        "id": "iatzjc29k",
+        "title": "Credo Stock’s Big Rally Could Be Just the Beginning",
+        "excerpt": "Credo Stock’s Big Rally Could Be Just the Beginning\nCredo Technology Group (NASDAQ:CRDO | CRDO Price Prediction) sells the copper cables, optical engines and retimers that link AI accelerators together. CEO Bill Brennan describes the opportunity in larger ter…",
+        "content": "<p>Credo Stock’s Big Rally Could Be Just the Beginning\nCredo Technology Group (NASDAQ:CRDO | CRDO Price Prediction) sells the copper cables, optical engines and retimers that link AI accelerators together. CEO Bill Brennan describes the opportunity in larger ter…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.biztoc.com/b94110a5f11f8c86_s.webp",
+        "date": "Dec 10, 2026",
+        "url": "https://biztoc.com/x/b94110a5f11f8c86"
+    },
+    {
+        "id": "ftvi5ljfs",
+        "title": "Exclusive: Pastor to the Stars A.R. Bernard Finally Explains His Relationship With Donald Trump",
+        "excerpt": "The Root spoke exclusively with the founder of the Christian Cultural Center about leaving the Trump administration and why the MAGA movement is imploding.Read more...",
+        "content": "<p>The Root spoke exclusively with the founder of the Christian Cultural Center about leaving the Trump administration and why the MAGA movement is imploding.Read more...</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://assets-server.theroot.com/wp-content/uploads/2026/12/10122834/GettyImages-2219807100.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://www.theroot.com/exclusive-pastor-to-the-stars-a-r-bernard-finally-exp-2000139413"
+    },
+    {
+        "id": "tlby926pj",
+        "title": "Exclusive: Dr. A.R. Bernard Sets the Record Straight on His Relationship With Donald Trump",
+        "excerpt": "The Root spoke exclusively with the founder of the Christian Cultural Center about leaving the Trump administration and why the MAGA movement is imploding.Read more...",
+        "content": "<p>The Root spoke exclusively with the founder of the Christian Cultural Center about leaving the Trump administration and why the MAGA movement is imploding.Read more...</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://assets-server.theroot.com/wp-content/uploads/2026/12/10122834/GettyImages-2219807100.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://www.theroot.com/exclusive-dr-a-r-bernard-sets-the-record-straight-on-2000139413"
+    },
+    {
+        "id": "25jlhfvuw",
+        "title": "Lauren Laverne, 48, battled cancer and was diagnosed with a rare blood and bone marrow disorder before she announced her Desert Island Discs exit following a 'difficult' period",
+        "excerpt": "She shot to fame as the lead singer and guitarist of the rock band Kenickie in the 90s before becoming a familiar voice on the radio.",
+        "content": "<p>She shot to fame as the lead singer and guitarist of the rock band Kenickie in the 90s before becoming a familiar voice on the radio.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://i.dailymail.com/1s/2026/12/09/10/112985121-0-image-m-16_1796811191844.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16356069/Lauren-Laverne-cancer-bone-marrow-Desert-Island-Discs.html"
+    },
+    {
+        "id": "xlv5c1w8e",
+        "title": "AI startup HarmonEyes debuts new age verification tool that works by tracking eye movements",
+        "excerpt": "Many countries are getting tough about the need for age verification as they impose strict rules on who can and cannot access internet services such as social media, but if a startup called HarmonEyes gets its way, the process will soon become invisible. The …",
+        "content": "<p>Many countries are getting tough about the need for age verification as they impose strict rules on who can and cannot access internet services such as social media, but if a startup called HarmonEyes gets its way, the process will soon become invisible. The …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-08-09-49-46.png",
+        "date": "Dec 10, 2026",
+        "url": "https://siliconangle.com/2026/12/10/ai-startup-harmoneyes-debuts-new-age-verification-tool-that-works-by-tracking-eye-movements/"
+    },
+    {
+        "id": "okwlr4wic",
+        "title": "Nepal Infrastructure Summit: Agreements signed to advance five infrastructure projects",
+        "excerpt": "KATHMANDU: Agreements have been signed between various government agencies and private companies to advance five infrastructure projects during the Nepal Infrastructure Summit 2026. The agreements cover the establishment of a Green Data Centre, the developmen…",
+        "content": "<p>KATHMANDU: Agreements have been signed between various government agencies and private companies to advance five infrastructure projects during the Nepal Infrastructure Summit 2026. The agreements cover the establishment of a Green Data Centre, the developmen…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://english.khabarhub.com/wp-content/uploads/2026/12/Nepal-Infrastructure-Summit-1-1.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://english.khabarhub.com/2026/10/578765/"
+    },
+    {
+        "id": "hz3ebqpbg",
+        "title": "Nvidia slashes CEO Jensen Huang's salary to $1 after explosive China spy scandal as chip giant faces massive fines and legal battles",
+        "excerpt": "The Nvidia co-founder previously had a base salary of $1.5 million, with his total annual compensation exceeding $35 million when bonuses and stock awards were included.",
+        "content": "<p>The Nvidia co-founder previously had a base salary of $1.5 million, with his total annual compensation exceeding $35 million when bonuses and stock awards were included.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://i.dailymail.com/1s/2026/12/10/06/113004549-0-image-a-6_1796883692557.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://www.dailymail.com/yourmoney/article-16358925/Nvidia-slashes-CEO-Jensen-Huangs-salary-1-explosive-China-spy-scandal-chip-giant-faces-massive-fines-legal-battles.html"
+    },
+    {
+        "id": "321elmo5v",
+        "title": "15 Reasons Why ESSENCE Festival’s Move to Atlanta Makes More Sense Than You Think",
+        "excerpt": "From Atlanta's HBCUs and Black Hollywood to Sweet Auburn and Cascade skating, here's why the Black Mecca is ready for ESSENCE Fest.Read more...",
+        "content": "<p>From Atlanta's HBCUs and Black Hollywood to Sweet Auburn and Cascade skating, here's why the Black Mecca is ready for ESSENCE Fest.Read more...</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://assets-server.theroot.com/wp-content/uploads/2026/12/10120220/GettyImages-499591754-scaled.jpg",
+        "date": "Dec 10, 2026",
+        "url": "https://www.theroot.com/15-reasons-why-essence-festivals-move-to-atlanta-makes-2000139358"
+    },
+    {
+        "id": "6a580nae9",
+        "title": "2026: Athletes who lost their lives during or after sporting events",
+        "excerpt": "A list of athletes who died in 2026 after collapsing or being injured in competition, from marathons to football, including ex-Super Eagles striker Eneramo\n\nRead More: https://punchng.com/2026-athletes-who-lost-their-lives-during-or-after-sporting-events/",
+        "content": "<p>A list of athletes who died in 2026 after collapsing or being injured in competition, from marathons to football, including ex-Super Eagles striker Eneramo\n\nRead More: https://punchng.com/2026-athletes-who-lost-their-lives-during-or-after-sporting-events/</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://cdn.punchng.com/wp-content/uploads/2026/12/10135723/collage-maker-5_1796907443-1200x630.webp",
+        "date": "Dec 10, 2026",
+        "url": "https://punchng.com/2026-athletes-who-lost-their-lives-during-or-after-sporting-events/"
+    },
+    {
         "id": "vigavvifz",
         "title": "US indicts Megaspeed intermediary in Chinese Nvidia chip scam",
         "excerpt": "Nvidia is at the heart of an ongoing scandal following revelations of CEO Jensen Huang's extramarital affairs, including with Alice Huang -- the former Megaspeed boss and suspected Chinese spy.\nThe post US indicts Megaspeed intermediary in Chinese Nvidia chip…",
