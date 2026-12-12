@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "nkk5a2fps",
+        "title": "BJP, BJD trade barbs over AI-generated images, lodge police complaints",
+        "excerpt": "BJP and BJD in Odisha file police complaints accusing each other of sharing AI-generated deepfakes and fake images; police probe both allegations.",
+        "content": "<p>BJP and BJD in Odisha file police complaints accusing each other of sharing AI-generated deepfakes and fake images; police probe both allegations.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136657436/136657436.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://timesofindia.indiatimes.com/city/bhubaneswar/bjp-bjd-trade-barbs-over-ai-generated-images-lodge-police-complaints/articleshow/136657438.cms"
+    },
+    {
+        "id": "jkhm9w9u4",
+        "title": "WazirX on Crypto Sliding After Fed Hike Despite ETF Inflows",
+        "excerpt": "Mumbai (Maharashtra) [India], December 11: Bitcoin and Ethereum gave back some of their recent gains after the Federal Reserve raised interest rates, leaving both assets under pressure for the week. Bitcoin is at USD 46,621, down 7.63% in the last 7 days. Eth…",
+        "content": "<p>Mumbai (Maharashtra) [India], December 11: Bitcoin and Ethereum gave back some of their recent gains after the Federal Reserve raised interest rates, leaving both assets under pressure for the week. Bitcoin is at USD 46,621, down 7.63% in the last 7 days. Eth…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/full/20261211182638.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-on-crypto-sliding-after-fed-hike-despite-etf-inflows-126121101083_1.html"
+    },
+    {
+        "id": "kgz17a8z8",
+        "title": "IT sector, GCCs too small to meet India's growing employment needs: CEA",
+        "excerpt": "CEA V Anantha Nageswaran calls for greater focus on trade skills, human-centric services and agro-processing to generate employment, while highlighting the limits of IT and AI",
+        "content": "<p>CEA V Anantha Nageswaran calls for greater focus on trade skills, human-centric services and agro-processing to generate employment, while highlighting the limits of IT and AI</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/30/full/1769797285-5826.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://www.business-standard.com/economy/news/it-sector-gccs-too-small-to-meet-india-s-growing-employment-needs-cea-126121101079_1.html"
+    },
+    {
+        "id": "0yu5y1nw4",
+        "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
+        "excerpt": "\"There'll be something happening every week,\" Bill Gates said in an interview after being asked about his \"nightmare\" scenario for AI.",
+        "content": "<p>\"There'll be something happening every week,\" Bill Gates said in an interview after being asked about his \"nightmare\" scenario for AI.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://i.insider.com/6b1bfa36cc2b68f64e732936?width=1200&format=jpeg",
+        "date": "Dec 11, 2026",
+        "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12"
+    },
+    {
+        "id": "9s5nbm10w",
+        "title": "US Stock Market Live Updates: US market futures edge higher as AI sector recovers ground",
+        "excerpt": "US stock index futures reversed losses to inch higher on Friday as technology stocks recovered from the previous session's AI-driven selloff, though investors remained cautious over financing concerns in the sector and higher interest rates.",
+        "content": "<p>US stock index futures reversed losses to inch higher on Friday as technology stocks recovered from the previous session's AI-driven selloff, though investors remained cautious over financing concerns in the sector and higher interest rates.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://economictimes.indiatimes.com/thumb/msid-136657375,width-1200,height-900,resizemode-4,imglength-2576896/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-meta-tesla-micron-broadcom-dell-meta-treasury-yield-news-11th-december-2026/liveblog/136657375.cms"
+    },
+    {
+        "id": "c1ez5k4r6",
+        "title": "Toronto Maple Leafs urged to move on from Morgan Rielly after another embarrassing loss exposes deeper roster problems",
+        "excerpt": "The Toronto Maple Leafs are facing renewed pressure to make roster changes after losing 3-0 to the Dallas Stars. Daily Faceoff's Nick Alberga believes the franchise should move on from veteran defenseman Morgan Rielly as part of a wider culture change.",
+        "content": "<p>The Toronto Maple Leafs are facing renewed pressure to make roster changes after losing 3-0 to the Dallas Stars. Daily Faceoff's Nick Alberga believes the franchise should move on from veteran defenseman Morgan Rielly as part of a wider culture change.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136657089/136657089.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://timesofindia.indiatimes.com/sports/nhl/news/toronto-maple-leafs-urged-to-move-on-from-morgan-rielly-after-another-embarrassing-loss-exposes-deeper-roster-problems/articleshow/136657039.cms"
+    },
+    {
+        "id": "vrweuzd0n",
+        "title": "Rising Stars: The Root 100 2026 Honorees You Should Be Watching Now",
+        "excerpt": "If you didn't know these influential figures before The Root 100 2026 gala, here's why you should be paying attention!Read more...",
+        "content": "<p>If you didn't know these influential figures before The Root 100 2026 gala, here's why you should be paying attention!Read more...</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://assets-server.theroot.com/wp-content/uploads/2026/12/11115005/root100risingstars-scaled.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://www.theroot.com/rising-stars-the-root-100-2026-honorees-you-should-be-2000139553"
+    },
+    {
+        "id": "2isf8loza",
+        "title": "Current price of oil as of December 11, 2026",
+        "excerpt": "When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.",
+        "content": "<p>When oil prices change, it affects your energy costs—and even the price of everyday items. Here’s why.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Price-of-Oil-Dec-11.jpg",
+        "date": "Dec 11, 2026",
+        "url": "https://fortune.com/article/price-of-oil-12-11-2026/"
+    },
+    {
+        "id": "dol4ji278",
+        "title": "Jose Chameleone: Why Willy Tuva Placed Kenyan Flag Top of Uganda’s During His Burial",
+        "excerpt": "Willy Tuva’s Kenyan flag gesture at Jose Chameleone’s burial sparked confusion; publicist Slahver explains its meaning and the singer’s strong ties to Kenya.",
+        "content": "<p>Willy Tuva’s Kenyan flag gesture at Jose Chameleone’s burial sparked confusion; publicist Slahver explains its meaning and the singer’s strong ties to Kenya.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://cdn.tuko.co.ke/images/1200x675/db248c9581bc0867.jpeg?v=1",
+        "date": "Dec 11, 2026",
+        "url": "https://www.tuko.co.ke/entertainment/celebrities/649564-jose-chameleone-willy-tuva-kenyan-flag-top-ugandas-burial/"
+    },
+    {
+        "id": "o6hrsogtv",
+        "title": "Is Mercosur Unraveling?",
+        "excerpt": "Tensions within the bloc were on full display at a recent summit in Uruguay.",
+        "content": "<p>Tensions within the bloc were on full display at a recent summit in Uruguay.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://foreignpolicy.com/wp-content/uploads/2026/12/Mercosur-summit-2026-Milei-Lula-Orsi-GettyImages-2307587531.jpg?resize=1200,1200",
+        "date": "Dec 11, 2026",
+        "url": "https://foreignpolicy.com/2026/12/11/mercosur-south-america-trade-tariffs-brazil-argentina-uruguay/"
+    },
+    {
         "id": "6wjiuf5u7",
         "title": "Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears",
         "excerpt": "Nasdaq Composite Today: Inflation and AI Financing Jitters Raising Tech Fears\nThe Nasdaq Composite Index (^IXIC) heads into Thursday’s open on the defensive. AI financing worries and an inflation report due this morning are pulling technology futures lower. T…",
