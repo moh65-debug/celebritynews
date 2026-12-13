@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "vvnozexe3",
+        "title": "What happens to the liberal arts in the age of AI?",
+        "excerpt": "It’s a rite of passage for nearly every freshman at a liberal arts college in America. A beaming college president ascends the rostrum, welcomes them, and then lets them in on what the abstruse term “liberal arts” actually means. The president explains that, …",
+        "content": "<p>It’s a rite of passage for nearly every freshman at a liberal arts college in America. A beaming college president ascends the rostrum, welcomes them, and then lets them in on what the abstruse term “liberal arts” actually means. The president explains that, …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.theblaze.com/media-library/what-happens-to-the-liberal-arts-in-the-age-of-ai.jpg?id=68913265&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+        "date": "Dec 12, 2026",
+        "url": "https://www.theblaze.com/columns/opinion/what-happens-to-the-liberal-arts-in-the-age-of-ai"
+    },
+    {
+        "id": "c4byj14ho",
+        "title": "OpenAI compute CTO Uday Rudraraju meets CM Revanth Reddy, explores AI investments and partnership",
+        "excerpt": "OpenAI compute CTO Uday Rudraraju meets Telangana CM Revanth Reddy to discuss AI investments, data centers, digital security, governance and ChatGPT use; Davos talks next.",
+        "content": "<p>OpenAI compute CTO Uday Rudraraju meets Telangana CM Revanth Reddy to discuss AI investments, data centers, digital security, governance and ChatGPT use; Davos talks next.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-136678817/136678817.jpg",
+        "date": "Dec 12, 2026",
+        "url": "https://timesofindia.indiatimes.com/city/hyderabad/openai-compute-cto-uday-rudraraju-meets-cm-revanth-reddy-explores-ai-investments-and-partnership/articleshow/136678819.cms"
+    },
+    {
+        "id": "hqufryyoh",
+        "title": "OpenAI team meets Telangana CM Reddy, explores investment opportunties",
+        "excerpt": "The state government and OpenAI will also explore setting up a partnership to collaboratively build a next generation of Digital Security suite for governments and business",
+        "content": "<p>The state government and OpenAI will also explore setting up a partnership to collaboratively build a next generation of Digital Security suite for governments and business</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/130fzv/article71807558.ece/alternates/LANDSCAPE_1200/2026-09-28T160017Z_469198047_RC2ALNA80Y4G_RTRMADP_3_OPENAI-FLORIDA-INJUNCTION.JPG",
+        "date": "Dec 12, 2026",
+        "url": "https://www.thehindubusinessline.com/news/openai-team-meets-telangana-cm-reddy-explores-investment-opportunties/article71807541.ece"
+    },
+    {
+        "id": "c8y3fzoas",
+        "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+        "excerpt": "NEW YORK, Dec 12 : In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carr…",
+        "content": "<p>NEW YORK, Dec 12 : In May, an OpenAI model solved an 80-year-old mathematical puzzle known as the planar unit distance problem. In September, another model cracked the Navier-Stokes existence and smoothness problem, one of seven Millennium Prize Problems carr…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://dam.mediacorp.sg/image/upload/s--KdtlQ93W--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-12T110305Z_1_LYNXMPEMBB08J_RTROPTP_3_OPENAI-MODEL.JPG?itok=ihM_yXkT",
+        "date": "Dec 12, 2026",
+        "url": "https://www.channelnewsasia.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-6711951"
+    },
+    {
+        "id": "k8ueawh36",
+        "title": "UNC basketball vs Georgetown live updates, start time, channel, streaming",
+        "excerpt": "It's UNC basketball vs. Georgetown. Follow our score updates, stats and highlights from Capital One Arena in Washington, D.C.",
+        "content": "<p>It's UNC basketball vs. Georgetown. Follow our score updates, stats and highlights from Capital One Arena in Washington, D.C.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/43dde7c7175a45416e3504352c2b209b215dd4c7b53fa1072a6854df4f5c7c1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-fayetteville-observer%2F29509813bc6e1b286ddcd9836b38c2e0.jpg",
+        "date": "Dec 12, 2026",
+        "url": "https://www.fayobserver.com/story/sports/college/acc/2026/12/12/unc-georgetown-college-basketball-score-updates-highlights-analysis--live/93079413007/"
+    },
+    {
+        "id": "e7cglidko",
+        "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
+        "excerpt": "Aleksandar Vučić warns the Russia-Ukraine war likely won't end soon despite Donald Trump's peace efforts, pointing to spring 2027 as potentially decisive.",
+        "content": "<p>Aleksandar Vučić warns the Russia-Ukraine war likely won't end soon despite Donald Trump's peace efforts, pointing to spring 2027 as potentially decisive.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/Vucic-trump.jpg",
+        "date": "Dec 12, 2026",
+        "url": "https://www.foxnews.com/world/exclusive-former-balkan-leader-delivers-grim-ukraine-war-prediction-trump-pushes-peace"
+    },
+    {
+        "id": "2e1srz1db",
+        "title": "Who goes next? Trump’s Cabinet faces exit pressure before Dem Senate takeover",
+        "excerpt": "Donald Trump is eyeing a replacement for Pete Hegseth as Venezuela strikes and prolonged Iran engagement raise questions about the Defense secretary.",
+        "content": "<p>Donald Trump is eyeing a replacement for Pete Hegseth as Venezuela strikes and prolonged Iran engagement raise questions about the Defense secretary.</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/donald-trump-cabinet.jpg",
+        "date": "Dec 12, 2026",
+        "url": "https://www.foxnews.com/politics/trump-cabinet-faces-exit-pressure-dem-senate-takeover"
+    },
+    {
+        "id": "46edq367a",
+        "title": "Who Owns Harry Potter?",
+        "excerpt": "Katy Waldman writes about the commercial success of HBO’s new “Harry Potter” being virtually guaranteed, but the story’s soul, and opinions on its creator, J. K. Rowling, are up for grabs.",
+        "content": "<p>Katy Waldman writes about the commercial success of HBO’s new “Harry Potter” being virtually guaranteed, but the story’s soul, and opinions on its creator, J. K. Rowling, are up for grabs.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://media.newyorker.com/photos/6b1c6ac336ada94a1d14cd81/16:9/w_2560,h_1440,c_limit/Final_Hero_Web_03_5MB.gif",
+        "date": "Dec 12, 2026",
+        "url": "https://www.newyorker.com/culture/the-weekend-essay/who-owns-harry-potter"
+    },
+    {
+        "id": "8ye4w1sde",
+        "title": "Weekend reads: More papers by UCLA economist under scrutiny; Autism editor ‘apologetic’ over vaccine schedule paper; China doubles down on gene therapy",
+        "excerpt": "If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: U.S. senators, rep ask Federal Trade Commission to investigate journal publishers More papers by UCLA economist under question afte…",
+        "content": "<p>If your week flew by — we know ours did — catch up here with what you might have missed. The week at Retraction Watch featured: U.S. senators, rep ask Federal Trade Commission to investigate journal publishers More papers by UCLA economist under question afte…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://retractionwatch.com/wp-content/uploads/2024/01/rw.jpeg",
+        "date": "Dec 12, 2026",
+        "url": "https://retractionwatch.com/2026/12/12/weekend-reads-papers-ucla-economist-under-scrutiny-autism-editor-apologetic-vaccine-schedule-paper-china-gene-therapy/"
+    },
+    {
+        "id": "7nsq5oaiz",
+        "title": "Quote of the Day by Confucius, \"A superior and ideal man is modest in his speech, but exceeds in his actions.”",
+        "excerpt": "Confucius, born in Lu in 551 BCE, taught that morality and education could shape society. His ideas stressed humaneness, conduct, family respect, learning and leadership through virtue rather than force. He travelled with disciples, advising rulers, but gaine…",
+        "content": "<p>Confucius, born in Lu in 551 BCE, taught that morality and education could shape society. His ideas stressed humaneness, conduct, family respect, learning and leadership through virtue rather than force. He travelled with disciples, advising rulers, but gaine…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136678630/136678630.jpg",
+        "date": "Dec 12, 2026",
+        "url": "https://timesofindia.indiatimes.com/life-style/books/features/quote-of-the-day-by-confucius-a-superior-and-ideal-man-is-modest-in-his-speech-but-exceeds-in-his-actions-/articleshow/136678612.cms"
+    },
+    {
         "id": "nkk5a2fps",
         "title": "BJP, BJD trade barbs over AI-generated images, lodge police complaints",
         "excerpt": "BJP and BJD in Odisha file police complaints accusing each other of sharing AI-generated deepfakes and fake images; police probe both allegations.",
