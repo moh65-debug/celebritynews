@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "g1jmneqkn",
+        "title": "Prime Minister putting British values back on the world stage as he heads to G20 in Miami",
+        "excerpt": "The Prime Minister will join the leaders of the world’s largest economies at the G20 Leaders’ Summit in Miami on the 14th and 15th of December.",
+        "content": "<p>The Prime Minister will join the leaders of the world’s largest economies at the G20 Leaders’ Summit in Miami on the 14th and 15th of December.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://assets.publishing.service.gov.uk/media/5a37daeaed915d5a5f96602b/s960_number10.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://www.gov.uk/government/news/prime-minister-putting-british-values-back-on-the-world-stage-as-he-heads-to-g20-in-miami"
+    },
+    {
+        "id": "r42gdpesa",
+        "title": "IAF gets refurbished AN-32 cargo aircraft from Kanpur depot",
+        "excerpt": "Defence minister Rajnath Singh hands over refurbished AN-32 cargo aircraft to IAF in Kanpur; depot overhauls fleet used for logistics, evacuation and drops.",
+        "content": "<p>Defence minister Rajnath Singh hands over refurbished AN-32 cargo aircraft to IAF in Kanpur; depot overhauls fleet used for logistics, evacuation and drops.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/iaf-gets-refurbished-an-32-cargo-aircraft-from-kanpur-depot/articleshow/136700871.cms"
+    },
+    {
+        "id": "ywifc5h4t",
+        "title": "Rishi Sunak hints at contesting 2029 UK general election, says voters' support made decision easy",
+        "excerpt": "Rishi Sunak says he will contest the next UK general election, citing North Yorkshire's support. After his party lost power in 2024, residents welcomed him and his family, strengthening his decision. He said twelve years in North Yorkshire shaped his values a…",
+        "content": "<p>Rishi Sunak says he will contest the next UK general election, citing North Yorkshire's support. After his party lost power in 2024, residents welcomed him and his family, strengthening his decision. He said twelve years in North Yorkshire shaped his values a…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136700527/136700527.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://timesofindia.indiatimes.com/world/uk/rishi-sunak-hints-at-contesting-2029-uk-general-election-says-voters-support-made-decision-easy/articleshow/136700258.cms"
+    },
+    {
+        "id": "6tna9x4a7",
+        "title": "Why Centering Women Makes Good Immigration Policy",
+        "excerpt": "When the nation’s newly elected leaders take office next month—including record-breaking numbers of women—addressing the Trump administration’s harmful immigration policies must be an urgent priority.\nAs lawmakers consider how to undo the damage, they must ce…",
+        "content": "<p>When the nation’s newly elected leaders take office next month—including record-breaking numbers of women—addressing the Trump administration’s harmful immigration policies must be an urgent priority.\nAs lawmakers consider how to undo the damage, they must ce…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://msmagazine.com/wp-content/uploads/2026/12/GettyImages-2308727574.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://msmagazine.com/2026/12/13/feminist-immigration-policy-women-congress-ice-asylum-citizenship/"
+    },
+    {
+        "id": "r5dh2a2qw",
+        "title": "Shantanu Maheshwari, Zareen Khan and others celebrate fitness and community spirit at an event in Malad",
+        "excerpt": "The third Sunday of the 10th edition of Malad Masti 2026 saw several film and television celebrities, singers and performers come together for a morning",
+        "content": "<p>The third Sunday of the 10th edition of Malad Masti 2026 saw several film and television celebrities, singers and performers come together for a morning</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136700411/136700411.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/shantanu-maheshwari-zareen-khan-and-others-celebrate-fitness-and-community-spirit-at-an-event-in-malad/articleshow/136700160.cms"
+    },
+    {
+        "id": "8i15hvlqx",
+        "title": "Links 12/13/2026",
+        "excerpt": "Our prostrated daily links: Oldest woman dies, Netanyahu-stoked protests, Milwaukee massacre, Serbia blast, broke Ukraine, vapor hazard, US Gulf transit handwave, Trump gets Copyright office, China defends surplus, online betting risks, dark factories kill jo…",
+        "content": "<p>Our prostrated daily links: Oldest woman dies, Netanyahu-stoked protests, Milwaukee massacre, Serbia blast, broke Ukraine, vapor hazard, US Gulf transit handwave, Trump gets Copyright office, China defends surplus, online betting risks, dark factories kill jo…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.nakedcapitalism.com/wp-content/uploads/2026/12/Screenshot-2026-12-12-at-9.52.26%E2%80%AFPM.png",
+        "date": "Dec 13, 2026",
+        "url": "https://www.nakedcapitalism.com/2026/12/links-12-13-2026.html"
+    },
+    {
+        "id": "tarhm2np2",
+        "title": "Karan Johar reveals why 'Koffee With Karan' is ending despite 'huge' numbers; says actors are now afraid of PR nightmares and no longer candid",
+        "excerpt": "After launching in 2004 with Shah Rukh Khan and Kajol, Koffee With Karan is approaching its final chapter: Karan Johar says season nine will be the last. He points to guests’ growing caution, shaped by online criticism and publicity teams, as a reason the onc…",
+        "content": "<p>After launching in 2004 with Shah Rukh Khan and Kajol, Koffee With Karan is approaching its final chapter: Karan Johar says season nine will be the last. He points to guests’ growing caution, shaped by online criticism and publicity teams, as a reason the onc…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136700042/136700042.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/karan-johar-reveals-why-koffee-with-karan-is-ending-despite-huge-numbers-says-actors-are-now-afraid-of-pr-nightmares-and-no-longer-candid/articleshow/136699832.cms"
+    },
+    {
+        "id": "wppqaw6yo",
+        "title": "Thousands rally against Israel's new government after Netanyahu's call to protest",
+        "excerpt": "By Miro Maman TEL AVIV, Dec 13 (Reuters) - Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government, and dozens were arrested as they ‌blocked a highway overnight into Sunday, after former prime minister Benjamin Netanyahu ‌ur…",
+        "content": "<p>By Miro Maman TEL AVIV, Dec 13 (Reuters) - Thousands of right-wing demonstrators rallied in Tel Aviv against Israel's new government, and dozens were arrested as they ‌blocked a highway overnight into Sunday, after former prime minister Benjamin Netanyahu ‌ur…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/d492afd0b2a5b14a4e63a320054ed0b1e48472b129e33e5a670fb16ecf94307e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F2e4b3952f81ac0c4a54a2f9f2e8e95ce.jpg_up.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://www.yahoo.com/news/articles/netanyahu-says-weve-only-just-113644575.html"
+    },
+    {
+        "id": "vyvwus52l",
+        "title": "G20 must remember Russia is the 'aggressor' - Zelensky",
+        "excerpt": "Ukraine's Volodymyr Zelensky urged world leaders today to remember Moscow started the war in his country, after news Russia's Vladimir Putin will join the G20 summit via video link.",
+        "content": "<p>Ukraine's Volodymyr Zelensky urged world leaders today to remember Moscow started the war in his country, after news Russia's Vladimir Putin will join the G20 summit via video link.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.rte.ie/images/0021e3d7-1600.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://www.rte.ie/news/world/2026/1213/1602747-g20-ukraine-russia/"
+    },
+    {
+        "id": "6qo1xybia",
+        "title": "A Se'nnight of Steyn: December 6-12",
+        "excerpt": "We have a full slate of seasonal programming coming up in the next fortnight, including our annual presentation of Christmas Eve Lessons and Carols. On Friday, Mark presented the first of this year's seasonal Tales for Our Time, and the eighty-third",
+        "content": "<p>We have a full slate of seasonal programming coming up in the next fortnight, including our annual presentation of Christmas Eve Lessons and Carols. On Friday, Mark presented the first of this year's seasonal Tales for Our Time, and the eighty-third</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://www.steynonline.com/pics/6007.jpg",
+        "date": "Dec 13, 2026",
+        "url": "https://www.steynonline.com/16578/a-sennight-of-steyn-december-6-12"
+    },
+    {
         "id": "vvnozexe3",
         "title": "What happens to the liberal arts in the age of AI?",
         "excerpt": "It’s a rite of passage for nearly every freshman at a liberal arts college in America. A beaming college president ascends the rostrum, welcomes them, and then lets them in on what the abstruse term “liberal arts” actually means. The president explains that, …",
