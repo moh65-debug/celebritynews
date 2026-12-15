@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "rfsgzvl09",
+        "title": "Warjri clan felicitates achievers at annual assembly",
+        "excerpt": "Seng Kur Warjri holds annual assembly in Wahlang, East Khasi Hills, felicitates achievers in academics, music and sports, and elects new executive body.",
+        "content": "<p>Seng Kur Warjri holds annual assembly in Wahlang, East Khasi Hills, felicitates achievers in academics, music and sports, and elects new executive body.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-72,width-1280,height-720,msid-47529300/47529300.jpg",
+        "date": "Dec 14, 2026",
+        "url": "https://timesofindia.indiatimes.com/city/guwahati/warjri-clan-felicitates-achievers-at-annual-assembly/articleshow/136738097.cms"
+    },
+    {
+        "id": "hzk6ntdxl",
+        "title": "Apple is delaying Siri Recap and Live Rewind",
+        "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and…",
+        "content": "<p>Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+        "date": "Dec 14, 2026",
+        "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+    },
+    {
+        "id": "h0got3x9j",
+        "title": "Melania Trump teams up with UN nuclear watchdog to teach kids about the power of the atom",
+        "excerpt": "IAEA Director General Rafael Grossi set a target of a million students to join the program worldwide by 2030",
+        "content": "<p>IAEA Director General Rafael Grossi set a target of a million students to join the program worldwide by 2030</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42581069.jpg?quality=75&strip=all&w=1200",
+        "date": "Dec 14, 2026",
+        "url": "https://nypost.com/2026/12/14/us-news/melania-trump-teams-up-with-un-nuclear-watchdog-to-teach-kids-about-the-power-of-the-atom/"
+    },
+    {
+        "id": "jdqsf9gls",
+        "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
+        "excerpt": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
+        "content": "<p>Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg?resize=1200,675",
+        "date": "Dec 14, 2026",
+        "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/"
+    },
+    {
+        "id": "7m9w2jl10",
+        "title": "The editors of Girl Reader select: What to do, read, watch and shop",
+        "excerpt": "A new anthology dedicated to girl theory features writing by Alex Quicho, Amy Ireland, Bogna Konior and more – here, editors Mela Miekus and Mita Medri share their most girl-coded recommendations",
+        "content": "<p>A new anthology dedicated to girl theory features writing by Alex Quicho, Amy Ireland, Bogna Konior and more – here, editors Mela Miekus and Mita Medri share their most girl-coded recommendations</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images-prod.dazeddigital.com/1200/0-0-2088-1392/azure/dazed-prod/1460/1/1461508.png",
+        "date": "Dec 14, 2026",
+        "url": "https://www.dazeddigital.com/life-culture/article/71530/1/mela-miekus-mita-medri-editors-girl-theory-reader-syllabus-recommendations"
+    },
+    {
+        "id": "08fxw16iq",
+        "title": "Canadiens Preview: Dobes Starts, Engstrom Replaces Reinbacher",
+        "excerpt": "The Montreal Canadiens (16-12-6) will host the Edmonton Oilers (24-7-4 ) on Monday Night, with puck drop scheduled for 7:30 […]",
+        "content": "<p>The Montreal Canadiens (16-12-6) will host the Edmonton Oilers (24-7-4 ) on Monday Night, with puck drop scheduled for 7:30 […]</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/16755f8e58bfbf901837c128389298aeccae6f886a002087a0eb022bef38c39a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportsnaut_articles_397%2F45b407999e3b7bdde18ae995f5e0e5ae.jpg",
+        "date": "Dec 14, 2026",
+        "url": "https://sportsnaut.com/nhl/montreal-canadiens/canadiens-oilers-preview-dobes-engstrom-reinbacher"
+    },
+    {
+        "id": "mp7fuoc27",
+        "title": "Melania Trump takes 'fostering the future together' to G20 Miami, hosts spouses of world leaders",
+        "excerpt": "<p>While US President Donald Trump hosts world leaders at the G20 summit in Florida, First Lady Melania Trump is bringing her own global initiative into focus. She hosted the spouses of G20 leaders for an event under her 'Fostering the Future Together' initia…",
+        "content": "<p><p>While US President Donald Trump hosts world leaders at the G20 summit in Florida, First Lady Melania Trump is bringing her own global initiative into focus. She hosted the spouses of G20 leaders for an event under her 'Fostering the Future Together' initia…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/msid-136737945,width-1200,height-900,overlay-economictimes/news/international/world-news/melania-trump-takes-fostering-the-future-together-to-g20-miami-hosts-spouses-of-world-leaders.jpg",
+        "date": "Dec 14, 2026",
+        "url": "https://economictimes.indiatimes.com/news/international/world-news/melania-trump-takes-fostering-the-future-together-to-g20-miami-hosts-spouses-of-world-leaders/videoshow/136737945.cms"
+    },
+    {
+        "id": "7lgw97ci0",
+        "title": "How much autonomy should AI systems have? A researcher weighs in",
+        "excerpt": "Prudvi Saisaran Ponduru has built his career around a question that grows increasingly important as software gains independence: how much autonomy is safe to give a machine? An artificial intelligence system can perform well during testing and then become unr…",
+        "content": "<p>Prudvi Saisaran Ponduru has built his career around a question that grows increasingly important as software gains independence: how much autonomy is safe to give a machine? An artificial intelligence system can perform well during testing and then become unr…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.digitaljournal.com/wp-content/uploads/2026/12/TechTO-11-19.png",
+        "date": "Dec 14, 2026",
+        "url": "https://www.digitaljournal.com/article/how-much-autonomy-should-ai-systems-have-a-researcher-weighs-in/"
+    },
+    {
+        "id": "py7ge76yk",
+        "title": "John Cena Classic Results & Highlights: Cody Rhodes vs. Zilla Fatu (12/14/26)",
+        "excerpt": "WWE is back with this week’s edition of WWE Raw on Netflix, and it’s time for the John Cena Classic. Monday’s episode […]",
+        "content": "<p>WWE is back with this week’s edition of WWE Raw on Netflix, and it’s time for the John Cena Classic. Monday’s episode […]</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/75f77a853d59beafe2c59167719dcda510731a9a1785c37a52e0ed64e55a604f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportsnaut_articles_397%2Fece1f15d98cec045b8e2275a7d46152f.jpg",
+        "date": "Dec 14, 2026",
+        "url": "https://sportsnaut.com/wwe/john-cena-classic-results-highlights-cody-rhodes-vs-zilla-fatu-12-14-26"
+    },
+    {
+        "id": "w35ilq9p6",
+        "title": "A Novel Way to Recover the Equity Term Structure",
+        "excerpt": "What is the connection between maturity and risk compensation in equity markets? It is a central question in asset pricing, shedding light on investor preferences, expectations, and risks in the economy. However, the direct measurement of maturity-specific ex…",
+        "content": "<p>What is the connection between maturity and risk compensation in equity markets? It is a central question in asset pricing, shedding light on investor preferences, expectations, and risks in the economy. However, the direct measurement of maturity-specific ex…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://libertystreeteconomics.newyorkfed.org/wp-content/uploads/sites/2/2026/11/LSE_2026_novel-way-recover_jankauskas_460.jpg",
+        "date": "Dec 14, 2026",
+        "url": "https://libertystreeteconomics.newyorkfed.org/2026/12/a-novel-way-to-recover-the-equity-term-structure/"
+    },
+    {
         "id": "g1jmneqkn",
         "title": "Prime Minister putting British values back on the world stage as he heads to G20 in Miami",
         "excerpt": "The Prime Minister will join the leaders of the world’s largest economies at the G20 Leaders’ Summit in Miami on the 14th and 15th of December.",
