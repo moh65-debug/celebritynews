@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "raco58euz",
+        "title": "US trade deal gives India strategic GPU, electronics fillip",
+        "excerpt": "Up to $150 billion-200 billion of the trade deal’s goal of India buying $500 billion worth of goods from the US in five years could come from the import of chips and associated networking equipment for data centres",
+        "content": "<p>Up to $150 billion-200 billion of the trade deal’s goal of India buying $500 billion worth of goods from the US in five years could come from the import of chips and associated networking equipment for data centres</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/15/1600x900/logo/IndiaUS_Trade_1797332063384_z5dE_1797332063510_OjdP_6e945a6f-dd15-4be5-91d6-9e7bc254d394_9U4u.png",
+        "date": "Dec 15, 2026",
+        "url": "https://www.livemint.com/companies/news/us-trade-deal-india-strategic-gpu-electronics-fillip-11797329105689.html"
+    },
+    {
+        "id": "o2rr5fkaa",
+        "title": "Probus raises ₹65 crore from Pentara Capital, eyes ₹155 crore more funding",
+        "excerpt": "The investment will help Probus strengthen its technology infrastructure, expand its insurance distribution network and enhance its artificial intelligence capabilities",
+        "content": "<p>The investment will help Probus strengthen its technology infrastructure, expand its insurance distribution network and enhance its artificial intelligence capabilities</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/15/full/1797332188-5498.jpg",
+        "date": "Dec 15, 2026",
+        "url": "https://www.business-standard.com/companies/news/probus-raises-65-crore-from-pentara-capital-eyes-155-crore-more-funding-126121500863_1.html"
+    },
+    {
+        "id": "lbenqmv6r",
+        "title": "TCL unveils 163-inch MAX163M Micro LED display in India",
+        "excerpt": "TCL has introduced its 163-inch MAX163M Micro LED display in India, with a Reliance Digital installation in Gurugram now open to the public. Touted as the country’s first display of its size and type, it packs more than 24.88 million self-emissive chips, true…",
+        "content": "<p>TCL has introduced its 163-inch MAX163M Micro LED display in India, with a Reliance Digital installation in Gurugram now open to the public. Touted as the country’s first display of its size and type, it packs more than 24.88 million self-emissive chips, true…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136755596/136755596.jpg",
+        "date": "Dec 15, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcl-unveils-163-inch-max163m-micro-led-display-in-india/articleshow/136755544.cms"
+    },
+    {
+        "id": "ew90ioq9h",
+        "title": "Türkiye, Albania seek to strengthen economic ties at Tirana meeting",
+        "excerpt": "Türkiye and Albania are seeking to strengthen their economic and commercial ties as government officials and business leaders prepare to gather in Tirana on Dec. 17 for a Joint Economic and Trade Committee (JETCO) meeting and a business forum.",
+        "content": "<p>Türkiye and Albania are seeking to strengthen their economic and commercial ties as government officials and business leaders prepare to gather in Tirana on Dec. 17 for a Joint Economic and Trade Committee (JETCO) meeting and a business forum.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://image.hurimg.com/i/hurriyet/75/650x400/6b211beb9a7be0d9c9fab190.jpg",
+        "date": "Dec 15, 2026",
+        "url": "https://www.hurriyetdailynews.com/turkiye-albania-seek-to-strengthen-economic-ties-at-tirana-meeting-230583"
+    },
+    {
+        "id": "1lw40hx4t",
+        "title": "The dollar's big comeback shows US exceptionalism is still alive. But stocks might pay the price.",
+        "excerpt": "A stronger dollar can squeeze corporate profits. Here's what investors should watch in 2027.",
+        "content": "<p>A stronger dollar can squeeze corporate profits. Here's what investors should watch in 2027.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://i.insider.com/6b20c4974fa8f1b815ac2888?width=1200&format=jpeg",
+        "date": "Dec 15, 2026",
+        "url": "https://www.businessinsider.com/us-dollar-rebound-american-exceptionalism-stock-market-outlook-fed-rates-2026-12"
+    },
+    {
+        "id": "4c5lyd3y3",
+        "title": "Merriam-Webster names ‘agency’ its 2026 'Word of the Year' and AI has everything to do with it",
+        "excerpt": "Merriam-Webster selected “agency” as its 2026 Word of the Year, reflecting growing unease over artificial intelligence and human autonomy. The choice followed 2025’s “slop,” a label for frustration with low-quality AI content online. As software took on calen…",
+        "content": "<p>Merriam-Webster selected “agency” as its 2026 Word of the Year, reflecting growing unease over artificial intelligence and human autonomy. The choice followed 2025’s “slop,” a label for frustration with low-quality AI content online. As software took on calen…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136755306/136755306.jpg",
+        "date": "Dec 15, 2026",
+        "url": "https://timesofindia.indiatimes.com/etimes/trending/merriam-webster-names-agency-its-2026-word-of-the-year-and-ai-has-everything-to-do-with-it/articleshow/136755067.cms"
+    },
+    {
+        "id": "3ftesplrq",
+        "title": "A Wall Street CIO sees the S&P 500 rallying 41% in 2027. Here are his 2 moves to ride the rally.",
+        "excerpt": "S&P 500 10,000 is coming in 2027, according to Federated Hermes.",
+        "content": "<p>S&P 500 10,000 is coming in 2027, according to Federated Hermes.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://i.insider.com/6b2053334fa8f1b815ac26c5?width=1200&format=jpeg",
+        "date": "Dec 15, 2026",
+        "url": "https://www.businessinsider.com/where-to-invest-2027-sp500-outlook-rally-agentic-ai-stocks-2026-12"
+    },
+    {
+        "id": "lipyr8svc",
+        "title": "When Trump and Xi dine, accountability and alliances will be on the menu",
+        "excerpt": "Trump hosts Xi Jinping at his Doral resort for the G20 as the trade truce nears its January lapse, with critical minerals and supply chains at stake.",
+        "content": "<p>Trump hosts Xi Jinping at his Doral resort for the G20 as the trade truce nears its January lapse, with critical minerals and supply chains at stake.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/xi-jinping-trump-g0.jpg",
+        "date": "Dec 15, 2026",
+        "url": "https://www.foxnews.com/opinion/trump-xi-dine-accountability-alliances-menu"
+    },
+    {
+        "id": "103190jgm",
+        "title": "Putin commits staggering sums to war machine as Trump seeks to end the bloodshed",
+        "excerpt": "An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal.",
+        "content": "<p>An EU report says Vladimir Putin's 2027 budget commits 44% of federal spending to defense, security and policing as Donald Trump pushes a peace deal.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2024/08/Putin-5.png",
+        "date": "Dec 15, 2026",
+        "url": "https://www.foxnews.com/world/putin-commits-259b-defense-security-2027-trump-pushes-ukraine-peace-deal"
+    },
+    {
+        "id": "jk2r6o2ud",
+        "title": "This Telecom Giant Charges Some Alaska Schools $80,000 or More Per Student for Internet",
+        "excerpt": "Government subsidy rules have allowed GCI to box out competitors, and it charges some districts rates that rank among the highest in the country. A former company official described GCI’s approach as: “What do we think we can get away with?”",
+        "content": "<p>Government subsidy rules have allowed GCI to box out competitors, and it charges some districts rates that rank among the highest in the country. A former company official described GCI’s approach as: “What do we think we can get away with?”</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://www.propublica.org/wp-content/uploads/2026/12/M-Lester_AK-Telecom_261118Tuluksak037.jpg?resize=2000,1333",
+        "date": "Dec 15, 2026",
+        "url": "https://www.propublica.org/article/alaska-schools-internet-gci"
+    },
+    {
         "id": "rfsgzvl09",
         "title": "Warjri clan felicitates achievers at annual assembly",
         "excerpt": "Seng Kur Warjri holds annual assembly in Wahlang, East Khasi Hills, felicitates achievers in academics, music and sports, and elects new executive body.",
