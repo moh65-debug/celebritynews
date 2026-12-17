@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "8ar30f2f4",
+        "title": "Drought Forecasting Pilot: Andrew Ma builds AI drought system; 100-unit pilot planned",
+        "excerpt": "After seeing drought threaten Oregon fruit farms during childhood visits, teenager Andrew Ma set out to help small growers protect their livelihoods with ADAPT. He interviewed farmers, studied machine learning, and consulted Portland State University hydrolog…",
+        "content": "<p>After seeing drought threaten Oregon fruit farms during childhood visits, teenager Andrew Ma set out to help small growers protect their livelihoods with ADAPT. He interviewed farmers, studied machine learning, and consulted Portland State University hydrolog…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136751209/136751209.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://timesofindia.indiatimes.com/world/us/small-farmers-can-lose-entire-harvests-when-drought-arrives-unexpectedly-oregon-teenager-andrew-ma-developed-an-ai-powered-early-warning-system-that-predicts-drought-risks-weeks-or-months-in-advance-with-reported-accuracy-of-up-to-93/articleshow/136751178.cms"
+    },
+    {
+        "id": "ncwg0s78a",
+        "title": "China, US agree to cooperate on chips in Xi-Trump talks",
+        "excerpt": "China and the US should \"remain committed to their constructive relationship of strategic stability\", President Xi Jinping was quoted by Xinhua as saying.",
+        "content": "<p>China and the US should \"remain committed to their constructive relationship of strategic stability\", President Xi Jinping was quoted by Xinhua as saying.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://dam.mediacorp.sg/image/upload/s--CZaJR4tJ--/c_crop,h_1125,w_2000,x_0,y_62/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/16/afp_20261215_e2mb6rh_v2_highres_776603215_mod.jpg?itok=CFodVT_v",
+        "date": "Dec 16, 2026",
+        "url": "https://www.channelnewsasia.com/east-asia/china-us-trump-xi-talks-ai-chip-cooperation-6719536"
+    },
+    {
+        "id": "5t0ya3w12",
+        "title": "China held a high-tech military equipment exhibition and scared America (photos)",
+        "excerpt": "From anti-submarine helicopters, uncrewed combat jet fighters, and drones of various sizes to combat humanoid robots, a range of cutting-edge military equipment of the Chinese armed forces has been unveiled this week at the country's premier air show. Held in…",
+        "content": "<p>From anti-submarine helicopters, uncrewed combat jet fighters, and drones of various sizes to combat humanoid robots, a range of cutting-edge military equipment of the Chinese armed forces has been unveiled this week at the country's premier air show. Held in…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_u6s51x51aBZWI_tP5QbOUdsfs1ZDBfZl3TdmrB2iVk8VhYcVqpwtQCRe_NwSbtgS--0FAnF3yncm1RuuMFSqvezDYRHjfJeDyppJjgCIp1zNeljxYk7VhBr9AVKzRKWNuwjN0Pr8-CVtO1yO8paWBY1Vdtw1ISrceTGe8=w1200-h675-p-k-no-nu",
+        "date": "Dec 16, 2026",
+        "url": "https://english.gossiplankanews.com/2026/12/china-held-high-tech-military-equipment.html"
+    },
+    {
+        "id": "2czncv42c",
+        "title": "Amazon makes it clear to New York City Council and Mayor Zohran Mamdani: If Delivery Protection Act passes, 5,000 employees will lose their jobs, read full statement",
+        "excerpt": "Amazon warns New York's proposed law could eliminate 5,000 jobs and relocate delivery operations citywide. The bill would restrict subcontracting and communications, setting warehouse, safety, and employment rules for companies. Amazon argues rules could limi…",
+        "content": "<p>Amazon warns New York's proposed law could eliminate 5,000 jobs and relocate delivery operations citywide. The bill would restrict subcontracting and communications, setting warehouse, safety, and employment rules for companies. Amazon argues rules could limi…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136777608/136777608.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/amazon-makes-it-clear-to-new-york-city-council-and-mayor-zohran-mamdani-if-delivery-protection-act-passes-5000-employees-will-lose-their-jobs-read-full-statement/articleshow/136777467.cms"
+    },
+    {
+        "id": "rj55s06jl",
+        "title": "Agu and Brawley named FWAA second team All America",
+        "excerpt": "ALBUQUERQUE, N.M. (KRQE) – For the first time in program history, a pair of Lobo football players have picked up second-team All-American honors in the same season. Mountain West Defensive Player of the Year Darren Agu and Jim Thorpe Award semifinalist Austin…",
+        "content": "<p>ALBUQUERQUE, N.M. (KRQE) – For the first time in program history, a pair of Lobo football players have picked up second-team All-American honors in the same season. Mountain West Defensive Player of the Year Darren Agu and Jim Thorpe Award semifinalist Austin…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/3ffb01e7467652db6ab72fbcaa2f97f1ea0e7b3b39a5f37832e16cb47bfc94e7/lightyear_networkapi/resizefill_w576_h720%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkrqe_albuquerque_articles_976%2F668ff3f22fb4d3a6337a4af74ea1da15.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://www.krqe.com/news/community/agu-and-brawley-named-fwaa-second-team-all-america/"
+    },
+    {
+        "id": "jmj8mpatr",
+        "title": "Trump hits out at Zelensky as Ukraine divides G20 leaders",
+        "excerpt": "Donald Trump has accused Volodymyr Zelensky of rejecting a peace deal and defended his relationship with Vladimir Putin at a G20 summit in Miami that deepened fears of a split with Europe.",
+        "content": "<p>Donald Trump has accused Volodymyr Zelensky of rejecting a peace deal and defended his relationship with Vladimir Putin at a G20 summit in Miami that deepened fears of a split with Europe.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.rte.ie/images/00258437-1600.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://www.rte.ie/news/us/2026/1216/1603058-g20-summit-florida/"
+    },
+    {
+        "id": "a2jtyoh0s",
+        "title": "Trump hits out at Zelensky as Ukraine divides G20 leaders",
+        "excerpt": "Donald Trump has accused Volodymyr Zelensky of rejecting a peace deal and defended his relationship with Vladimir Putin at a G20 summit in Miami that deepened fears of a split with Europe.",
+        "content": "<p>Donald Trump has accused Volodymyr Zelensky of rejecting a peace deal and defended his relationship with Vladimir Putin at a G20 summit in Miami that deepened fears of a split with Europe.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.rte.ie/images/00258437-1600.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://www.rte.ie/news/2026/1216/1603058-g20-summit-florida/"
+    },
+    {
+        "id": "3nk99xt3h",
+        "title": "Decline, Wars & Financial Coercion – Last Options as Great Power Hegemony Slips Into the Sunset",
+        "excerpt": "Yemen and Iran have demonstrated that the U.S. can no longer prosecute a modest-sized industrial war, absent free-flowing Chinese supply lines. The U.S. midterm election outcome is up-ending both foreign policy and deep-seated U.S. power structures, resulting…",
+        "content": "<p>Yemen and Iran have demonstrated that the U.S. can no longer prosecute a modest-sized industrial war, absent free-flowing Chinese supply lines. The U.S. midterm election outcome is up-ending both foreign policy and deep-seated U.S. power structures, resulting…</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://lrc-cdn.s3.amazonaws.com/assets/2021/02/LRC-share.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://www.lewrockwell.com/2026/12/no_author/decline-wars-financial-coercion-last-options-as-great-power-hegemony-slips-into-the-sunset/"
+    },
+    {
+        "id": "zi2yja8cm",
+        "title": "“I was mad and not talking to nobody”: Josh Jacobs’ agency sends blunt message to Las Vegas Raiders as Green Bay Packers’ struggling run game highlights what they lost",
+        "excerpt": "Josh Jacobs’ agency celebrated his place in Raiders history after Richie Incognito praised the running back’s return. Jacobs totaled 5,545 rushing yards in Las Vegas and topped the NFL with 1,653 in 2022. After a contract dispute, he joined Green Bay in 2024 …",
+        "content": "<p>Josh Jacobs’ agency celebrated his place in Raiders history after Richie Incognito praised the running back’s return. Jacobs totaled 5,545 rushing yards in Las Vegas and topped the NFL with 1,653 in 2022. After a contract dispute, he joined Green Bay in 2024 …</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136776938/136776938.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://timesofindia.indiatimes.com/sports/nfl/news/i-was-mad-and-not-talking-to-nobody-josh-jacobs-agency-sends-blunt-message-to-las-vegas-raiders-as-green-bay-packers-struggling-run-game-highlights-what-they-lost/articleshow/136776897.cms"
+    },
+    {
+        "id": "zvhg7xzs9",
+        "title": "East Kentwood's Samuel Makuag shows growth with rim-rattling show",
+        "excerpt": "East Kentwood flexed its might with a win over Detroit University Prep, led by high-flying senior Samuel Makuag and his highlight-reel dunks",
+        "content": "<p>East Kentwood flexed its might with a win over Detroit University Prep, led by high-flying senior Samuel Makuag and his highlight-reel dunks</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/c15a606c02c8cbabfb6d1ade9d0891a84a9d494b2d25b6696d604852fddf4f67/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit-free-press%2F57c3f6d0287fe0444b6b620034e36587.jpg",
+        "date": "Dec 16, 2026",
+        "url": "https://www.freep.com/story/sports/high-school/2026/12/15/samuel-makuag-shows-growth-for-east-kentwood-with-rim-rattling-show/93250237007/"
+    },
+    {
         "id": "raco58euz",
         "title": "US trade deal gives India strategic GPU, electronics fillip",
         "excerpt": "Up to $150 billion-200 billion of the trade deal’s goal of India buying $500 billion worth of goods from the US in five years could come from the import of chips and associated networking equipment for data centres",
