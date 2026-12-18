@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "ud5inlegq",
+        "title": "Meta bringing AI token budgets in January to rein in costs",
+        "excerpt": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending, the Information reported on Wednesday, citing an internal memo it reviewed.",
+        "content": "<p>Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending, the Information reported on Wednesday, citing an internal memo it reviewed.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1674247,resizemode-75,msid-136808696/tech/technology/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://m.economictimes.com/tech/technology/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs/articleshow/136808696.cms"
+    },
+    {
+        "id": "1tf4biocg",
+        "title": "From technical training to value-added bamboo enterprise: How an Assam rural entrepreneur turned institutional support into scale",
+        "excerpt": "Assam entrepreneur Diganta Dahutia is turning bamboo plantations into a value-added enterprise with technical and institutional support from the North East Cane and Bamboo Development Council (NECBDC). Sharing his journey at the Ministry of DoNER's national s…",
+        "content": "<p>Assam entrepreneur Diganta Dahutia is turning bamboo plantations into a value-added enterprise with technical and institutional support from the North East Cane and Bamboo Development Council (NECBDC). Sharing his journey at the Ministry of DoNER's national s…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136808682/136808682.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://timesofindia.indiatimes.com/education/news/from-technical-training-to-value-added-bamboo-enterprise-how-an-assam-rural-entrepreneur-turned-institutional-support-into-scale/articleshow/136808668.cms"
+    },
+    {
+        "id": "aqkadafy3",
+        "title": "Geno Auriemma questions international player cap in college sports bill",
+        "excerpt": "UConn women's basketball coach Geno Auriemma supports the Protect College Sports Act, but questions its proposed 20% international roster cap.",
+        "content": "<p>UConn women's basketball coach Geno Auriemma supports the Protect College Sports Act, but questions its proposed 20% international roster cap.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/46c258364873b9ec01fa8dbc1afbba4295d7c5fa050da0f1bbf8631aaefa79f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-bulletin%2Fcaf168cdff47f3238eb358c9412c08f7.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.norwichbulletin.com/story/sports/college/uconn/womens-basketball/2026/12/16/uconn-womens-basketball-coach-geno-auriemma-opposes-international-player-cap/93244902007/"
+    },
+    {
+        "id": "rjwxt9iw7",
+        "title": "\"Trust Into Dark Ages\": Cyberattack Paralyzes Australian Supermarket Giant, Online Shopping Won't Return Until 2027",
+        "excerpt": "\"Trust Into Dark Ages\": Cyberattack Paralyzes Australian Supermarket Giant, Online Shopping Won't Return Until 2027 \n\n Woolworths, one of Australia's largest supermarket chains and comparable in size to Food Lion or Publix in the US by store count, has been t…",
+        "content": "<p>\"Trust Into Dark Ages\": Cyberattack Paralyzes Australian Supermarket Giant, Online Shopping Won't Return Until 2027 \n\n Woolworths, one of Australia's largest supermarket chains and comparable in size to Food Lion or Publix in the US by store count, has been t…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/2026-12-16_07-22-50.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.zerohedge.com/technology/trust-dark-ages-cyberattack-paralyzes-australian-supermarket-giant-online-shopping-wont"
+    },
+    {
+        "id": "emcqd8esq",
+        "title": "AI rules, tighter checks to redefine India’s legal profession in 2027",
+        "excerpt": "The Supreme Court is expected to finalize rules for AI use in courts in 2027, as law firms tighten checks on AI-generated research and drafting and strengthen safeguards for confidential client data.",
+        "content": "<p>The Supreme Court is expected to finalize rules for AI use in courts in 2027, as law firms tighten checks on AI-generated research and drafting and strengthen safeguards for confidential client data.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/Women_lawyer__1878_1797447245605_uVV4_1797447275222_V4gi_089374ab-5b9c-47b1-9f98-c5d0430f0e55_840f.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.livemint.com/industry/ai-rules-tighter-checks-to-redefine-india-s-legal-profession-in-2027-11797222236208.html"
+    },
+    {
+        "id": "kpff21ldl",
+        "title": "\"We're Actively Enriching Right Now\": Uranium's \"Holy Grail\" Goes Nuclear In Nasdaq Debut",
+        "excerpt": "\"We're Actively Enriching Right Now\": Uranium's \"Holy Grail\" Goes Nuclear In Nasdaq Debut\n\n America's only homegrown laser enrichment play closed its first day of trading up 17% (cutting its earlier gains in half), and its CEO told investors the company is no…",
+        "content": "<p>\"We're Actively Enriching Right Now\": Uranium's \"Holy Grail\" Goes Nuclear In Nasdaq Debut\n\n America's only homegrown laser enrichment play closed its first day of trading up 17% (cutting its earlier gains in half), and its CEO told investors the company is no…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/4421dbbb-38df-4b46-b944-153dee3e92a0_80.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.zerohedge.com/commodities/were-actively-enriching-right-now-uraniums-holy-grail-goes-nuclear-nasdaq-debut"
+    },
+    {
+        "id": "ld0hyt14u",
+        "title": "Microsoft and Amazon join Trump's AI accord as tech boss warns of mounting cyber-attacks",
+        "excerpt": "Published\nMicrosoft and Amazon have become the latest technology giants to sign up to US President Donald Trump's artificial intelligence (AI) safety accord.\nIt comes after top executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed the pa…",
+        "content": "<p>Published\nMicrosoft and Amazon have become the latest technology giants to sign up to US President Donald Trump's artificial intelligence (AI) safety accord.\nIt comes after top executives from OpenAI, Anthropic, Nvidia, SpaceXSI, Meta and Google signed the pa…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.biztoc.com/71f1da20de077940_s.webp",
+        "date": "Dec 17, 2026",
+        "url": "https://biztoc.com/x/71f1da20de077940"
+    },
+    {
+        "id": "7656s1frc",
+        "title": "Michelle Obama's sex toy confession is too obscene, even for me. Her daughters must be mortified... but it gets worse when you realize this: JANA HOCKING",
+        "excerpt": "When I heard this week that Michelle Obama, 62, revealed her daughters, Malia, 28, and Sasha, 25, had given her a lesson on vibrators, I had a pretty visceral reaction.",
+        "content": "<p>When I heard this week that Michelle Obama, 62, revealed her daughters, Malia, 28, and Sasha, 25, had given her a lesson on vibrators, I had a pretty visceral reaction.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://i.dailymail.com/1s/2026/12/17/01/113129053-0-image-m-64_1797469953169.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.dailymail.com/lifestyle/article-16375339/michelle-obama-sex-toy-vibrator-jana-hocking.html"
+    },
+    {
+        "id": "yq4astols",
+        "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+        "excerpt": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+        "content": "<p>Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/zelenskyy-trump-russian-oil-attacks.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first"
+    },
+    {
+        "id": "yltvi5525",
+        "title": "SNL Host Timothée Chalamet & Cast Check In From Wednesday Read-Thru",
+        "excerpt": "After NBC's Saturday Night Live host Timothée Chalamet (who will be joined by musical guest Charli xcx this weekend) and star Jeremy Culhane checked in earlier today for the Wednesday promos, it was time for Chalamet, Culhane, and the SNL cast and writers to …",
+        "content": "<p>After NBC's Saturday Night Live host Timothée Chalamet (who will be joined by musical guest Charli xcx this weekend) and star Jeremy Culhane checked in earlier today for the Wednesday promos, it was time for Chalamet, Culhane, and the SNL cast and writers to …</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://bleedingcool.com/wp-content/uploads/2026/12/MixCollage-16-Dec-2026-09-22-PM-7264-1200x675.jpg",
+        "date": "Dec 17, 2026",
+        "url": "https://bleedingcool.com/tv/snl-host-timothee-chalamet-cast-check-in-from-wednesday-read-thru/"
+    },
+    {
         "id": "8ar30f2f4",
         "title": "Drought Forecasting Pilot: Andrew Ma builds AI drought system; 100-unit pilot planned",
         "excerpt": "After seeing drought threaten Oregon fruit farms during childhood visits, teenager Andrew Ma set out to help small growers protect their livelihoods with ADAPT. He interviewed farmers, studied machine learning, and consulted Portland State University hydrolog…",
