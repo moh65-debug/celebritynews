@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "qaf0x67ey",
+        "title": "Who is Arnold Dix? Meet the Australian ‘tunnel man’ joining Bengal’s Chinakuri coal mine rescue operation",
+        "excerpt": "The explosion at Chinakuri No. 3 mine has claimed 36 lives, with 25 workers still missing. Rescue crews are restoring ventilation and checking for dangerous gases before entering affected underground areas. Australian expert Arnold Dix, known for his role in …",
+        "content": "<p>The explosion at Chinakuri No. 3 mine has claimed 36 lives, with 25 workers still missing. Rescue crews are restoring ventilation and checking for dangerous gases before entering affected underground areas. Australian expert Arnold Dix, known for his role in …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136838463/136838463.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://timesofindia.indiatimes.com/life-style/people/who-is-arnold-dix-meet-the-australian-tunnel-man-joining-bengals-chinakuri-coal-mine-rescue-operation/articleshow/136837528.cms"
+    },
+    {
+        "id": "rhyduz9ri",
+        "title": "Fox Creator Studios is turning brands into “co-stars” for a new slate of shows starring Food Theorists, Emelia Hartford, SPEEED, and more",
+        "excerpt": "Fox Creator Studios is ending 2026 with a branded bang. Just after announcing a team-up with Critical Role to produce the hit D&D powerhouse’s first live-action film, Fox‘s fresh digital arm has unveiled a slate of creator-led shows that all have baked-in bra…",
+        "content": "<p>Fox Creator Studios is ending 2026 with a branded bang. Just after announcing a team-up with Critical Role to produce the hit D&D powerhouse’s first live-action film, Fox‘s fresh digital arm has unveiled a slate of creator-led shows that all have baked-in bra…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.tubefilter.com/wp-content/uploads/2026/12/hot-laps-fox.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://www.tubefilter.com/2026/12/17/fox-creator-studios-speeed-emelia-hartford-josh-richards-branded-shows-att-dodge-toyota-modelo-creator-ads/"
+    },
+    {
+        "id": "wi8xpijps",
+        "title": "India’s energy equation for 2027: less dependence, greater resilience",
+        "excerpt": "Geopolitical shocks have exposed India’s vulnerability to global energy markets. The priority for 2027 is to balance energy security, affordability and decarbonization while building the infrastructure and domestic supply chains to support growth.",
+        "content": "<p>Geopolitical shocks have exposed India’s vulnerability to global energy markets. The priority for 2027 is to balance energy security, affordability and decarbonization while building the infrastructure and domestic supply chains to support growth.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/17/1600x900/logo/Wind_energy_AFP_1797529667088_DEcG_1797529671993_GUdI_48dd2257-80a9-4ca7-b5f9-2f68d9afbf95_bdM0.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://www.livemint.com/opinion/online-views/india-energy-fuel-prices-external-shocks-renewables-green-finance-11797421891246.html"
+    },
+    {
+        "id": "16rsyfpg8",
+        "title": "Nvidia propose new revenue-sharing, server-ownership model to cloud providers outside US — here is how it works",
+        "excerpt": "Nvidia has proposed taking roughly the first $5 per hour, according to the people, who asked not to be identified because the details are private.",
+        "content": "<p>Nvidia has proposed taking roughly the first $5 per hour, according to the people, who asked not to be identified because the details are private.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/Nvidia_1797564160376_8DoC_1797564160505_GEbD_5d4e46b7-a306-4778-bd24-76f8c6cb05b6_9vjI.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://www.livemint.com/companies/news/nvidia-propose-new-revenue-sharing-server-ownership-model-to-cloud-providers-outside-us-here-is-how-it-works-11797564162863.html"
+    },
+    {
+        "id": "i1l7t5pl3",
+        "title": "Alice Huang could face federal indictment in Nvidia scandal: US Comm secy",
+        "excerpt": "Lutnick said he expected a Chinese technology executive at the heart of the scandal, Alice Huang, to face a federal indictment 'very soon,' though he acknowledged the decision lay with Justice Dept",
+        "content": "<p>Lutnick said he expected a Chinese technology executive at the heart of the scandal, Alice Huang, to face a federal indictment 'very soon,' though he acknowledged the decision lay with Justice Dept</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/09/full/1794246104-7364.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://www.business-standard.com/world-news/alice-huang-could-face-federal-indictment-in-nvidia-scandal-us-comm-secy-126121800104_1.html"
+    },
+    {
+        "id": "h837lad0j",
+        "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027",
+        "excerpt": "Meta Platforms is planning to launch an enterprise version of its Muse artificial intelligence assistant in the first half of 2027, The Information reported on Thursday, citing an internal memo from Chief Product Officer Chris Cox.",
+        "content": "<p>Meta Platforms is planning to launch an enterprise version of its Muse artificial intelligence assistant in the first half of 2027, The Information reported on Thursday, citing an internal memo from Chief Product Officer Chris Cox.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1785725,resizemode-75,msid-136838526/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://m.economictimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms"
+    },
+    {
+        "id": "p6hqpbnxt",
+        "title": "‘I thought the world was going to end’: How Juuso Välimäki rebuilt his knee — and his love for the game",
+        "excerpt": "Sports have a tendency to move on from players when they suffer long-term injuries. That didn’t stop this former Utah Hockey Clubber.",
+        "content": "<p>Sports have a tendency to move on from players when they suffer long-term injuries. That didn’t stop this former Utah Hockey Clubber.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/57a39e5a6d06c138e46121ba9e066d58c0f023d5e6eed55b3b7ff970e50f7c15/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeseret_news_992%2F6ec5e0bbac223e6fa4478a73fdf75d99.jpg_up.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://www.deseret.com/sports/2026/12/17/juuso-valimaki-acl-injury-recovery-nhl-return/"
+    },
+    {
+        "id": "psclw74d7",
+        "title": "Engineers, researchers and professors of America's top universities and companies send open letter to US lawmakers; say: Reject the bill that makes KYC compulsory on GitHub and Hugging Face to download ...",
+        "excerpt": "Researchers, engineers, educators and technology leaders are urging Congress to reject the TRACE Act, introduced by Representatives Josh Gottheimer and John Moolenaar, which would require platforms to register users of covered AI models. They warn identity ch…",
+        "content": "<p>Researchers, engineers, educators and technology leaders are urging Congress to reject the TRACE Act, introduced by Representatives Josh Gottheimer and John Moolenaar, which would require platforms to register users of covered AI models. They warn identity ch…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136838247/136838247.jpg",
+        "date": "Dec 18, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/engineers-researchers-and-professors-of-americas-top-universities-and-companies-send-open-letter-to-us-lawmakers-say-reject-the-bill-that-makes-kyc-compulsory-on-github-and-hugging-face-to-download-/articleshow/136838220.cms"
+    },
+    {
+        "id": "wbtqrv5ab",
+        "title": "NYT Strands Answers Today Dec. 18, 2026: Hallelujah Chorus Spangram, Theme Words and Hints for Friday's Puzzle",
+        "excerpt": "Friday's NYT Strands puzzle uses celebratory exclamations as its theme, with HALLELUJAH CHORUS as the spangram and six answers including BRAVO, HUZZAH and WOOHOO.",
+        "content": "<p>Friday's NYT Strands puzzle uses celebratory exclamations as its theme, with HALLELUJAH CHORUS as the spangram and six answers including BRAVO, HUZZAH and WOOHOO.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://d.ibtimes.com.au/en/full/1892738/strands.jpg?w=1600&h=900&l=54&t=59&q=88&f=527d14f1c4d19f3591642a7f87e76d71",
+        "date": "Dec 18, 2026",
+        "url": "https://www.ibtimes.com.au/nyt-strands-hints-answers-december-18-2026-1880859"
+    },
+    {
+        "id": "cst6l5avx",
+        "title": "The peace of sports is continually wrecked by watching it",
+        "excerpt": "All I wanted to do — tried do — was watch a Rangers-Devils game.",
+        "content": "<p>All I wanted to do — tried do — was watch a Rangers-Devils game.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-4s5rsja8x-1797555679290.jpg?quality=75&strip=all&1797537756&w=1200",
+        "date": "Dec 18, 2026",
+        "url": "https://nypost.com/2026/12/17/sports/the-peace-of-sports-is-continually-wrecked-by-watching-it/"
+    },
+    {
         "id": "ud5inlegq",
         "title": "Meta bringing AI token budgets in January to rein in costs",
         "excerpt": "Meta Platforms is introducing monthly AI token budgets for full-time employees in January, joining a host of tech firms that are rushing to rein in spending, the Information reported on Wednesday, citing an internal memo it reviewed.",
