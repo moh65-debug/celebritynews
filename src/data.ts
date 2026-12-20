@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "r5ibp5nfa",
+        "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek",
+        "excerpt": "Neel Nanda joins researchers leaving major AI companies over concerns about safety, military applications and oversight.",
+        "content": "<p>Neel Nanda joins researchers leaving major AI companies over concerns about safety, military applications and oversight.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2177657481.jpg?w=1600&h=900&q=88",
+        "date": "Dec 19, 2026",
+        "url": "https://www.newsweek.com/neel-nanda-ai-researchers-quit-google-anthropic-openai-safety-12842181"
+    },
+    {
+        "id": "1v84kttnm",
+        "title": "5 Cancelled Shonen Jump Underdogs That Deserve Anime Revivals Next",
+        "excerpt": "Image Courtesy of Shueisha\n\nShueisha’s Shonen Jump magazines and platforms have always been at the center of attention for all kinds of reasons. There’s no denying that the Weekly Shonen Jump magazine, the online Shonen Jump+ platform, and other magazines hav…",
+        "content": "<p>Image Courtesy of Shueisha\n\nShueisha’s Shonen Jump magazines and platforms have always been at the center of attention for all kinds of reasons. There’s no denying that the Weekly Shonen Jump magazine, the online Shonen Jump+ platform, and other magazines hav…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Weekly-Shonen-Jump-Series.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://comicbook.com/anime/list/5-cancelled-shonen-jump-underdogs-that-deserve-anime-revivals-next/"
+    },
+    {
+        "id": "w531z4jas",
+        "title": "Indian-origin Wharton graduate and wife fund AI research, create permanent leadership post at alma mater",
+        "excerpt": "Vivek and Sarika Bantwal have strengthened Wharton’s artificial intelligence and analytics initiative with a new gift. It establishes a permanently funded vice deanship and a research fund for emerging projects. Eric T. Bradlow becomes the inaugural holder of…",
+        "content": "<p>Vivek and Sarika Bantwal have strengthened Wharton’s artificial intelligence and analytics initiative with a new gift. It establishes a permanently funded vice deanship and a research fund for emerging projects. Eric T. Bradlow becomes the inaugural holder of…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136828211/136828211.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://timesofindia.indiatimes.com/world/us/an-indian-origin-wharton-graduate-who-finished-college-in-1999-has-joined-his-wife-in-funding-ai-research-at-his-former-us-university-their-latest-gift-creates-a-permanent-leadership-post-bearing-their-family-name/articleshow/136828132.cms"
+    },
+    {
+        "id": "217rswfng",
+        "title": "Google DeepMind interpretability lead resigns, warns AI safety work is falling behind",
+        "excerpt": "Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happe…",
+        "content": "<p>Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happe…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-5953752,resizemode-75,msid-136867919/tech/startups/second-google-engineer-resigns-publicly-amid-ai-concerns.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://economictimes.indiatimes.com/news/international/business/second-google-engineer-neel-nanda-resigns-publicly-amid-ai-concerns/articleshow/136867084.cms"
+    },
+    {
+        "id": "zng09kiuq",
+        "title": "Chuck Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+        "excerpt": "Democrats are preparing a wave of AI legislation that will be a sharp departure from the approach of the Republican-led Congress, which largely prioritized AI development over regulation and declined to enact restrictions on the technology.",
+        "content": "<p>Democrats are preparing a wave of AI legislation that will be a sharp departure from the approach of the Republican-led Congress, which largely prioritized AI development over regulation and declined to enact restrictions on the technology.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-12362302,resizemode-75,msid-136867818/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://m.economictimes.com/tech/artificial-intelligence/chuck-schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/articleshow/136867818.cms"
+    },
+    {
+        "id": "zf4qi306v",
+        "title": "Nikkei 225 Stocks to Watch in 2027: SoftBank, Kioxia and MUFG Lead a Watchlist as Japan Battles a Bear Market",
+        "excerpt": "Japanese shares enter 2027 below their highs after a volatile year, with strategists focused on AI exposure, interest rates and 10 stocks that could lead the market.",
+        "content": "<p>Japanese shares enter 2027 below their highs after a volatile year, with strategists focused on AI exposure, interest rates and 10 stocks that could lead the market.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://d.ibtimes.com.au/en/full/1895331/10-nikkei-225-stocks-analysts-are-watching-2026.jpg?w=1600&h=900&q=88&f=29a7c2d36026f4b8213ce3289ae5956f",
+        "date": "Dec 19, 2026",
+        "url": "https://www.ibtimes.com.au/japanese-stocks-watch-2027-nikkei-outlook-1881003"
+    },
+    {
+        "id": "42iml7xkx",
+        "title": "Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays!",
+        "excerpt": "With Robert Downey Jr. back in the Marvel Cinematic Universe as Doctor Doom in Avengers: Doomsday, we’re taking a closer […]\nThe post Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays! appeared first on Just Jared - Celebrity…",
+        "content": "<p>With Robert Downey Jr. back in the Marvel Cinematic Universe as Doctor Doom in Avengers: Doomsday, we’re taking a closer […]\nThe post Marvel Actor Salaries Revealed, Including 2 Stars With Reported Nine-Figure Paydays! appeared first on Just Jared - Celebrity…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/mcu-cast-salaries.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://www.justjared.com/2026/12/18/marvel-actor-salaries-revealed-including-2-stars-with-reported-nine-figure-paydays/"
+    },
+    {
+        "id": "p5x8oil1v",
+        "title": "Tom Brady's 50% CardVault stake is paying off, but his bigger business plans could be even more interesting",
+        "excerpt": "Brady became a CardVault co-owner in February 2025 as the collectibles retailer accelerated its expansion. With Miami opening in December 2026, it reached 22 stores, up from three, and set a goal of more than 100. Backed by investors including Jay-Z, Aaron Ju…",
+        "content": "<p>Brady became a CardVault co-owner in February 2025 as the collectibles retailer accelerated its expansion. With Miami opening in December 2026, it reached 22 stores, up from three, and set a goal of more than 100. Backed by investors including Jay-Z, Aaron Ju…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867532/136867532.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://timesofindia.indiatimes.com/sports/nfl/news/tom-bradys-50-cardvault-stake-is-paying-off-but-his-bigger-business-plans-could-be-even-more-interesting/articleshow/136867418.cms"
+    },
+    {
+        "id": "aeyh2bfat",
+        "title": "Mamitha Baiju confirms discussions for Ram Charan-Sukumar’s ‘RC17’",
+        "excerpt": "Mamitha Baiju said talks about her joining Ram Charan and Sukumar’s upcoming film, RC17, were ongoing, but no decision had been finalized. As reported by Gulte, she spoke at a press meet for Irandu Vaanam. Aneet Padda, Bhagyashri Borse and Sathvika Veeravalli…",
+        "content": "<p>Mamitha Baiju said talks about her joining Ram Charan and Sukumar’s upcoming film, RC17, were ongoing, but no decision had been finalized. As reported by Gulte, she spoke at a press meet for Irandu Vaanam. Aneet Padda, Bhagyashri Borse and Sathvika Veeravalli…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136867462/136867462.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/rc17-mamitha-baiju-confirms-discussions-for-ram-charan-and-sukumars-film-says-her-casting-is-not-finalised-yet/articleshow/136867364.cms"
+    },
+    {
+        "id": "tyuq85y9i",
+        "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+        "excerpt": "Two Bay County Sheriff's Office deputies are in critical condition after a Bay City welfare check shooting, and Michigan State Police lead the probe.",
+        "content": "<p>Two Bay County Sheriff's Office deputies are in critical condition after a Bay City welfare check shooting, and Michigan State Police lead the probe.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/michigan-state-police-car-2026-1.jpg",
+        "date": "Dec 19, 2026",
+        "url": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
+    },
+    {
         "id": "qaf0x67ey",
         "title": "Who is Arnold Dix? Meet the Australian ‘tunnel man’ joining Bengal’s Chinakuri coal mine rescue operation",
         "excerpt": "The explosion at Chinakuri No. 3 mine has claimed 36 lives, with 25 workers still missing. Rescue crews are restoring ventilation and checking for dangerous gases before entering affected underground areas. Australian expert Arnold Dix, known for his role in …",
