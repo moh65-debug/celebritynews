@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "5cee9m4xx",
+        "title": "UNIFIL's Departure Risks Renewed Escalation — Spokesperson",
+        "excerpt": "The United Nations Interim Force in Lebanon (UNIFIL) will begin its drawdown on January 1 under the newly adopted UN Security Council Resolution 2844, while warning that leaving a security vacuum in southern Lebanon carries a real risk of renewed conflict, a …",
+        "content": "<p>The United Nations Interim Force in Lebanon (UNIFIL) will begin its drawdown on January 1 under the newly adopted UN Security Council Resolution 2844, while warning that leaving a security vacuum in southern Lebanon carries a real risk of renewed conflict, a …</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://cdn.imgsputnikglobe.com/images/sharing/article/eng/1125275378.jpg?11206300941797741376",
+        "date": "Dec 20, 2026",
+        "url": "https://sputnikglobe.com/20261220/unifils-departure-risks-renewed-escalation--spokesperson-1125275378.html"
+    },
+    {
+        "id": "g0qz7mrqt",
+        "title": "The Remeasure of a Life: Carl Sagan on the 30th Anniversary of His Death",
+        "excerpt": "On December 20, 1996, the world mourned the loss of Carl Sagan, age 62. On the 30th anniversary of Carl Sagan’s death, Michael Shermer reflects on Sagan’s legacy and continued influence.",
+        "content": "<p>On December 20, 1996, the world mourned the loss of Carl Sagan, age 62. On the 30th anniversary of Carl Sagan’s death, Michael Shermer reflects on Sagan’s legacy and continued influence.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://storage.ghost.io/c/36/db/36db2d53-b96a-4b7f-9ea6-1e48a1d7715e/content/images/size/w1200/2026/12/Carl-Sagan-The-Sounds-of-Earth-Print.jpeg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.skeptic.com/article/the-remeasure-of-a-life-carl-sagan-on-the-30th-anniversary-of-his-death/"
+    },
+    {
+        "id": "fezlhl0ml",
+        "title": "Dominic Cooper Reveals the Thing Missing In His Life Is Having Kids",
+        "excerpt": "Dominic Cooper is expressing his interest in being a father! The 48-year-old actor, who has been in a relationship with […]\nThe post Dominic Cooper Reveals the Thing Missing In His Life Is Having Kids appeared first on Just Jared - Celebrity News, Entertainme…",
+        "content": "<p>Dominic Cooper is expressing his interest in being a father! The 48-year-old actor, who has been in a relationship with […]\nThe post Dominic Cooper Reveals the Thing Missing In His Life Is Having Kids appeared first on Just Jared - Celebrity News, Entertainme…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/dominic-cooper-children.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.justjared.com/2026/12/19/dominic-cooper-reveals-the-thing-missing-in-his-life-is-having-kids/"
+    },
+    {
+        "id": "d0ypqyxtn",
+        "title": "New tax rules, banking norms, and labour laws: What changed in 2026?",
+        "excerpt": "From the new Income-tax Act and customs reforms to banking rules, labour legislation, and telecom regulations, a look at the key policy changes introduced in 2026",
+        "content": "<p>From the new Income-tax Act and customs reforms to banking rules, labour legislation, and telecom regulations, a look at the key policy changes introduced in 2026</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/19/full/1797671716-5451.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.business-standard.com/economy/news/new-tax-rules-banking-norms-and-labour-laws-what-changed-in-2026-126121900425_1.html"
+    },
+    {
+        "id": "adxvhsybk",
+        "title": "Bill Gates mocks US curbs on China’s chip access as Nvidia faces smuggling probes and tighter export controls: There is ‘not one iota …’",
+        "excerpt": "Gates said US restrictions had failed to stop China accessing Nvidia chips through data centres. He called enforcement unserious, saying overseas connectivity and diverted hardware undermined Washington’s official export policy. US prosecutors unsealed an ind…",
+        "content": "<p>Gates said US restrictions had failed to stop China accessing Nvidia chips through data centres. He called enforcement unserious, saying overseas connectivity and diverted hardware undermined Washington’s official export policy. US prosecutors unsealed an ind…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136888825/136888825.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-mocks-us-curbs-on-chinas-chip-access-as-nvidia-faces-smuggling-probes-and-tighter-export-controls-there-is-not-one-iota-/articleshow/136888822.cms"
+    },
+    {
+        "id": "o5txlttyz",
+        "title": "Francois Arnaud, Robbie G.K. & Nadine Bhabha Get Matching Tattoos Amid Filming ‘A Kingfisher Christmas’",
+        "excerpt": "The sunshine trio got matching tattoos! Francois Arnaud just revealed two new tattoos on his Instagram story on Saturday night […]\nThe post Francois Arnaud, Robbie G.K. & Nadine Bhabha Get Matching Tattoos Amid Filming ‘A Kingfisher Christmas’ appeared first …",
+        "content": "<p>The sunshine trio got matching tattoos! Francois Arnaud just revealed two new tattoos on his Instagram story on Saturday night […]\nThe post Francois Arnaud, Robbie G.K. & Nadine Bhabha Get Matching Tattoos Amid Filming ‘A Kingfisher Christmas’ appeared first …</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/sunshine-trio-tattoos.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.justjared.com/2026/12/19/francois-arnaud-robbie-gk-nadine-bhabha-get-matching-tattoos-amid-filming-a-kingfisher-christmas/"
+    },
+    {
+        "id": "yrswm1uh0",
+        "title": "Was Bill Hader’s ‘The Cat in the Hat’ Movie Pulled From Theaters? What Happened & When You Can Watch at Home",
+        "excerpt": "Bill Hader‘s latest movie is becoming harder to find at theaters, but you’ll be able to watch it at home […]\nThe post Was Bill Hader’s ‘The Cat in the Hat’ Movie Pulled From Theaters? What Happened & When You Can Watch at Home appeared first on Just Jared - C…",
+        "content": "<p>Bill Hader‘s latest movie is becoming harder to find at theaters, but you’ll be able to watch it at home […]\nThe post Was Bill Hader’s ‘The Cat in the Hat’ Movie Pulled From Theaters? What Happened & When You Can Watch at Home appeared first on Just Jared - C…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/the-cat-in-the-hat-02.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.justjared.com/2026/12/19/bill-hader-cat-in-the-hat-pulled-from-theaters-digital-release/"
+    },
+    {
+        "id": "kj7ihex52",
+        "title": "Science needs the freedom to fail",
+        "excerpt": "Last week, I discussed the Indian industry’s appetite for research and the need for companies to move beyond adopting and adapting technologies to",
+        "content": "<p>Last week, I discussed the Indian industry’s appetite for research and the need for companies to move beyond adopting and adapting technologies to</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136888459/136888459.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://timesofindia.indiatimes.com/science/science-needs-the-freedom-to-fail/articleshow/136888384.cms"
+    },
+    {
+        "id": "5puoczk2q",
+        "title": "Nick Cannon Shares Regret Over How He Handled Death of His Son Zen",
+        "excerpt": "Nick Cannon opened up about the death of his son Zen at five months old in late 2021. The 46-year-old […]\nThe post Nick Cannon Shares Regret Over How He Handled Death of His Son Zen appeared first on Just Jared - Celebrity News, Entertainment News & Photos.",
+        "content": "<p>Nick Cannon opened up about the death of his son Zen at five months old in late 2021. The 46-year-old […]\nThe post Nick Cannon Shares Regret Over How He Handled Death of His Son Zen appeared first on Just Jared - Celebrity News, Entertainment News & Photos.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/nick-alyssa.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.justjared.com/2026/12/19/nick-cannon-shares-regret-over-how-he-handled-death-of-his-son-zen/"
+    },
+    {
+        "id": "fyv7noy4h",
+        "title": "RBI removes investment caps for NRIs and OCIs in Indian corporate bonds: Tax rules and how to invest",
+        "excerpt": "Overseas Citizens of India (OCIs) and Non-Resident Indians (NRIs) can invest in corporate bonds without any investment ceilings, issue-wise limits or minimum residual maturity requirements.",
+        "content": "<p>Overseas Citizens of India (OCIs) and Non-Resident Indians (NRIs) can invest in corporate bonds without any investment ceilings, issue-wise limits or minimum residual maturity requirements.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://images.cnbctv18.com/uploads/2026/12/image-2026-12-01090cc454623de9ce5ffdd804820bc1.jpg",
+        "date": "Dec 20, 2026",
+        "url": "https://www.cnbctv18.com/business/finance/rbi-removes-investment-caps-for-nris-and-ocis-in-indian-corporate-bonds-tax-rules-and-how-to-invest-20057568.htm"
+    },
+    {
         "id": "r5ibp5nfa",
         "title": "Neel Nanda Joins AI Researchers Quitting Google, Anthropic, OpenAI - Newsweek",
         "excerpt": "Neel Nanda joins researchers leaving major AI companies over concerns about safety, military applications and oversight.",
