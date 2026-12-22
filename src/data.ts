@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "6merohsdz",
+        "title": "Why fake a customer when you can hijack a real one?",
+        "excerpt": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identi…",
+        "content": "<p>Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identi…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15121533/fraud-impersonation.webp",
+        "date": "Dec 21, 2026",
+        "url": "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/"
+    },
+    {
+        "id": "clbw9b8tw",
+        "title": "Two divers photographed a broken clay bowl in a Caribbean cave and left it untouched; Florida researchers have now helped preserve a rare turtle-shaped vessel possibly brought to the islands 1,300 years ago",
+        "excerpt": "Divers Mark Parrish and John Garvin discovered a pottery vessel in a submerged cave in the Turks and Caicos and photographed it without disturbing it. Museum officials and archaeologists arranged its recovery in January 2020. After pandemic delays, conservato…",
+        "content": "<p>Divers Mark Parrish and John Garvin discovered a pottery vessel in a submerged cave in the Turks and Caicos and photographed it without disturbing it. Museum officials and archaeologists arranged its recovery in January 2020. After pandemic delays, conservato…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136889913/136889913.jpg",
+        "date": "Dec 21, 2026",
+        "url": "https://timesofindia.indiatimes.com/science/archaeology/two-divers-photographed-a-broken-clay-bowl-in-a-caribbean-cave-and-left-it-untouched-florida-researchers-have-now-helped-preserve-a-rare-turtle-shaped-vessel-possibly-brought-to-the-islands-1300-years-ago/articleshow/136889811.cms"
+    },
+    {
+        "id": "xstdykilg",
+        "title": "The big ‘yes’ to an electoral law that will change the picture, wiretapping day, what they are saying (and expecting), a farewell to a much-loved man",
+        "excerpt": "Mitsotakis weighs electoral reform, the wiretapping trial takes centre stage, Greece eyes Balkan energy investments, Athens Airport gears up for Christmas, Anthropic hits $2 trillion and Bitcoin rallies without buyers\nThe post The big ‘yes’ to an electoral la…",
+        "content": "<p>Mitsotakis weighs electoral reform, the wiretapping trial takes centre stage, Greece eyes Balkan energy investments, Athens Airport gears up for Christmas, Anthropic hits $2 trillion and Bitcoin rallies without buyers\nThe post The big ‘yes’ to an electoral la…</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://en.protothema.gr/wp-content/uploads/2024/06/ProtothemaEn.png",
+        "date": "Dec 21, 2026",
+        "url": "https://en.protothema.gr/2026/12/21/the-big-yes-to-an-electoral-law-that-will-change-the-picture-wiretapping-day-what-they-are-saying-and-expecting-a-farewell-to-a-much-loved-man/"
+    },
+    {
+        "id": "aj7uow2sy",
+        "title": "Consumer durables industry bets on 2027 recovery after margin squeeze",
+        "excerpt": "The appliances and consumer electronics industry is banking on demand recovery and profitability in 2027 after a difficult year marked by soaring component costs, supply-chain disruptions, weak television sales and subdued festive-season demand, even as manuf…",
+        "content": "<p>The appliances and consumer electronics industry is banking on demand recovery and profitability in 2027 after a difficult year marked by soaring component costs, supply-chain disruptions, weak television sales and subdued festive-season demand, even as manuf…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/11/full/1796969944-3086.png",
+        "date": "Dec 21, 2026",
+        "url": "https://www.business-standard.com/industry/news/consumer-durables-industry-bets-on-2027-recovery-after-margin-squeeze-126122100187_1.html"
+    },
+    {
+        "id": "iqhpknhih",
+        "title": "How Digital Content Platforms Are Expanding Beyond Traditional Media",
+        "excerpt": "The old media map had firm borders. Newspapers printed, broadcasters scheduled, studios released, and audiences waited. Digital publishers now act more like living services than fixed channels. A cooking site sells meal plans, a sports app carries live data, …",
+        "content": "<p>The old media map had firm borders. Newspapers printed, broadcasters scheduled, studios released, and audiences waited. Digital publishers now act more like living services than fixed channels. A cooking site sells meal plans, a sports app carries live data, …</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://the-digital-reader.com/wp-content/uploads/2026/12/How-Digital-Content-Platforms-Are-Expanding-Beyond-Traditional-Media.jpg",
+        "date": "Dec 21, 2026",
+        "url": "https://the-digital-reader.com/digital-content-platforms-expanding-beyond-media-now/"
+    },
+    {
+        "id": "fc9m6wfzu",
+        "title": "'Let's bring a smile to naraz fufa's face': PM Narendra Modi pitches India's growth, trade deals ahead of Parliament's Winter Session",
+        "excerpt": "Modi urged MPs to use Parliament’s Winter Session productively and work in the national interest. He cited around eight per cent growth and recent trade agreements with the United States, Canada and European Union. He said the deals could widen market access,…",
+        "content": "<p>Modi urged MPs to use Parliament’s Winter Session productively and work in the national interest. He cited around eight per cent growth and recent trade agreements with the United States, Canada and European Union. He said the deals could widen market access,…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-83940,resizemode-75,msid-136911137/news/politics-and-nation/lets-bring-a-smile-to-naraz-fufas-face-pm-narendra-modi-pitches-indias-growth-trade-deals-ahead-of-parliaments-winter-session.jpg",
+        "date": "Dec 21, 2026",
+        "url": "https://m.economictimes.com/news/politics-and-nation/lets-bring-a-smile-to-naraz-fufas-face-pm-narendra-modi-pitches-indias-growth-trade-deals-ahead-of-parliaments-winter-session/articleshow/136911137.cms"
+    },
+    {
+        "id": "6282c4g0e",
+        "title": "Scientists discover perfectly preserved 99-million-year-old snail with mohawk-like ‘do resembling music legend",
+        "excerpt": "The gastropod’s wild ‘do was so striking that researchers christened it A. flinti – honoring late electronic musician Keith Flint, the frontman of The Prodigy who sported the daring haircut. …",
+        "content": "<p>The gastropod’s wild ‘do was so striking that researchers christened it A. flinti – honoring late electronic musician Keith Flint, the frontman of The Prodigy who sported the daring haircut. …</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-qjponhik7-1797829671479.jpg?quality=75&strip=all&1797811703&w=1200",
+        "date": "Dec 21, 2026",
+        "url": "https://nypost.com/2026/12/21/science/scientists-discover-perfectly-preserved-99-million-year-old-snail-with-mohawk-like-do-resembling-music-legend/"
+    },
+    {
+        "id": "i4drczs5z",
+        "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+        "excerpt": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+        "content": "<p>Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1200&h=675",
+        "date": "Dec 21, 2026",
+        "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+    },
+    {
+        "id": "qwsbx3pk7",
+        "title": "Media Buying Briefing: Agency leaders predict what to expect in 2027",
+        "excerpt": "Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.",
+        "content": "<p>Digiday asked industry leaders one question: What’s going to have the biggest influence on media agencies in 2027, and why? Here are their answers.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://digiday.com/wp-content/uploads/sites/3/2017/04/money-1.jpg",
+        "date": "Dec 21, 2026",
+        "url": "https://digiday.com/media-buying/media-buying-briefing-agency-leaders-predict-what-to-expect-in-2027/"
+    },
+    {
+        "id": "r7hexs6g7",
+        "title": "The Hague Puts Pressure on Gold and Bitcoin Owners",
+        "excerpt": "Photo Credit:\n \n PixabayBy Thomas KolbeAn intrusion into the citizens' private sphere so grave that this obvious political blow against financial freedom will not simply be allowed to pass without a major conflict.",
+        "content": "<p>Photo Credit:\n \n PixabayBy Thomas KolbeAn intrusion into the citizens' private sphere so grave that this obvious political blow against financial freedom will not simply be allowed to pass without a major conflict.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://images.americanthinker.com/ga/ga8rewnce8fivdiyijla_1200.jpg",
+        "date": "Dec 21, 2026",
+        "url": "https://www.americanthinker.com/articles/2026/12/the-hague-puts-pressure-on-gold-and-bitcoin-owners/"
+    },
+    {
         "id": "5cee9m4xx",
         "title": "UNIFIL's Departure Risks Renewed Escalation — Spokesperson",
         "excerpt": "The United Nations Interim Force in Lebanon (UNIFIL) will begin its drawdown on January 1 under the newly adopted UN Security Council Resolution 2844, while warning that leaving a security vacuum in southern Lebanon carries a real risk of renewed conflict, a …",
