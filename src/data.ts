@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "idkf2obbz",
+        "title": "Premium leisure flyers reshaping airline profits as many carriers struggle to earn more than a cup of coffee: McKinsey",
+        "excerpt": "Despite charging thousands of rupees for flight tickets, airlines make surprisingly little profit per passenger. A McKinsey expert explains why the industry struggles with thin margins and how premium travel and AI are reshaping its business model.",
+        "content": "<p>Despite charging thousands of rupees for flight tickets, airlines make surprisingly little profit per passenger. A McKinsey expert explains why the industry struggles with thin margins and how premium travel and AI are reshaping its business model.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/22/1600x900/logo/Airlines_business-class-AI_image_1797914445767_OLca_1797914445933_3xVQ_b269561c-527c-49c9-b047-6605de27c6d7_fWpp.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.livemint.com/industry/premium-leisure-flyers-reshaping-airline-profits-as-many-carriers-struggle-to-earn-more-than-a-cup-of-coffee-mckinsey-11797913920650.html"
+    },
+    {
+        "id": "01nc7711e",
+        "title": "Microsoft boss warns AI could leave businesses facing a never-ending bill to keep hackers at bay",
+        "excerpt": "Satya Nadella's warning comes just days after hackers exploited vulnerabilities in Microsoft software during a wave of attacks targeting US government systems.",
+        "content": "<p>Satya Nadella's warning comes just days after hackers exploited vulnerabilities in Microsoft software during a wave of attacks targeting US government systems.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://i.dailymail.com/1s/2026/12/21/20/113214365-0-Nadella_s_intervention_is_particularly_notable_given_Microsoft_s-a-8_1797885617279.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.dailymail.com/yourmoney/article-16386183/microsoft-satya-nadella-ai-cybersecurity-hackers.html"
+    },
+    {
+        "id": "ij6jn0v2f",
+        "title": "Stark County high school basketball scores, recaps for Dec. 21-26",
+        "excerpt": "Here's a look at Stark County-area high school basketball scores and recaps and other OHSAA winter sports results for Dec. 21-26.",
+        "content": "<p>Here's a look at Stark County-area high school basketball scores and recaps and other OHSAA winter sports results for Dec. 21-26.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/ed9c9899931b9ad2b098bf52f7aa181c19083733c960593f76a3b6271d5fd731/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-repository%2F5d5e63c63f3c7bc74c2d5bfea60b00f2.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.cantonrep.com/story/sports/high-school/2026/12/21/ohio-high-school-basketball-scores-stark-county-ohsaa-bowling-results/93127062007/"
+    },
+    {
+        "id": "34ps9zt7j",
+        "title": "UK faces growing calls to tax AI before profits shift from workers to bots",
+        "excerpt": "Economists and politicians warn that if AI shifts income from workers to the firms that own and use it, more of the economy could be taxed at the lower rates applied to profits",
+        "content": "<p>Economists and politicians warn that if AI shifts income from workers to the firms that own and use it, more of the economy could be taxed at the lower rates applied to profits</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797912990-441.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.business-standard.com/world-news/uk-faces-growing-calls-to-tax-ai-before-profits-shift-from-workers-to-bots-126122200200_1.html"
+    },
+    {
+        "id": "l493vwkov",
+        "title": "One of Nicky Hilton’s Former Nannies Defends Her Amid Lobster Salad Controversy",
+        "excerpt": "One of Nicky Hilton‘s former nannies is weighing in on the lobster salad controversy. What Did Nicky Hilton’s Former Nanny […]\nThe post One of Nicky Hilton’s Former Nannies Defends Her Amid Lobster Salad Controversy appeared first on Just Jared - Celebrity Ne…",
+        "content": "<p>One of Nicky Hilton‘s former nannies is weighing in on the lobster salad controversy. What Did Nicky Hilton’s Former Nanny […]\nThe post One of Nicky Hilton’s Former Nannies Defends Her Amid Lobster Salad Controversy appeared first on Just Jared - Celebrity Ne…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/nicky-hilton-former-nanny-speaks.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.justjared.com/2026/12/21/one-of-nicky-hiltons-former-nannies-defends-her-amid-lobster-salad-controversy/"
+    },
+    {
+        "id": "s5rki8nxq",
+        "title": "Seed funding gets bigger as deeptech startups demand more capital",
+        "excerpt": "Deeptech startups are raising increasingly larger seed rounds as capital-intensive technologies such as AI and semiconductors require significant upfront investment in research, development and infrastructure.",
+        "content": "<p>Deeptech startups are raising increasingly larger seed rounds as capital-intensive technologies such as AI and semiconductors require significant upfront investment in research, development and infrastructure.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Deeptech_istock_1797872748902_MO25_1797872754640_yICO_26d666fe-f568-4979-b5d8-24fa44c8396a_buWZ.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.livemint.com/companies/start-ups/seed-funding-gets-bigger-as-deeptech-startups-demand-more-capital-11796829110290.html"
+    },
+    {
+        "id": "z74uxoa96",
+        "title": "Epic Games Updates Terms to Curb AI Training on Its Game Data",
+        "excerpt": "The revised terms also say parents and guardians will be held responsible for all account and game activities of their children.\nEpic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible f…",
+        "content": "<p>The revised terms also say parents and guardians will be held responsible for all account and game activities of their children.\nEpic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible f…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://sm.pcmag.com/pcmag_me/news/e/epic-games/epic-games-updates-terms-to-curb-ai-training-on-its-game-dat_kpyg.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://me.pcmag.com/en/games/38886/epic-games-updates-terms-to-curb-ai-training-on-its-game-data"
+    },
+    {
+        "id": "cletnd078",
+        "title": "Who Won ‘Holiday Baking Championship’ 2026? Winner Revealed for Season 13 of Food Network Show!",
+        "excerpt": "The winner of Holiday Baking Championship‘s 2026 season has been revealed! Season 13 of the Food Network competition series came […]\nThe post Who Won ‘Holiday Baking Championship’ 2026? Winner Revealed for Season 13 of Food Network Show! appeared first on Jus…",
+        "content": "<p>The winner of Holiday Baking Championship‘s 2026 season has been revealed! Season 13 of the Food Network competition series came […]\nThe post Who Won ‘Holiday Baking Championship’ 2026? Winner Revealed for Season 13 of Food Network Show! appeared first on Jus…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/holiday-baking-championship-food-network-finale.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.justjared.com/2026/12/21/who-won-holiday-baking-championship-2026-winner-revealed-for-season-13-of-food-network-show/"
+    },
+    {
+        "id": "aad35k6xb",
+        "title": "From Iran war to Trump-Xi-Putin talks: How geopolitics shaped 2026 globally",
+        "excerpt": "From the US-Israel-Iran war and the Strait of Hormuz crisis to the Brics and Nato summits, 2026 witnessed military conflicts, diplomatic engagements and shifting global alliances",
+        "content": "<p>From the US-Israel-Iran war and the Strait of Hormuz crisis to the Brics and Nato summits, 2026 witnessed military conflicts, diplomatic engagements and shifting global alliances</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/19/full/1795083947-5613.JPG",
+        "date": "Dec 22, 2026",
+        "url": "https://www.business-standard.com/world-news/from-iran-war-to-trump-xi-putin-talks-how-geopolitics-shaped-2026-globally-126122200050_1.html"
+    },
+    {
+        "id": "y989mh0jd",
+        "title": "Harry Jowsey Leaves Little to Imagination While Wearing Gray Sweatpants in Revealing",
+        "excerpt": "Harry Jowsey has been showing off his physique in new photos shared to X and one series of photos left […]\nThe post Harry Jowsey Leaves Little to Imagination While Wearing Gray Sweatpants in Revealing appeared first on Just Jared - Celebrity News, Entertainme…",
+        "content": "<p>Harry Jowsey has been showing off his physique in new photos shared to X and one series of photos left […]\nThe post Harry Jowsey Leaves Little to Imagination While Wearing Gray Sweatpants in Revealing appeared first on Just Jared - Celebrity News, Entertainme…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/harry-jowsey-revealing-photos.jpg",
+        "date": "Dec 22, 2026",
+        "url": "https://www.justjared.com/2026/12/21/harry-jowsey-leaves-little-to-imagination-while-wearing-gray-sweatpants-in-revealing/"
+    },
+    {
         "id": "6merohsdz",
         "title": "Why fake a customer when you can hijack a real one?",
         "excerpt": "Fraudsters are breaking into real customers’ accounts, or talking the owners into sending the money themselves. Those two schemes are now the ones U.S. financial institutions most often name when asked what fraud they see. Last year’s leader, synthetic identi…",
