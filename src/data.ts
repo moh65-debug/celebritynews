@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "dxr03ijnc",
+        "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian startups",
+        "excerpt": "India’s competition watchdog is examining allegations that Meta barred rival AI agents from WhatsApp while promoting its Muse assistant. A nonprofit’s confidential complaint seeks interim relief, warning the limits could hurt competing services and startups. …",
+        "content": "<p>India’s competition watchdog is examining allegations that Meta barred rival AI agents from WhatsApp while promoting its Muse assistant. A nonprofit’s confidential complaint seeks interim relief, warning the limits could hurt competing services and startups. …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-136967691/136967691.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/whatsapp-faces-cci-scrutiny-over-rival-ai-agent-ban-as-indian-startups-flag-market-access-concerns/articleshow/136967590.cms"
+    },
+    {
+        "id": "gk3mzju8j",
+        "title": "Mohammed Ben Sulayem Wants a Chinese Team in F1 - Here's How That Could Open a Door for Lotus",
+        "excerpt": "Lotus could have an unexpected route back to F1 if Geely decides to pursue an entry. The Chinese automotive group owns the British sports car…",
+        "content": "<p>Lotus could have an unexpected route back to F1 if Geely decides to pursue an entry. The Chinese automotive group owns the British sports car…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/637a4e7b997e0e7dabb8c2483bf039b5fe05c6629ddffcf43b97b0c28829b6b4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ff1_chronicle_874%2Ff1308f7f248fb90e9cba6eaa09df1b72.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://f1chronicle.com/ben-sulayem-chinese-team-f1-open-door-for-lotus/"
+    },
+    {
+        "id": "lsqcdigwp",
+        "title": "Clint Eastwood gave honest seven-word opinion on his 70-year Hollywood career in final interview before his death",
+        "excerpt": "Clint Eastwood offered his honest thoughts regarding his Hollywood career in his final interview before his death at age 96.",
+        "content": "<p>Clint Eastwood offered his honest thoughts regarding his Hollywood career in his final interview before his death at age 96.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://i.dailymail.com/1s/2026/12/23/04/113243025-0-image-m-90_1797999856533.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16390111/clint-eastwood-honest-opinon-hollywood-career-final-interview-death.html"
+    },
+    {
+        "id": "1i8eni3bp",
+        "title": "Watch: China Built Its Robot Dogs On US Military Research, Now It's Showing Off Robot Soldiers",
+        "excerpt": "Watch: China Built Its Robot Dogs On US Military Research, Now It's Showing Off Robot Soldiers\n\n China has unveiled a humanoid robot soldier that works alongside a pack of robot wolves, and US military money helped pay for the research behind the country's mo…",
+        "content": "<p>Watch: China Built Its Robot Dogs On US Military Research, Now It's Showing Off Robot Soldiers\n\n China has unveiled a humanoid robot soldier that works alongside a pack of robot wolves, and US military money helped pay for the research behind the country's mo…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Chinese%20Robot%20Wolves%20and%20Saluting%20Humanoid.png",
+        "date": "Dec 23, 2026",
+        "url": "https://www.zerohedge.com/technology/watch-china-built-its-robot-dogs-us-military-research-now-its-showing-robot-soldiers"
+    },
+    {
+        "id": "wrwolkf7x",
+        "title": "Microsoft accelerates effort to ward off AI hacking",
+        "excerpt": "The world’s largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year",
+        "content": "<p>The world’s largest software maker now aims to encrypt its critical products and services with so-called post-quantum cryptographic techniques by the end of next year</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/9g8t3w/article71847711.ece/alternates/LANDSCAPE_1200/2026-12-11T002920Z_562877371_RC25NOA2UBG9_RTRMADP_3_MICROSOFT-CYBERSECURITY.JPG",
+        "date": "Dec 23, 2026",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/microsoft-accelerates-effort-to-ward-off-ai-assisted-hacking"
+    },
+    {
+        "id": "eitdx3c5f",
+        "title": "Japan moves to bring overseas cloud access to AI computing under export controls",
+        "excerpt": "Data center operators in Japan could face government scrutiny over which overseas customers use their most powerful computers, and for what purpose, under a plan to extend export controls from hardware and technology to computing services.",
+        "content": "<p>Data center operators in Japan could face government scrutiny over which overseas customers use their most powerful computers, and for what purpose, under a plan to extend export controls from hardware and technology to computing services.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.digitimes.com/newsshow/20261223VL206_files/2_2b.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://www.digitimes.com/news/a20261223VL206/government-data-center-technology-2027-hardware.html"
+    },
+    {
+        "id": "je07i15xa",
+        "title": "AI toys win hearts in China despite safety concerns",
+        "excerpt": "Safety concerns have made major global toymakers reluctant to infuse products with artificial intelligence -- making way for Chinese upstarts, many of whom market their talking gadgets as wholesome, screen-free education tools.\nThe post AI toys win hearts in …",
+        "content": "<p>Safety concerns have made major global toymakers reluctant to infuse products with artificial intelligence -- making way for Chinese upstarts, many of whom market their talking gadgets as wholesome, screen-free education tools.\nThe post AI toys win hearts in …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.digitaljournal.com/wp-content/uploads/2026/12/cb907abc2285c1327e89a2a5e1678d8d6fd6f7d2.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://www.digitaljournal.com/article/ai-toys-win-hearts-in-china-despite-safety-concerns/"
+    },
+    {
+        "id": "l6wyo3dkk",
+        "title": "Can decoding dog DNA explain how genes influence personality?",
+        "excerpt": "Can specific pieces of genetic information predict personality? U of A researchers turned to man's best friend for answers. Their findings could help explain how genes influence behavior across species.",
+        "content": "<p>Can specific pieces of genetic information predict personality? U of A researchers turned to man's best friend for answers. Their findings could help explain how genes influence behavior across species.</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://cdn.uanews.arizona.edu/s3fs-public/2026-11/EMB_Canine-Genetics_Feature.jpg?VersionId=IWBJZp6CYj6e4se.2mAaeNcuaIFZNcNE",
+        "date": "Dec 23, 2026",
+        "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality"
+    },
+    {
+        "id": "b1os6clye",
+        "title": "Arnold Schwarzenegger, Steven Spielberg & More Stars Pay Tribute to Clint Eastwood Following His Death at 96",
+        "excerpt": "Clint Eastwood has passed away. The legendary actor and filmmaker died at 96 at his home in Carmel, Calif., on […]\nThe post Arnold Schwarzenegger, Steven Spielberg & More Stars Pay Tribute to Clint Eastwood Following His Death at 96 appeared first on Just Jar…",
+        "content": "<p>Clint Eastwood has passed away. The legendary actor and filmmaker died at 96 at his home in Carmel, Calif., on […]\nThe post Arnold Schwarzenegger, Steven Spielberg & More Stars Pay Tribute to Clint Eastwood Following His Death at 96 appeared first on Just Jar…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/clint-eastwood-tributes-01.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://www.justjared.com/2026/12/22/arnold-schwarzenegger-steven-spielberg-more-stars-pay-tribute-to-clint-eastwood-following-his-death-at-96/"
+    },
+    {
+        "id": "rcriofyh7",
+        "title": "China's Investment Collapse: Private Firms Slash 12%, Property Plunges 22%, Starts Sink 25%",
+        "excerpt": "China's Investment Collapse: Private Firms Slash 12%, Property Plunges 22%, Starts Sink 25%\n\n Authored by Daniel Lacalle via dlacalle.com,\r\nChina's official GDP figures tell the story of an economy growing in line with the government's target.\r\nAs always. Rea…",
+        "content": "<p>China's Investment Collapse: Private Firms Slash 12%, Property Plunges 22%, Starts Sink 25%\n\n Authored by Daniel Lacalle via dlacalle.com,\r\nChina's official GDP figures tell the story of an economy growing in line with the government's target.\r\nAs always. Rea…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Z%20%2822%29.jpg",
+        "date": "Dec 23, 2026",
+        "url": "https://www.zerohedge.com/economics/chinas-investment-collapse-private-firms-slash-12-property-plunges-22-starts-sink-25"
+    },
+    {
         "id": "idkf2obbz",
         "title": "Premium leisure flyers reshaping airline profits as many carriers struggle to earn more than a cup of coffee: McKinsey",
         "excerpt": "Despite charging thousands of rupees for flight tickets, airlines make surprisingly little profit per passenger. A McKinsey expert explains why the industry struggles with thin margins and how premium travel and AI are reshaping its business model.",
