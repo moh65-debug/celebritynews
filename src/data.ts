@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "k2so6tgdm",
+        "title": "Jon Hamm Needed Vocal Cord Surgery After Smoking Too Many Fake Cigarettes on ‘Mad Men’",
+        "excerpt": "Jon Hamm is looking back at a health scare he suffered during his time on Mad Men. During a recent […]\nThe post Jon Hamm Needed Vocal Cord Surgery After Smoking Too Many Fake Cigarettes on ‘Mad Men’ appeared first on Just Jared - Celebrity News, Entertainment…",
+        "content": "<p>Jon Hamm is looking back at a health scare he suffered during his time on Mad Men. During a recent […]\nThe post Jon Hamm Needed Vocal Cord Surgery After Smoking Too Many Fake Cigarettes on ‘Mad Men’ appeared first on Just Jared - Celebrity News, Entertainment…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/jon-hamm-fake-cigarettes.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.justjared.com/2026/12/23/jon-hamm-needed-vocal-cord-surgery-after-smoking-too-many-fake-cigarettes-on-mad-men/"
+    },
+    {
+        "id": "ywdl7w05a",
+        "title": "Developing nation to developed nation: Education reforms - a mandatory step",
+        "excerpt": "India on August 5, 2022, on its 75th independence day, did set a goal of becoming a developed nation by 2047, i.e by its centenary of independence.",
+        "content": "<p>India on August 5, 2022, on its 75th independence day, did set a goal of becoming a developed nation by 2047, i.e by its centenary of independence.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137002778/137002778.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://timesofindia.indiatimes.com/defence/news/developing-nation-to-developed-nation-education-reforms-a-mandatory-step/articleshow/137002622.cms"
+    },
+    {
+        "id": "24z30edcw",
+        "title": "From factories to banks, AI fuels a wave of cyberattacks on India Inc in 2026",
+        "excerpt": "AI is accelerating cyberattacks on Indian businesses, with banks, manufacturers and critical infrastructure facing rising threats.",
+        "content": "<p>AI is accelerating cyberattacks on Indian businesses, with banks, manufacturers and critical infrastructure facing rising threats.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://images.moneycontrol.com/static-mcnews/2021/03/hacking_shutterstock_578912143.jpg?impolicy=website&width=1600&height=900",
+        "date": "Dec 24, 2026",
+        "url": "https://www.moneycontrol.com/news/business/information-technology/from-factories-to-banks-ai-fuels-a-wave-of-cyberattacks-on-india-inc-in-2026-14110496.html"
+    },
+    {
+        "id": "trufkppw0",
+        "title": "Dense fog blankets Delhi-NCR; flight and rail operations disrupted",
+        "excerpt": "Dense fog and poor visibility disrupt air and rail traffic across Delhi-NCR, with flights cancelled and trains running late as the IMD issues a red alert",
+        "content": "<p>Dense fog and poor visibility disrupt air and rail traffic across Delhi-NCR, with flights cancelled and trains running late as the IMD issues a red alert</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-12/19/full/1766159475-6699.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.business-standard.com/india-news/dense-fog-blankets-delhi-ncr-flight-and-rail-operations-disrupted-126122400171_1.html"
+    },
+    {
+        "id": "8ym5ycftp",
+        "title": "Newsweek Sued OpenAI, and Wants to Bring Along Every Publisher Without a Deal",
+        "excerpt": "You are receiving this exclusive preview of Mediaite’s new AI Newsletter! The Mediaite AI Newsletter is a weekly newsletter that shows consumers and industry professionals how AI is being used across news, media, and the creator economy. If you’d like to see …",
+        "content": "<p>You are receiving this exclusive preview of Mediaite’s new AI Newsletter! The Mediaite AI Newsletter is a weekly newsletter that shows consumers and industry professionals how AI is being used across news, media, and the creator economy. If you’d like to see …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.mediaite.com/wp-content/uploads/2026/12/Newsweek1.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.mediaite.com/media/news/newsweek-sued-openai-and-wants-to-bring-along-every-publisher-without-a-deal/"
+    },
+    {
+        "id": "fb4l3klmw",
+        "title": "Clint Eastwood rode alone in American movies: An appreciation",
+        "excerpt": "Clint Eastwood was a cowboy and a gunslinger and a tough guy. But he was also an artist, and a definitively American one.",
+        "content": "<p>Clint Eastwood was a cowboy and a gunslinger and a tough guy. But he was also an artist, and a definitively American one.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://media.nbclosangeles.com/2026/12/White-Hunter-Black-Heart-129924750-Getty.jpg?quality=85&strip=all&resize=1200%2C675",
+        "date": "Dec 24, 2026",
+        "url": "https://www.nbclosangeles.com/entertainment/entertainment-news/clint-eastwood-rode-alone-in-american-movies-an-appreciation/3986034/"
+    },
+    {
+        "id": "a33ukvout",
+        "title": "Top mergers, demergers and biggest business deals of 2026",
+        "excerpt": "IPO fundraising touched a record ₹1.97 lakh crore; Biggest IPOs of 2026 includes Jio Platforms, NSE, SBI Funds Management, Manipal Health, Mahanadi Coalfields, Indo-MIM, Fractal Analytics and Turtlemint.",
+        "content": "<p>IPO fundraising touched a record ₹1.97 lakh crore; Biggest IPOs of 2026 includes Jio Platforms, NSE, SBI Funds Management, Manipal Health, Mahanadi Coalfields, Indo-MIM, Fractal Analytics and Turtlemint.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://bl-i.thgim.com/public/incoming/qsuvnq/article71851449.ece/alternates/LANDSCAPE_1200/PO03_Gears_mergers.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.thehindubusinessline.com/companies/top-mergers-demergers-and-biggest-business-deals-of-2026/article71848062.ece"
+    },
+    {
+        "id": "4c6ojjman",
+        "title": "'Models surpass humans': Sam Altman seeks federal agency to regulate AI",
+        "excerpt": "OpenAI CEO Sam Altman has urged the US government to set up a federal AI agency to protect people from AI risks and ensure wider access to the technology as models grow more powerful",
+        "content": "<p>OpenAI CEO Sam Altman has urged the US government to set up a federal AI agency to protect people from AI risks and ensure wider access to the technology as models grow more powerful</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/11/full/1789097467-8132.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.business-standard.com/technology/artificial-intelligence/sam-altman-dual-mandate-federal-ai-agency-models-humans-superintelligence-126122400149_1.html"
+    },
+    {
+        "id": "zoope2qud",
+        "title": "Jensen Huang says Nvidia created succession plan for emergencies",
+        "excerpt": "Succession planning has long been a concern at Nvidia, where Jensen Huang oversees dozens of executives directly and remains closely involved in decision-making.",
+        "content": "<p>Succession planning has long been a concern at Nvidia, where Jensen Huang oversees dozens of executives directly and remains closely involved in decision-making.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=75,format=auto,fit=scale-down,dpr=1,width=1600,height=1000/https://media.freemalaysiatoday.com/v3/2026/12/3e161fd1-65c8-4fcb-8eaa-b9c7aa710738-EPA-Images---Jensen-Huang---Hearing---11122026.webp",
+        "date": "Dec 24, 2026",
+        "url": "https://www.freemalaysiatoday.com/category/business/2026/12/24/jensen-huang-says-nvidia-created-succession-plan-for-emergencies"
+    },
+    {
+        "id": "8un7jmu0j",
+        "title": "Livvy Dunne & Boyfriend Paul Skenes Hold Hands on Date Night in NYC (Photos)",
+        "excerpt": "Livvy Dunne and Paul Skenes are stepping out ahead of the holidays! The cute couple held hands as they arrived […]\nThe post Livvy Dunne & Boyfriend Paul Skenes Hold Hands on Date Night in NYC (Photos) appeared first on Just Jared - Celebrity News, Entertainme…",
+        "content": "<p>Livvy Dunne and Paul Skenes are stepping out ahead of the holidays! The cute couple held hands as they arrived […]\nThe post Livvy Dunne & Boyfriend Paul Skenes Hold Hands on Date Night in NYC (Photos) appeared first on Just Jared - Celebrity News, Entertainme…</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://www.justjared.com/wp-content/uploads/2026/12/livvy-dunne-date-night-verde.jpg",
+        "date": "Dec 24, 2026",
+        "url": "https://www.justjared.com/2026/12/23/livvy-dunne-boyfriend-paul-skenes-hold-hands-on-date-night-in-nyc-photos/"
+    },
+    {
         "id": "dxr03ijnc",
         "title": "Why Meta's WhatsApp ban on rival AI agents has triggered CCI scrutiny and raised concerns among Indian startups",
         "excerpt": "India’s competition watchdog is examining allegations that Meta barred rival AI agents from WhatsApp while promoting its Muse assistant. A nonprofit’s confidential complaint seeks interim relief, warning the limits could hurt competing services and startups. …",
