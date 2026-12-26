@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "ka5hr2s4z",
+        "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+        "excerpt": "OpenAI substantially slowed the rate of our capability improvement to focus on safety and security on its own initiative, says Altman",
+        "content": "<p>OpenAI substantially slowed the rate of our capability improvement to focus on safety and security on its own initiative, says Altman</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/7372yt/article71502559.ece/alternates/LANDSCAPE_1200/2026-09-23T195301Z_1785342310_RC27PNA296TC_RTRMADP_3_AI-UN.JPG",
+        "date": "Dec 25, 2026",
+        "url": "https://www.thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece"
+    },
+    {
+        "id": "1ki6x4qfh",
+        "title": "AI makes game development easier, marketing competition intensifies in gaming industry",
+        "excerpt": "AI is lowering barriers to game development, increasing the supply of new titles and intensifying competition to secure users, the gaming industry shows. Generative AI is being used across programming, graphics and planning, helping small studios and solo dev…",
+        "content": "<p>AI is lowering barriers to game development, increasing the supply of new titles and intensifying competition to secure users, the gaming industry shows. Generative AI is being used across programming, graphics and planning, helping small studios and solo dev…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.digitaltoday.co.kr/news/photo/202612/723853_670946_52.png",
+        "date": "Dec 25, 2026",
+        "url": "https://www.digitaltoday.co.kr/en/view/143982/ai-makes-game-development-easier-marketing-competition-intensifies-in-gaming-industry"
+    },
+    {
+        "id": "78p0souql",
+        "title": "Netherlands orders Meta to halt smart glasses sales over privacy risks",
+        "excerpt": "The interim ruling represents one of the world's most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta",
+        "content": "<p>The interim ruling represents one of the world's most far-reaching restrictions yet on camera-equipped smart glasses and could encourage tougher enforcement of European privacy rules against Meta</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-07/09/full/1783598627-5745.jpg",
+        "date": "Dec 25, 2026",
+        "url": "https://www.business-standard.com/world-news/netherlands-orders-meta-to-halt-smart-glasses-sales-over-privacy-risks-126122500101_1.html"
+    },
+    {
+        "id": "9grx0mfi1",
+        "title": "If an AI agent transfers money, shares personal data or makes decisions without permission, who is legally responsible? India's proposed AI regulation framework seeks to define accountability for developers, technology companies and users",
+        "excerpt": "India's MeitY consultation examines who should bear responsibility when autonomous AI agents act for users and organizations. It considers duties for developers, providers, deployers and users based on control, knowledge and contribution to harm. Suggested sa…",
+        "content": "<p>India's MeitY consultation examines who should bear responsibility when autonomous AI agents act for users and organizations. It considers duties for developers, providers, deployers and users based on control, knowledge and contribution to harm. Suggested sa…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137031941/137031941.jpg",
+        "date": "Dec 25, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/aiq/if-an-ai-agent-transfers-money-shares-personal-data-or-makes-decisions-without-permission-who-is-legally-responsible-indias-proposed-ai-regulation-framework-seeks-to-define-accountability-for-developers-technology-companies-and-users/articleshow/137031925.cms"
+    },
+    {
+        "id": "qx1ynmqru",
+        "title": "The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards",
+        "excerpt": "The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards\n\n Authored by Benny Peiser via The Daily Sceptic,\r\nThere are certainly risks with AI, but the best way to address them is through openness and transparency - and the very worst way wou…",
+        "content": "<p>The Man With An Asteroid Named After Him Says AI Doomers Have It Backwards\n\n Authored by Benny Peiser via The Daily Sceptic,\r\nThere are certainly risks with AI, but the best way to address them is through openness and transparency - and the very worst way wou…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/11529-1-Screenshot-2026-12-23-152956.png",
+        "date": "Dec 25, 2026",
+        "url": "https://www.zerohedge.com/geopolitical/man-asteroid-named-after-him-says-ai-doomers-have-it-backwards"
+    },
+    {
+        "id": "kau0kcga2",
+        "title": "Karl Stefanovic reflects on 'wild' year and reveals his unconventional Christmas plans following shock Channel Nine exit",
+        "excerpt": "Karl Stefanovic has reflected on one of the most tumultuous years of his television career as he prepares to spend the festive season working following his departure from Channel Nine.",
+        "content": "<p>Karl Stefanovic has reflected on one of the most tumultuous years of his television career as he prepares to spend the festive season working following his departure from Channel Nine.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://i.dailymail.com/1s/2026/12/25/03/113275141-0-image-m-21_1798168735198.jpg",
+        "date": "Dec 25, 2026",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16393683/Karl-Stefanovic-reflects-wild-year.html"
+    },
+    {
+        "id": "2dr0ldg0e",
+        "title": "Cameron Diaz slams classic Christmas movie and says she turned it off while watching with her kids: 'It's so mean'",
+        "excerpt": "Diaz recalled rewatching a Christmas classic with her kids and said she was taken aback by the storyline when revisiting the 1964 film Rudolph the Red-Nosed Reindeer.",
+        "content": "<p>Diaz recalled rewatching a Christmas classic with her kids and said she was taken aback by the storyline when revisiting the 1964 film Rudolph the Red-Nosed Reindeer.</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://i.dailymail.com/1s/2026/12/25/01/113275345-0-image-m-33_1798163697265.jpg",
+        "date": "Dec 25, 2026",
+        "url": "https://www.dailymail.com/tvshowbiz/article-16393609/cameron-diaz-criticizes-christmas-movie-rudolph-reindeer.html"
+    },
+    {
+        "id": "d009gzvky",
+        "title": "UFC 2026 rewind: One memorable (or forgotten) moment from every event | Wonderboy’s perfect goodbye, Pt. 4",
+        "excerpt": "With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have p…",
+        "content": "<p>With 43 total Ultimate Fighting Championship (UFC) events throughout 2026 — on top of all the other promotions such as Professional Fighters League (PFL), Real American Freestyle (RAF), and Bare Knuckle Fighting Championship (BKFC) — combat sports fans have p…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/a4477ac82b112e101a2d2b1dea0c1fe9f482243b83596e3b60eca81a7aa2c45c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsb_nation_articles_115%2F5ce675cb5235f3f80e47384e219d582e.jpg",
+        "date": "Dec 25, 2026",
+        "url": "https://www.mmamania.com/ufc-news/493626/ufc-2026-rewind-best-moments-knockouts-wonderboy-pereira-part-4"
+    },
+    {
+        "id": "8gey9dmym",
+        "title": "Handelsblatt: Greece’s tax miracle and what Germany can learn from it",
+        "excerpt": "German financial newspaper hails Greece’s innovative tax collection methods, sharp decline in tax evasion and €9.1 billion in additional revenues by 2027\nThe post Handelsblatt: Greece’s tax miracle and what Germany can learn from it appeared first on ProtoThe…",
+        "content": "<p>German financial newspaper hails Greece’s innovative tax collection methods, sharp decline in tax evasion and €9.1 billion in additional revenues by 2027\nThe post Handelsblatt: Greece’s tax miracle and what Germany can learn from it appeared first on ProtoThe…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://en.protothema.gr/wp-content/uploads/2026/12/Screenshot-2026-12-25-at-3.11.14-AM.png",
+        "date": "Dec 25, 2026",
+        "url": "https://en.protothema.gr/2026/12/25/handelsblatt-greeces-tax-miracle-and-what-germany-can-learn-from-it/"
+    },
+    {
+        "id": "ajlzx6e68",
+        "title": "2PM Sports Kids' & Adult Adjustable Inline Skates w/ Light-Up Wheels (Violet Magenta) from $28.80 + Free S&H",
+        "excerpt": "2pmSports via Amazon has *2PM Sports Kids' & Adult Adjustable Inline Skates w/ Light-Up Wheels & Aluminum Frame* (Violet & Magenta, Various Sizes) on sale *from $28.79* with promo code VD7UZSA3 at...",
+        "content": "<p>2pmSports via Amazon has *2PM Sports Kids' & Adult Adjustable Inline Skates w/ Light-Up Wheels & Aluminum Frame* (Violet & Magenta, Various Sizes) on sale *from $28.79* with promo code VD7UZSA3 at...</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://slickdeals.net/attachment/2/0/3/1/1/5/0/450x450/23050131.thumb",
+        "date": "Dec 25, 2026",
+        "url": "https://slickdeals.net/f/20578884-2pm-sports-kids-adult-adjustable-inline-skates-w-light-up-wheels-aluminum-frame-various-from-28-79-free-shipping-w-prime-or-on-35"
+    },
+    {
         "id": "k2so6tgdm",
         "title": "Jon Hamm Needed Vocal Cord Surgery After Smoking Too Many Fake Cigarettes on ‘Mad Men’",
         "excerpt": "Jon Hamm is looking back at a health scare he suffered during his time on Mad Men. During a recent […]\nThe post Jon Hamm Needed Vocal Cord Surgery After Smoking Too Many Fake Cigarettes on ‘Mad Men’ appeared first on Just Jared - Celebrity News, Entertainment…",
