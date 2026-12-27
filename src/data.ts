@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "l1d8o8mbf",
+        "title": "Why India's latest banking reform falls short of meaningful change",
+        "excerpt": "The new banking reform Bill falls short of deeper PSU privatisation, raising concerns over efficiency and returns on public investment.",
+        "content": "<p>The new banking reform Bill falls short of deeper PSU privatisation, raising concerns over efficiency and returns on public investment.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/22/full/1797963127-28.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://www.business-standard.com/opinion/columns/why-india-s-latest-banking-reform-falls-short-of-meaningful-change-126122500863_1.html"
+    },
+    {
+        "id": "bndqc40xv",
+        "title": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027",
+        "excerpt": "Agricultural progress should be measured not merely by what is sown or estimated mid-season, but by how much of the country’s yield potential reaches the final harvest and how sustainably farmers earn from their land",
+        "content": "<p>Agricultural progress should be measured not merely by what is sown or estimated mid-season, but by how much of the country’s yield potential reaches the final harvest and how sustainably farmers earn from their land</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/x1e9xq/article71858370.ece/alternates/LANDSCAPE_1200/IMG_bl19_commodities_2_1_MHGUVF5F.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-a-review-of-indias-agricultural-achievements-key-industry-developments-challenges-and-priorities-for-2027/article71856759.ece"
+    },
+    {
+        "id": "rgh737fvj",
+        "title": "3 Chinese Tech Stocks Riding Beijing Support for AI Infrastructure",
+        "excerpt": "China's central bank just fired a warning shot at an overheated bond market while keeping the door open to cheaper money and extra support for technology and new-economy sectors, and that mix of caution and stimulus focus can shift where capital flows next. I…",
+        "content": "<p>China's central bank just fired a warning shot at an overheated bond market while keeping the door open to cheaper money and extra support for technology and new-economy sectors, and that mix of caution and stimulus focus can shift where capital flows next. I…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.biztoc.com/da875d6cb2f8a326_s.webp",
+        "date": "Dec 26, 2026",
+        "url": "https://biztoc.com/x/da875d6cb2f8a326"
+    },
+    {
+        "id": "xhqo5yfru",
+        "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+        "excerpt": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI i…",
+        "content": "<p>SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI i…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/photo/42031747.cms",
+        "date": "Dec 26, 2026",
+        "url": "https://m.economictimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms"
+    },
+    {
+        "id": "hx2wzwj0q",
+        "title": "US-China trade truce lifts emerging market stocks",
+        "excerpt": "Stocks and currencies rose after US and Chinese officials agreed to extend their trade truce by six months, easing concerns over global commerce and lifting demand for riskier assets in emerging markets. MSCI’s developing-market equity index gained 0.9%, and …",
+        "content": "<p>Stocks and currencies rose after US and Chinese officials agreed to extend their trade truce by six months, easing concerns over global commerce and lifting demand for riskier assets in emerging markets. MSCI’s developing-market equity index gained 0.9%, and …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-139024,resizemode-75,msid-137052406/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://m.economictimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms"
+    },
+    {
+        "id": "q0s55gygp",
+        "title": "The good climate news of 2026: Emissions dip, clean energy gains momentum",
+        "excerpt": "Despite an underwhelming climate summit and a year of disasters, falling fossil fuel emissions, faster adoption of clean technologies and rising green investment offered reasons for optimism in 2026",
+        "content": "<p>Despite an underwhelming climate summit and a year of disasters, falling fossil fuel emissions, faster adoption of clean technologies and rising green investment offered reasons for optimism in 2026</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/26/full/1798253782-8511.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://www.business-standard.com/world-news/the-good-climate-news-of-2026-emissions-dip-clean-energy-gains-momentum-126122600062_1.html"
+    },
+    {
+        "id": "aal37ha0a",
+        "title": "Trump's own in-law ditches MAGA in glitzy French makeover: Behind the gilded doors of Charles Kushner's Paris mansion after sex tape scandal",
+        "excerpt": "Charles Kushner tapped Chris Christie on the shoulder in a Manhattan restaurant, introduced himself to the prosecutor who had put him behind bars - and offered to buy him dinner.",
+        "content": "<p>Charles Kushner tapped Chris Christie on the shoulder in a Manhattan restaurant, introduced himself to the prosecutor who had put him behind bars - and offered to buy him dinner.</p>",
+        "celebrities": [],
+        "category": "Politics",
+        "image_url": "https://i.dailymail.com/1s/2026/12/22/19/113232089-0-image-m-11_1797966598202.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://www.dailymail.com/news/article-16354129/charles-kushner-maga-paris-mansion-scandal.html"
+    },
+    {
+        "id": "ih1ythynh",
+        "title": "Shai Gilgeous-Alexander isn’t just designing sneakers. He’s building a world at Nike",
+        "excerpt": "When Shai Gilgeous-Alexander first met Ross Klein, Nike Basketball’s vice president and senior creative director, the Oklahoma City Thunder point guard left little room for small talk. “I’m going to take your job,” the two-time NBA MVP and 2025 NBA champion s…",
+        "content": "<p>When Shai Gilgeous-Alexander first met Ross Klein, Nike Basketball’s vice president and senior creative director, the Oklahoma City Thunder point guard left little room for small talk. “I’m going to take your job,” the two-time NBA MVP and 2025 NBA champion s…</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://andscape.com/wp-content/uploads/2026/12/nike-sketching-w-shai-nov26-ghost-hos0371-e1798036950979.jpg?resize=1280,720",
+        "date": "Dec 26, 2026",
+        "url": "https://andscape.com/features/shai-gilgeous-alexander-nike-shai-002-signature-sneakers-debut-christmas/"
+    },
+    {
+        "id": "gppn356ch",
+        "title": "New Strategy Positions Cyber as Tool for National Power",
+        "excerpt": "The War Department’s 2026 Cyber Strategy, released today, calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.   “Cyberspace is now a warfighting domain, and our adve…",
+        "content": "<p>The War Department’s 2026 Cyber Strategy, released today, calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.   “Cyberspace is now a warfighting domain, and our adve…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://soldiersystems.net/wp-content/uploads/2026/12/img_0265.jpeg",
+        "date": "Dec 26, 2026",
+        "url": "https://soldiersystems.net/2026/12/26/new-strategy-positions-cyber-as-tool-for-national-power/"
+    },
+    {
+        "id": "f8mq2irt2",
+        "title": "The Ukrainians kidnapped by Putin's child-snatchers... then forced to suffer sadistic physical and sexual abuse until they become 'Russian'",
+        "excerpt": "Moscow has snatched at least 38,601 children from Ukraine to Russia and temporarily-occupied Crimea since war was declared.",
+        "content": "<p>Moscow has snatched at least 38,601 children from Ukraine to Russia and temporarily-occupied Crimea since war was declared.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://i.dailymail.com/1s/2026/12/24/15/113233809-0-Ukrainian_and_Russian_children_pose_with_guns_at_a_Kremlin_run_y-a-7_1798124753020.jpg",
+        "date": "Dec 26, 2026",
+        "url": "https://www.dailymail.com/news/article-16377467/Ukrainians-kidnapped-Putin-child-snatchers-sadistic-physical-sexual-abuse.html"
+    },
+    {
         "id": "ka5hr2s4z",
         "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
         "excerpt": "OpenAI substantially slowed the rate of our capability improvement to focus on safety and security on its own initiative, says Altman",
