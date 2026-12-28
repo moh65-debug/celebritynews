@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "gdyp4v1ga",
+        "title": "Envision Energy Deepens Cambodia Engagement to Advance Future Energy Systems in Southeast Asia",
+        "excerpt": "Envision Energy, a global leader in green technology, engaged in high-level discussions with Cambodian government leaders to explore opportunities for deeper ...",
+        "content": "<p>Envision Energy, a global leader in green technology, engaged in high-level discussions with Cambodian government leaders to explore opportunities for deeper ...</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/27/VONGSEY.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://en.antaranews.com/news/451562/envision-energy-deepens-cambodia-engagement-to-advance-future-energy-systems-in-southeast-asia"
+    },
+    {
+        "id": "vwz3tfkh6",
+        "title": "Nasscom Says Offshoring Is Not Zero-Sum After Trump Orders US Job Review",
+        "excerpt": "President Donald Trump has ordered 45-day and 90-day reviews of white-collar offshoring, prompting Nasscom to defend India's $98.4 billion GCC sector.\nThe post Nasscom Says Offshoring Is Not Zero-Sum After Trump Orders US Job Review appeared first on Trak.in …",
+        "content": "<p>President Donald Trump has ordered 45-day and 90-day reviews of white-collar offshoring, prompting Nasscom to defend India's $98.4 billion GCC sector.\nThe post Nasscom Says Offshoring Is Not Zero-Sum After Trump Orders US Job Review appeared first on Trak.in …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://trak.in/stories/wp-content/uploads/2026/12/nasscom-says-offshoring-is-not-zero-sum-after-trump-orders-us-job.webp",
+        "date": "Dec 27, 2026",
+        "url": "https://trak.in/stories/nasscom-response-trump-white-collar-offshoring-review/"
+    },
+    {
+        "id": "8mo0g01z3",
+        "title": "SpaceX's AI expansion faces a $1 trillion hurdle | Can Elon Musk pull it off? Key challenges and potential payoffs",
+        "excerpt": "SpaceX plans to add at least 10 gigawatts of AI computing capacity in 2027, with Elon Musk aiming for as much as 20 gigawatts. At an estimated $50 billion per gigawatt, the expansion could cost nearly $1 trillion, requiring substantial new financing.",
+        "content": "<p>SpaceX plans to add at least 10 gigawatts of AI computing capacity in 2027, with Elon Musk aiming for as much as 20 gigawatts. At an estimated $50 billion per gigawatt, the expansion could cost nearly $1 trillion, requiring substantial new financing.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/27/1600x900/logo/elon_1798343309227_9GGy_1798343332900_7R1z_98e83371-1bd4-422f-8820-093fa8aa42c7_S2ji.png",
+        "date": "Dec 27, 2026",
+        "url": "https://www.livemint.com/companies/people/spacexs-ai-expansion-faces-a-1-trillion-hurdle-can-elon-musk-pull-it-off-key-challenges-and-potential-payoffs-11798341102814.html"
+    },
+    {
+        "id": "mnstz7s02",
+        "title": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"",
+        "excerpt": "Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"\n\n President Trump's nationwide crackdown on illegal aliens is showing early signs of restoring affordability to some rental markets, but at the expense of America's alre…",
+        "content": "<p>Rents Crash 30% At Red State Apartment Complex As Trump Crackdown Triggers \"Death Spiral\"\n\n President Trump's nationwide crackdown on illegal aliens is showing early signs of restoring affordability to some rental markets, but at the expense of America's alre…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/250520sanantonio1_80%281%29.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://www.zerohedge.com/personal-finance/rent-crash-30-texas-apartment-building-trumps-deportations-delivers-housing"
+    },
+    {
+        "id": "0okyngudq",
+        "title": "XDA Changed '2026' to '2019' and Watched Pangram's AI Detector Drop from 74.66% to 13.61%",
+        "excerpt": "After the $50 million startup flagged six of his 19 human-written pieces, editor Adam Conway built replica classifiers and caught them leaning on calendar clues.",
+        "content": "<p>After the $50 million startup flagged six of his 19 human-written pieces, editor Adam Conway built replica classifiers and caught them leaning on calendar clues.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://lockergnome.com/_astro/pangram-ai-detector-year-swap-xda-investigation.CfuEfXAL_1D3qpF.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://lockergnome.com/pangram-ai-detector-year-swap-xda-investigation/"
+    },
+    {
+        "id": "md8ga3njw",
+        "title": "SK Hynix starts HBM4E chip production as Samsung competition intensifies",
+        "excerpt": "SK Hynix said ‌the next-generation high-bandwidth memory (HBM) chips offer ​major improvements in both ​performance and power efficiency, enabling AI processors to handle complex workloads ​faster",
+        "content": "<p>SK Hynix said ‌the next-generation high-bandwidth memory (HBM) chips offer ​major improvements in both ​performance and power efficiency, enabling AI processors to handle complex workloads ​faster</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-05/27/full/1779847164-3105.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://www.business-standard.com/world-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-competition-intensifies-126122700106_1.html"
+    },
+    {
+        "id": "l00bagsho",
+        "title": "Canadiens Highlights: Two Top Six Players Injured In Hard-Fought Win",
+        "excerpt": "The Montreal Canadiens faced the Toronto Maple Leafs on Saturday night, aiming to start their post-Christmas schedule with a morale-boosting […]",
+        "content": "<p>The Montreal Canadiens faced the Toronto Maple Leafs on Saturday night, aiming to start their post-Christmas schedule with a morale-boosting […]</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/631af51a9db139b21739b2deaa22118f82db684060e2313df8da9eec832951e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsportsnaut_articles_397%2Ffcc6ca05295ab04936f66b68b13e9b21.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://sportsnaut.com/nhl/montreal-canadiens/canadiens-leafs-highlights-win-larkin-slafkovsky-injured"
+    },
+    {
+        "id": "5nqy92o8e",
+        "title": "Why Is It Harry Potter and the Philosopher’s Stone? Sorcerer’s Stone Change Explained",
+        "excerpt": "Image Courtesy of HBO\n\nThe first Harry Potter novel was published in the United Kingdom under the title Harry Potter and the Philosopher’s Stone. However, for people in the United States, the book did not carry that title, and it was sold as Harry Potter and …",
+        "content": "<p>Image Courtesy of HBO\n\nThe first Harry Potter novel was published in the United Kingdom under the title Harry Potter and the Philosopher’s Stone. However, for people in the United States, the book did not carry that title, and it was sold as Harry Potter and …</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/John-Lithgow-as-Dumbledore-with-professors-in-Harry-Potter.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://comicbook.com/tv-shows/feature/why-is-it-harry-potter-and-the-philosophers-stone-sorcerers-stone-change-explained/"
+    },
+    {
+        "id": "i74dgfpw1",
+        "title": "Australia Sends A Warning On The Economy",
+        "excerpt": "Australia Sends A Warning On The Economy\n\n Submitted by Thomas Kolbe\r\nAustralia's economy is sending recession signals. The resource-rich country is regarded as a reliable seismograph of the global economy. The three major economic regions are at the end of t…",
+        "content": "<p>Australia Sends A Warning On The Economy\n\n Submitted by Thomas Kolbe\r\nAustralia's economy is sending recession signals. The resource-rich country is regarded as a reliable seismograph of the global economy. The three major economic regions are at the end of t…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/australia%20recession%20teaser.jpg",
+        "date": "Dec 27, 2026",
+        "url": "https://www.zerohedge.com/markets/australia-sends-warning-economy"
+    },
+    {
+        "id": "6980x2r18",
+        "title": "2027 Economic and Stock Market Predictions",
+        "excerpt": "As usual, I’ll preface my annual economic and stock market predictions by saying that I’ll be making very few changes to my own long term investments based on what I think is going to happen over the next 365 days. I do enjoy the process of sitting down at th…",
+        "content": "<p>As usual, I’ll preface my annual economic and stock market predictions by saying that I’ll be making very few changes to my own long term investments based on what I think is going to happen over the next 365 days. I do enjoy the process of sitting down at th…</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://milliondollarjourney.com/wp-content/uploads/market_predictions2027.png",
+        "date": "Dec 27, 2026",
+        "url": "https://milliondollarjourney.com/market-predictions-2027.htm"
+    },
+    {
         "id": "l1d8o8mbf",
         "title": "Why India's latest banking reform falls short of meaningful change",
         "excerpt": "The new banking reform Bill falls short of deeper PSU privatisation, raising concerns over efficiency and returns on public investment.",
