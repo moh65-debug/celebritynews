@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "c4orw27u7",
+        "title": "HYBE Shares Updates On Legal Action For Malicious Acts Against Their Artists",
+        "excerpt": "The HYBE labels have once again shared updates on legal measures to protect their artists. On December 28, the labels shared the following updates on the legal proceedings against malicious activities violating the rights of HYBE artists—including BTS, TXT, C…",
+        "content": "<p>The HYBE labels have once again shared updates on legal measures to protect their artists. On December 28, the labels shared the following updates on the legal proceedings against malicious activities violating the rights of HYBE artists—including BTS, TXT, C…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://0.soompi.io/wp-content/uploads/2026/12/28144154/HYBE-2.jpeg",
+        "date": "Dec 28, 2026",
+        "url": "https://www.soompi.com/article/1900800wpp/hybe-shares-updates-on-legal-action-for-malicious-acts-against-their-artists-2"
+    },
+    {
+        "id": "gxswrr3kb",
+        "title": "Una Mullally: AI is destabilising our idea of what is real. We’ve been here before",
+        "excerpt": "The only thing weirder than AI’s early visual phase and its rendering of humans with extra fingers and smudged faces is its contemporary one",
+        "content": "<p>The only thing weirder than AI’s early visual phase and its rendering of humans with extra fingers and smudged faces is its contemporary one</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.irishtimes.com/resizer/v2/XMX6I6KMFVFXJMRERC2TIT7NA4.jpg?auth=d1bba78a165ccfa577716743d2fe78b49bfcf651264d852d8af7e7593b6f04a7&smart=true&width=1600&height=900",
+        "date": "Dec 28, 2026",
+        "url": "https://www.irishtimes.com/opinion/2026/12/28/ai-is-destabilising-our-idea-of-what-is-real-weve-been-here-before/"
+    },
+    {
+        "id": "ul1if14no",
+        "title": "The Bitter End",
+        "excerpt": "> I don't believe -- not for one minute -- that \"ignorance is bliss.\" I'm a deeply curious person, and it bothers me immensely not to know things. But being away from the Internet is a little blissful, I confess. Being offline – just to state what I wish more…",
+        "content": "<p>> I don't believe -- not for one minute -- that \"ignorance is bliss.\" I'm a deeply curious person, and it bothers me immensely not to know things. But being away from the Internet is a little blissful, I confess. Being offline – just to state what I wish more…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://storage.ghost.io/c/88/34/88344e4e-621e-4dda-98d5-4b4fa432a2d5/content/images/size/w1200/2026/12/iStock-2302030693.jpg",
+        "date": "Dec 28, 2026",
+        "url": "https://2ndbreakfast.audreywatters.com/the-machinery-of-mistrust/"
+    },
+    {
+        "id": "02py3pq6d",
+        "title": "How Did Tech Companies Show Us How We Should Use A.I. in 2026?",
+        "excerpt": "2026 has been another year of all artificial intelligence, all the time, from the richest companies on Earth, a large number of which are consumer technology companies. They have spent the year adding and updating features which are supposed to help normal pe…",
+        "content": "<p>2026 has been another year of all artificial intelligence, all the time, from the richest companies on Earth, a large number of which are consumer technology companies. They have spent the year adding and updating features which are supposed to help normal pe…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://pxlnv.com/apple-touch-icon.png",
+        "date": "Dec 28, 2026",
+        "url": "https://pxlnv.com/blog/how-did-tech-companies-demo-ai-2026/"
+    },
+    {
+        "id": "z3k4t09e8",
+        "title": "Claude May Have Discovered 1968 Photo Taken from Space of China's Nuclear Weapons Test",
+        "excerpt": "58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. \n\nBut they unknowingly photo…",
+        "content": "<p>58 years ago today, the first humans to orbit the moon were making their way back to earth. It was December 27, 1968 — the Apollo 8 astronauts had just taken their iconic \"Earthrise\" photograph on Christmas Eve three days earlier. \n\nBut they unknowingly photo…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://a.fsdn.com/sd/topics/ai_64.png",
+        "date": "Dec 28, 2026",
+        "url": "https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test"
+    },
+    {
+        "id": "ubz6es07n",
+        "title": "Domestic demand cushions hospitality sector against global headwinds",
+        "excerpt": "Cruise tourism also gained momentum, while easier visa access and technology-led mobility services continued to influence international travel decisions.",
+        "content": "<p>Cruise tourism also gained momentum, while easier visa access and technology-led mobility services continued to influence international travel decisions.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://bl-i.thgim.com/public/news/eiv4q7/article66754316.ece/alternates/LANDSCAPE_1200/hospitality%20sector.png",
+        "date": "Dec 28, 2026",
+        "url": "https://www.thehindubusinessline.com/economy/domestic-demand-cushions-hospitality-sector-against-global-headwinds/article71864042.ece"
+    },
+    {
+        "id": "y4jh5ylx6",
+        "title": "31 Days, 31 Lists: 2026 Nonfiction Picture Books",
+        "excerpt": "This is the list where it all comes together. I’ve done bio lists and nature lists and history lists, but these are the books that I think are the best of the best when it comes to nonfiction for younger readers. The cream of the crop, if you will. Don’t thin…",
+        "content": "<p>This is the list where it all comes together. I’ve done bio lists and nature lists and history lists, but these are the books that I think are the best of the best when it comes to nonfiction for younger readers. The cream of the crop, if you will. Don’t thin…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://afuse8production.slj.com/wp-content/uploads/2026/11/WeAreFree.jpg",
+        "date": "Dec 28, 2026",
+        "url": "https://afuse8production.slj.com/2026/12/28/31-days-31-lists-2026-nonfiction-picture-books/"
+    },
+    {
+        "id": "3p0doaiww",
+        "title": "Australia Sends Warning Signs",
+        "excerpt": "Photo Credit:Free image, Pixabay\n \n PixabayBy Thomas KolbeThe signs of a noticeable global economic slowdown are multiplying.",
+        "content": "<p>Photo Credit:Free image, Pixabay\n \n PixabayBy Thomas KolbeThe signs of a noticeable global economic slowdown are multiplying.</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://images.americanthinker.com/imported/2024-02/251949_1200.jpg",
+        "date": "Dec 28, 2026",
+        "url": "https://www.americanthinker.com/articles/2026/12/australia-sends-warning-signs/"
+    },
+    {
+        "id": "f5aysfoea",
+        "title": "Vance, Bessent Sent Iran Secret Letter Urging Direct Talks ‘Within Days’ to Avoid Escalation",
+        "excerpt": "Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a confidential letter this month urging direct negotiations “within days” to avert further military escalation, although Tehran has yet to respond to the American overture.\nThe post Vance,…",
+        "content": "<p>Vice President JD Vance and Treasury Secretary Scott Bessent sent Iran a confidential letter this month urging direct negotiations “within days” to avert further military escalation, although Tehran has yet to respond to the American overture.\nThe post Vance,…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://media.breitbart.com/media/2026/12/Secretary-Treasury-Scott-Bessent-Vice-President-JD-Vance-july31-2026-getty-640x335.jpg",
+        "date": "Dec 28, 2026",
+        "url": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/"
+    },
+    {
+        "id": "ozbkihynf",
+        "title": "The concise Shortest History of AI & the spellbinding SolidGoldMagikarp: A Descent Into the AI Underworld",
+        "excerpt": "Two recent releases from authors Toby Walsh and Matthew Watkins balance entertainment with detailed explanations of this complex and rapidly evolving technology",
+        "content": "<p>Two recent releases from authors Toby Walsh and Matthew Watkins balance entertainment with detailed explanations of this complex and rapidly evolving technology</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://www.irishtimes.com/resizer/v2/K2OPQTPMBSEXTVVHSD4NR6IORA.jpg?auth=fed6ca7bff81330d1a753bd7c14a9b0f80d5de10bd1eef250cf670647cf644cc&smart=true&width=1600&height=900",
+        "date": "Dec 28, 2026",
+        "url": "https://www.irishtimes.com/culture/books/review/2026/12/28/the-concise-shortest-history-of-ai-the-spellbinding-solidgoldmagikarp-a-descent-into-the-ai-underworld/"
+    },
+    {
         "id": "gdyp4v1ga",
         "title": "Envision Energy Deepens Cambodia Engagement to Advance Future Energy Systems in Southeast Asia",
         "excerpt": "Envision Energy, a global leader in green technology, engaged in high-level discussions with Cambodian government leaders to explore opportunities for deeper ...",
