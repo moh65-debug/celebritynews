@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "4j7fmyo6b",
+        "title": "Tech Development at Toyota: Batteries & Powertrains",
+        "excerpt": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries,…",
+        "content": "<p>At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries,…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://cleantechnica.com/wp-content/uploads/2026/12/toyota_technology_day_2026.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://cleantechnica.com/2026/12/28/tech-development-at-toyota-batteries-powertrains/"
+    },
+    {
+        "id": "fn8q9rukw",
+        "title": "UIDAI wants everyone to remember these two important dates for their 'Aadhaar update' in 2027",
+        "excerpt": "MeitY has reminded Aadhaar holders of three update deadlines. Email changes through the Aadhaar app are free until December 31, 2026, under UIDAI’s temporary fee waiver. Online identity and address documents can be updated at no cost on myAadhaar until June 1…",
+        "content": "<p>MeitY has reminded Aadhaar holders of three update deadlines. Email changes through the Aadhaar app are free until December 31, 2026, under UIDAI’s temporary fee waiver. Online identity and address documents can be updated at no cost on myAadhaar until June 1…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137127984/137127984.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/uidai-wants-everyone-to-remember-these-two-important-dates-for-their-aadhaar-update-in-2027/articleshow/137127971.cms"
+    },
+    {
+        "id": "vcckgc070",
+        "title": "Trump's Taiwan Remarks Raise Concerns Over U.S. Policy Shift",
+        "excerpt": "Trump’s description of Taiwan appeared at odds with Washington’s longstanding position on the island’s status.",
+        "content": "<p>Trump’s description of Taiwan appeared at odds with Washington’s longstanding position on the island’s status.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://img.huffingtonpost.com/asset/6b333b475000007ac8604cf6.jpeg?cache=9pleN0Snj0&ops=1778_1000",
+        "date": "Dec 29, 2026",
+        "url": "https://www.huffpost.com/entry/trump-taiwan-policy_n_6b333adee4b01dd576d7a8b4"
+    },
+    {
+        "id": "2lmusom9v",
+        "title": "Apollo 8 Appears To Have Photographed An H-Bomb Blast. Were The Astronauts Told It Was Coming?",
+        "excerpt": "Apollo 8 Appears To Have Photographed An H-Bomb Blast. Were The Astronauts Told It Was Coming?\n\n A photo taken by the Apollo 8 astronauts on their way home from the Moon in December 1968 appears to show a Chinese hydrogen bomb exploding on Earth, and it sat u…",
+        "content": "<p>Apollo 8 Appears To Have Photographed An H-Bomb Blast. Were The Astronauts Told It Was Coming?\n\n A photo taken by the Apollo 8 astronauts on their way home from the Moon in December 1968 appears to show a Chinese hydrogen bomb exploding on Earth, and it sat u…</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Apollo%208%20portrait%20and%20circled%20Earth%20glint.png",
+        "date": "Dec 29, 2026",
+        "url": "https://www.zerohedge.com/military/apollo-8-appears-have-photographed-h-bomb-blast-were-astronauts-told-it-was-coming"
+    },
+    {
+        "id": "za1xikjyc",
+        "title": "Google Adds Safeguards to Stop Gemini Models From Breaking Cryptography",
+        "excerpt": "Google will prohibit the use of Gemini models to weaken cryptography and add new safeguards that prevent its Carbon and Neon models from accepting requests to do so.\nFollowing the National Security Agency’s recent advisory urging an accelerated transition to …",
+        "content": "<p>Google will prohibit the use of Gemini models to weaken cryptography and add new safeguards that prevent its Carbon and Neon models from accepting requests to do so.\nFollowing the National Security Agency’s recent advisory urging an accelerated transition to …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://sm.pcmag.com/pcmag_me/news/g/google-add/google-adds-safeguards-to-stop-gemini-models-from-breaking-c_jh4z.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://me.pcmag.com/en/ai/38927/google-adds-safeguards-to-stop-gemini-models-from-breaking-cryptography"
+    },
+    {
+        "id": "h8ikxumxt",
+        "title": "HCLTech sees rising demand to scale AI adoption across global enterprises",
+        "excerpt": "With senior executives increasingly engaging with its AI facilities, the IT services company is focusing on enterprise-wide transformation and production deployments",
+        "content": "<p>With senior executives increasingly engaging with its AI facilities, the IT services company is focusing on enterprise-wide transformation and production deployments</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://bl-i.thgim.com/public/incoming/pwexn1/article71867439.ece/alternates/LANDSCAPE_1200/alan%20flower%20-%20HCLTech.png",
+        "date": "Dec 29, 2026",
+        "url": "https://www.thehindubusinessline.com/info-tech/hcltech-sees-rising-demand-to-scale-ai-adoption-across-global-enterprises/article71865877.ece"
+    },
+    {
+        "id": "1jte3i328",
+        "title": "Stark County high school basketball scores, recaps for Dec. 28-Jan. 2",
+        "excerpt": "Here's a look at Stark County-area high school basketball scores and recaps and other OHSAA winter sports results for Dec. 28-Jan. 2.",
+        "content": "<p>Here's a look at Stark County-area high school basketball scores and recaps and other OHSAA winter sports results for Dec. 28-Jan. 2.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/7d757c23c99a84c9a3a0a748e2f50294821ffc2d0ba3b37f63d3b9bfd156d858/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-repository%2F80cc6d3f48f8c90939c415344c56aceb.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://www.cantonrep.com/story/sports/high-school/2026/12/28/ohio-high-school-basketball-scores-stark-county-ohsaa-bowling-results/93127064007/"
+    },
+    {
+        "id": "2cgqxvs98",
+        "title": "Alex Ovechkin farewell tour: Capitals star reaches 1,700 points",
+        "excerpt": "Washington Capitals star Alex Ovechkin is receiving tributes and gifts as he makes one final trip around the NHL. A look at his farewell tour:",
+        "content": "<p>Washington Capitals star Alex Ovechkin is receiving tributes and gifts as he makes one final trip around the NHL. A look at his farewell tour:</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/373b3ba123fbb565c3260394466e79be39320b0ff4c487ae474c68516da6aa5a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F1a8205e08fc54ca0dbabeb6b99143407.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://www.usatoday.com/story/sports/nhl/capitals/2026/12/28/alex-ovechin-farewell-tour-capitals/93405260007/"
+    },
+    {
+        "id": "3igsgmx8z",
+        "title": "10 Most Bizarre Marvel Superhero Teams Fans Won't Believe Actually Exist",
+        "excerpt": "From a teenage Franklin Richards' task force to motorcycle-racing crime-fighters, these offbeat lineups maintain Marvel's bizarre heroscape",
+        "content": "<p>From a teenage Franklin Richards' task force to motorcycle-racing crime-fighters, these offbeat lineups maintain Marvel's bizarre heroscape</p>",
+        "celebrities": [],
+        "category": "Entertainment",
+        "image_url": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/04/original-guardians-of-the-galaxy.jpg?w=1600&h=900&fit=crop",
+        "date": "Dec 29, 2026",
+        "url": "https://screenrant.com/most-bizarre-marvel-superhero-team-ups/"
+    },
+    {
+        "id": "8lnfo0z43",
+        "title": "Trump bets on Cuba strike as uncertainty grows over next phase of US policy",
+        "excerpt": "The first direct US strike on Cuba since the 1961 Bay of Pigs invasion opens a new front in Trump's push to reshape the Americas",
+        "content": "<p>The first direct US strike on Cuba since the 1961 Bay of Pigs invasion opens a new front in Trump's push to reshape the Americas</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/29/full/1798514198-3349.jpg",
+        "date": "Dec 29, 2026",
+        "url": "https://www.business-standard.com/world-news/trump-bets-on-cuba-strike-as-uncertainty-grows-over-next-phase-of-us-policy-126122900100_1.html"
+    },
+    {
         "id": "c4orw27u7",
         "title": "HYBE Shares Updates On Legal Action For Malicious Acts Against Their Artists",
         "excerpt": "The HYBE labels have once again shared updates on legal measures to protect their artists. On December 28, the labels shared the following updates on the legal proceedings against malicious activities violating the rights of HYBE artists—including BTS, TXT, C…",
