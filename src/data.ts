@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "mbirrv1y8",
+        "title": "Months after Sam Altman and Dario Amodei saying that AI will wipe away millions of jobs; Meta AI Chief Alexandr Wang 'agreed' with what gave the technology 'doomsday name'; 'repeatedly' told a group of startup CEOs at a private event: Technologies built by Meta and other tech giants would make …",
+        "excerpt": "Meta AI chief Alexandr Wang reportedly warned startup founders that AI could replace human workers. He said AI could surpass people at building businesses and generating money and reshaping society. Wang said he joined Meta believing a handful of AI companies…",
+        "content": "<p>Meta AI chief Alexandr Wang reportedly warned startup founders that AI could replace human workers. He said AI could surpass people at building businesses and generating money and reshaping society. Wang said he joined Meta believing a handful of AI companies…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137158696/137158696.jpg",
+        "date": "Dec 30, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/months-after-sam-altman-and-dario-amodei-saying-that-ai-will-wipe-away-millions-of-jobs-meta-ai-chief-alexandr-wang-agreed-with-what-gave-the-technology-doomsday-name-repeatedly-told-a-group-of-startup-ceos-at-a-private-event-technologies-built-by-meta-and-other-tech-giants-would-make-/articleshow/137158644.cms"
+    },
+    {
+        "id": "mm1s2avss",
+        "title": "Show HN: GPU Pipeline – A shared local AI inference scheduler for Apple Silicon",
+        "excerpt": "Article URL: https://github.com/allengeer/gpupipeline\nComments URL: https://news.ycombinator.com/item?id=51114539\nPoints: 1\n# Comments: 0",
+        "content": "<p>Article URL: https://github.com/allengeer/gpupipeline\nComments URL: https://news.ycombinator.com/item?id=51114539\nPoints: 1\n# Comments: 0</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://opengraph.githubassets.com/203f5e2a597fbbf0ddd158bc8ea3a2e77bc0b98778343a8db5564a48bf93a1b3/allengeer/gpupipeline",
+        "date": "Dec 30, 2026",
+        "url": "https://github.com/allengeer/gpupipeline"
+    },
+    {
+        "id": "89gytqfkf",
+        "title": "Scientists develop an autonomous underwater glider that detects sperm whale clicks, separates sounds from different sources and adjusts its direction towards selected acoustic signals; long-term tracking of live whales remains future research",
+        "excerpt": "Scientists develop an autonomous underwater glider that detects sperm whale clicks, separates sounds from different sources and adjusts its direction towards selected acoustic signals; long-term tracking of live whales remains future research",
+        "content": "<p>Scientists develop an autonomous underwater glider that detects sperm whale clicks, separates sounds from different sources and adjusts its direction towards selected acoustic signals; long-term tracking of live whales remains future research</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137158641/137158641.jpg",
+        "date": "Dec 30, 2026",
+        "url": "https://timesofindia.indiatimes.com/science/discovery/scientists-develop-an-autonomous-underwater-glider-that-detects-sperm-whale-clicks-separates-sounds-from-different-sources-and-adjusts-its-direction-towards-selected-acoustic-signals-long-term-tracking-of-live-whales-remains-future-research/articleshow/137158533.cms"
+    },
+    {
+        "id": "ya4pg2sl4",
+        "title": "Meta AI chief Alexandr Wang apologises after facing backlash over ‘We are such retards, humans are stupid’ remark",
+        "excerpt": "Meta AI chief Alexandr Wang apologised after using an ableist slur and making provocative remarks about AI surpassing humans in business. His comments have renewed debate over the technology's potential to displace workers and reshape the economy.",
+        "content": "<p>Meta AI chief Alexandr Wang apologised after using an ableist slur and making provocative remarks about AI surpassing humans in business. His comments have renewed debate over the technology's potential to displace workers and reshape the economy.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.livemint.com/lm-img/img/2026/12/30/1600x900/logo/META-PLATFORMS-INVESTMENT-SCALE-AI-0_1752917415298_1752917432116_1798605913517_23RF_01e2325a-b605-4052-a065-09a788838008_UqFv.JPG",
+        "date": "Dec 30, 2026",
+        "url": "https://www.livemint.com/companies/news/meta-ai-chief-alexandr-wang-apologises-after-facing-backlash-over-we-are-such-retards-humans-are-stupid-remark-11798605538428.html"
+    },
+    {
+        "id": "br1qavl0h",
+        "title": "Sensex Soars Over 600 Points, Nifty Crosses 25,400 As Foreign Inflows Trump Global Jitters",
+        "excerpt": "Sensex jumps over 600 points and Nifty reclaims 25,400 as sustained foreign inflows lift Indian equities despite weak global cues, AI stock concerns and mounting geopolitical uncertainty.",
+        "content": "<p>Sensex jumps over 600 points and Nifty reclaims 25,400 as sustained foreign inflows lift Indian equities despite weak global cues, AI stock concerns and mounting geopolitical uncertainty.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://media.assettype.com/freepressjournal/2026-10-16/mkv284xs/83c40a45-36c2-49f9-93e2-60e64c1d5f41.png",
+        "date": "Dec 30, 2026",
+        "url": "https://www.freepressjournal.in/business/sensex-soars-over-600-points-nifty-crosses-25400-as-foreign-inflows-trump-global-jitters"
+    },
+    {
+        "id": "yhli57ce1",
+        "title": "Utah Gets Crushing News Day Before College Football Playoff Game vs Miami",
+        "excerpt": "Utah RB Wayshawn Parker revealed his NFL Draft decision one day before the Utes face Miami in the College Football Playoff. The post Utah Gets Crushing News Day Before College Football Playoff Game vs Miami appeared first on HEAVY.",
+        "content": "<p>Utah RB Wayshawn Parker revealed his NFL Draft decision one day before the Utes face Miami in the College Football Playoff. The post Utah Gets Crushing News Day Before College Football Playoff Game vs Miami appeared first on HEAVY.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/06d084babc1bb4c1d2e0a5734a010b2556f1055dc796dbe3c42a45c2456fd1e2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Fcdc8cf6f8396687af87362646b22b5ab.jpg",
+        "date": "Dec 30, 2026",
+        "url": "https://heavy.com/sports/college-football/utah-utes/utah-wayshawn-parker-nfl-draft-college-football-playoff-miami/"
+    },
+    {
+        "id": "2k0b16kqr",
+        "title": "How your imagination really works will blow your mind",
+        "excerpt": "What Dr Roger Koenig has uncovered about how our brains imagine and conjure visual images might blow your mind and change your understanding about brains and creativity.\n\nRoger is a neuroscientist at the forefront of the effort to understand how humans use th…",
+        "content": "<p>What Dr Roger Koenig has uncovered about how our brains imagine and conjure visual images might blow your mind and change your understanding about brains and creativity.\n\nRoger is a neuroscientist at the forefront of the effort to understand how humans use th…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.abc.net.au/core-assets/listen/abc-listen.png",
+        "date": "Dec 30, 2026",
+        "url": "https://www.abc.net.au/listen/programs/conversations/roger-koenig-neuroscience-imagination-visualising/107265736"
+    },
+    {
+        "id": "a7wwxesia",
+        "title": "52 Good Morning Quotes to Calm the Mind and Bring You Some Perspective in the New Year",
+        "excerpt": "It’s not what you say to everyone else that determines your life; it’s what you whisper to yourself that has the greatest power. The happiness of your life depends on the quality of your thoughts. The mind is indeed your battleground. It’s the place where the…",
+        "content": "<p>It’s not what you say to everyone else that determines your life; it’s what you whisper to yourself that has the greatest power. The happiness of your life depends on the quality of your thoughts. The mind is indeed your battleground. It’s the place where the…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://www.marcandangel.com/wp-content/uploads/52-good-morning-quotes-to-calm-the-mind.jpg",
+        "date": "Dec 30, 2026",
+        "url": "https://www.marcandangel.com/2026/12/29/52-good-morning-meditations-that-will-calm-the-chaos-in-your-life/"
+    },
+    {
+        "id": "bsype0moi",
+        "title": "AJ Dybantsa Drops 2-Word Reaction After Anthony Davis Leaves Wizards Stunned in Draymond Green Trade",
+        "excerpt": "AJ Dybantsa and Anthony Davis were a remarkable tandem in Washington, a partnership of two No. 1 draft picks from different generations.",
+        "content": "<p>AJ Dybantsa and Anthony Davis were a remarkable tandem in Washington, a partnership of two No. 1 draft picks from different generations.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/1d0fc6946184741b54b7e9c5c2ba24617f79c65fcd47ab883818ba17ca5fcdfa/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2Fff65dc869828ed321fd98cb84560128a.png",
+        "date": "Dec 30, 2026",
+        "url": "https://collegefootballnetwork.com/nba/aj-dybantsa-drops-2-word-reaction-after-anthony-davis-leaves-wizards-stunned-in-draymond-green-trade/"
+    },
+    {
+        "id": "1oyh4dteu",
+        "title": "Apollo Moon rocks challenge long-held theory on how Earth got its water",
+        "excerpt": "Researchers analysed oxygen isotopes in lunar soil to estimate extraterrestrial contributions and establish new limits on the sources of Earth’s oceans",
+        "content": "<p>Researchers analysed oxygen isotopes in lunar soil to estimate extraterrestrial contributions and establish new limits on the sources of Earth’s oceans</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://bl-i.thgim.com/public/incoming/tfpwh6/article71871230.ece/alternates/LANDSCAPE_1200/2026-12-25T034131Z_2013231314_RC2QEPAAIIMS_RTRMADP_3_CHRISTMAS-SEASON-ARGENTINA.JPG",
+        "date": "Dec 30, 2026",
+        "url": "https://www.thehindubusinessline.com/news/science/apollo-moon-rocks-challenge-long-held-theory-on-how-earth-got-its-water/article71870437.ece"
+    },
+    {
         "id": "4j7fmyo6b",
         "title": "Tech Development at Toyota: Batteries & Powertrains",
         "excerpt": "At briefings held for European and U.S. investors from September to November, Toyota presented the development status of the core technologies bringing its multi-pathway approach to life—spanning battery electric vehicles (BEVs) and next-generation batteries,…",
