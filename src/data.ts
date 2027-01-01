@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "ukydulmgm",
+        "title": "Anthropic CEO Dario Amodei shares his New Year 'resolution' for the company; says: Even if it slows down AI model development, we are moving our best employees to ...",
+        "excerpt": "Anthropic CEO Dario Amodei said cybersecurity will take priority in 2027, even if that slows AI model development. The company has reassigned staff to security work and plans further changes in January. Although Anthropic avoided attacks this week, Amodei sai…",
+        "content": "<p>Anthropic CEO Dario Amodei said cybersecurity will take priority in 2027, even if that slows AI model development. The company has reassigned staff to security work and plans further changes in January. Although Anthropic avoided attacks this week, Amodei sai…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137188839/137188839.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/anthropic-ceo-dario-amodei-shares-his-new-year-resolution-for-the-company-says-even-if-it-slows-down-ai-model-development-we-are-moving-our-best-employees-to-/articleshow/137188828.cms"
+    },
+    {
+        "id": "i4k5nv9zc",
+        "title": "How AppLovin graduated from ad tech talisman to a would-be Madison Avenue hegemon",
+        "excerpt": "AppLovin’s rise in 2026 was a tale of revenue growth, a proposed Criteo takeover and legal scrutiny from both regulators and rivals.",
+        "content": "<p>AppLovin’s rise in 2026 was a tale of revenue growth, a proposed Criteo takeover and legal scrutiny from both regulators and rivals.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://digiday.com/wp-content/uploads/sites/3/2024/10/mobile-ads-digiday.gif",
+        "date": "Dec 31, 2026",
+        "url": "https://digiday.com/media/how-applovin-graduated-from-ad-tech-talisman-to-a-would-be-madison-avenue-hegemon/"
+    },
+    {
+        "id": "4lw8l7c50",
+        "title": "From the Archive: Designing New Year’s Goals",
+        "excerpt": "From fitness goals to learning Japanese, revisit designers' New Year's resolutions from 2010 with less screen time top of mind.",
+        "content": "<p>From fitness goals to learning Japanese, revisit designers' New Year's resolutions from 2010 with less screen time top of mind.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://wwd.com/wp-content/uploads/2026/12/Designing-New-Years-Goals-1500.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://wwd.com/fashion-news/fashion-scoops/designing-new-years-goals-archive-1239515159/"
+    },
+    {
+        "id": "md02xzf8m",
+        "title": "Wayshawn Parker's big night powers Utah past Miami in CFP Fiesta Bowl",
+        "excerpt": "Wayshawn Parker delivered a big night for Utah's offense in Wednesday's CFP Fiesta Bowl to help the Utes move to the semifinals. Here's a look at his stats.",
+        "content": "<p>Wayshawn Parker delivered a big night for Utah's offense in Wednesday's CFP Fiesta Bowl to help the Utes move to the semifinals. Here's a look at his stats.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/29a1d15bc4ca12374f68611086b15688f85a14a87eb268be8ce7e607b2836ace/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F11bd48ffa925722dc6b98ac39317116d.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/30/wayshawn-parker-stats-utah-football-cfp-fiesta-bowl-win-miami/93432974007/"
+    },
+    {
+        "id": "w0gn24efq",
+        "title": "Putting age aside: Actresses in their 40s and 50s take centre stage on Hindi television",
+        "excerpt": "Actresses in their 40s and 50s are increasingly headlining Hindi television shows, moving beyond conventional roles as mothers and matriarchs. Rupali Ganguly, Shraddha Arya, Aditi Dev Sharma, Manasi Joshi Roy, Manasi Salvi, Rakhi N Vijaan and Narayani Shastri…",
+        "content": "<p>Actresses in their 40s and 50s are increasingly headlining Hindi television shows, moving beyond conventional roles as mothers and matriarchs. Rupali Ganguly, Shraddha Arya, Aditi Dev Sharma, Manasi Joshi Roy, Manasi Salvi, Rakhi N Vijaan and Narayani Shastri…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137187184/137187184.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://timesofindia.indiatimes.com/tv/news/hindi/putting-age-aside-actresses-in-their-40s-and-50s-take-centre-stage-on-hindi-television/articleshow/137187077.cms"
+    },
+    {
+        "id": "aqc45nx47",
+        "title": "Affordable Oppo phone officially launches with 7,000 mAh battery and 3.5 mm headphone jack",
+        "excerpt": "The Oppo A7c has officially launched in Egypt as an affordable Android smartphone. The phone is similar to the previously released Oppo A6c. It features a large 7,000 mAh battery, a 120 Hz display, and a Unisoc chipset.",
+        "content": "<p>The Oppo A7c has officially launched in Egypt as an affordable Android smartphone. The phone is similar to the previously released Oppo A6c. It features a large 7,000 mAh battery, a 120 Hz display, and a Unisoc chipset.</p>",
+        "celebrities": [],
+        "category": "Sports",
+        "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oppo-a7c-news-smartphone.png",
+        "date": "Dec 31, 2026",
+        "url": "https://www.notebookcheck.net/Affordable-Oppo-phone-officially-launches-with-7-000-mAh-battery-and-3-5-mm-headphone-jack.1492625.0.html"
+    },
+    {
+        "id": "38mxu426t",
+        "title": "Twenty-five TNImedical personnel complete Gaza relief mission",
+        "excerpt": "Twenty-five Indonesian Military (TNI) medical personnel have returned to Indonesia after completing a four-month humanitarian mission to treat Palestinians ...",
+        "content": "<p>Twenty-five Indonesian Military (TNI) medical personnel have returned to Indonesia after completing a four-month humanitarian mission to treat Palestinians ...</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/30/P1096402.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://en.antaranews.com/news/452129/twenty-five-tnimedical-personnel-complete-gaza-relief-mission"
+    },
+    {
+        "id": "spyuaqqo6",
+        "title": "Twenty-five TNI medical personnel complete Gaza relief mission",
+        "excerpt": "Twenty-five Indonesian Military (TNI) medical personnel have returned to Indonesia after completing a four-month humanitarian mission to treat Palestinians ...",
+        "content": "<p>Twenty-five Indonesian Military (TNI) medical personnel have returned to Indonesia after completing a four-month humanitarian mission to treat Palestinians ...</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://cdn.antaranews.com/cache/1200x800/2026/12/30/P1096402.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://en.antaranews.com/news/452129/twenty-five-tni-medical-personnel-complete-gaza-relief-mission"
+    },
+    {
+        "id": "djbla1cku",
+        "title": "Indian markets in 2026: How war, rising oil prices and interest rates affected your money",
+        "excerpt": "From a Gulf war and surging crude oil prices to rising interest rates, foreign investor sell-offs and volatile precious metals, 2026 tested investors across asset classes",
+        "content": "<p>From a Gulf war and surging crude oil prices to rising interest rates, foreign investor sell-offs and volatile precious metals, 2026 tested investors across asset classes</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://images.moneycontrol.com/static-mcnews/2026/12/20261230111905_Market-Turmoil-and-Rupee-Resilience.png?impolicy=website&width=1600&height=900",
+        "date": "Dec 31, 2026",
+        "url": "https://www.moneycontrol.com/news/business/personal-finance/indian-markets-in-2026-how-war-rising-oil-prices-and-interest-rates-affected-your-money-14113905.html"
+    },
+    {
+        "id": "gwzdxlt34",
+        "title": "Nine new earthworm species discovered in just 15 days in Eastern Himalaya",
+        "excerpt": "BENGALURU: A 15-day survey across the Eastern Himalaya has led to the discovery of nine earthworm species previously unknown to science, highlighting how",
+        "content": "<p>BENGALURU: A 15-day survey across the Eastern Himalaya has led to the discovery of nine earthworm species previously unknown to science, highlighting how</p>",
+        "celebrities": [],
+        "category": "Science",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137186550/137186550.jpg",
+        "date": "Dec 31, 2026",
+        "url": "https://timesofindia.indiatimes.com/science/nine-new-earthworm-species-discovered-in-just-15-days-in-eastern-himalaya/articleshow/137186475.cms"
+    },
+    {
         "id": "mbirrv1y8",
         "title": "Months after Sam Altman and Dario Amodei saying that AI will wipe away millions of jobs; Meta AI Chief Alexandr Wang 'agreed' with what gave the technology 'doomsday name'; 'repeatedly' told a group of startup CEOs at a private event: Technologies built by Meta and other tech giants would make …",
         "excerpt": "Meta AI chief Alexandr Wang reportedly warned startup founders that AI could replace human workers. He said AI could surpass people at building businesses and generating money and reshaping society. Wang said he joined Meta believing a handful of AI companies…",
