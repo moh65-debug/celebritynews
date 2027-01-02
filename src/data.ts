@@ -12,6 +12,116 @@ export interface Article {
 
 export const articles: Article[] = [
     {
+        "id": "dmb97tgzp",
+        "title": "A Few Last Words Before 2027 Changes The Human Race Forever",
+        "excerpt": "A Few Last Words Before 2027 Changes The Human Race Forever\n\n Submitted by QTR's Fringe Finance\r\nI’ve sat down to write a few of these year-end columns and my annual “being thankful” Thanksgiving piece a few times now since the blog’s inception, but I can’t r…",
+        "content": "<p>A Few Last Words Before 2027 Changes The Human Race Forever\n\n Submitted by QTR's Fringe Finance\r\nI’ve sat down to write a few of these year-end columns and my annual “being thankful” Thanksgiving piece a few times now since the blog’s inception, but I can’t r…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/Screenshot%202026-12-31%20at%2009.46.13.png",
+        "date": "Jan 1, 2027",
+        "url": "https://www.zerohedge.com/markets/few-last-words-2027-changes-human-race-forever"
+    },
+    {
+        "id": "encogunu8",
+        "title": "10 Rising CEOs to Watch in 2027: The New Bosses of Apple, Disney, HP and More Face Their Biggest Test Yet",
+        "excerpt": "A new generation of chief executives is taking over at major companies including Apple, Walmart, Disney and BHP, with 2027 set to test their strategies and leadership.",
+        "content": "<p>A new generation of chief executives is taking over at major companies including Apple, Walmart, Disney and BHP, with 2027 set to test their strategies and leadership.</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://d.ibtimes.com.au/en/full/1896114/new-ceo-john-ternus.jpg?w=1600&h=900&l=55&t=35&q=88&f=367e2957859aad17c88a53d754faef54",
+        "date": "Jan 1, 2027",
+        "url": "https://www.ibtimes.com.au/new-ceos-major-companies-2026-2027-1882597"
+    },
+    {
+        "id": "5gs2vhzlb",
+        "title": "Meet Hiten Dharpure, the 17-year-old from Nagpur who built a 39.25 mm robotic arm and a palm-sized weather station, earned two Guinness World Records and received Rashtriya Bal Puraskar 2026 from President Droupadi Murmu",
+        "excerpt": "At 17, Nagpur's Hiten Subhash Dharpure has earned two Guinness World Records and the Pradhan Mantri Rashtriya Bal Puraskar 2026 for his engineering innovations. Working from a home workshop, he developed an AI-powered miniature weather station and the world's…",
+        "content": "<p>At 17, Nagpur's Hiten Subhash Dharpure has earned two Guinness World Records and the Pradhan Mantri Rashtriya Bal Puraskar 2026 for his engineering innovations. Working from a home workshop, he developed an AI-powered miniature weather station and the world's…</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137215552/137215552.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://timesofindia.indiatimes.com/education/news/meet-hiten-dharpure-the-17-year-old-from-nagpur-who-built-a-39-25-mm-robotic-arm-and-a-palm-sized-weather-station-earned-two-guinness-world-records-and-received-rashtriya-bal-puraskar-2026-from-president-droupadi-murmu/articleshow/137215373.cms"
+    },
+    {
+        "id": "4eki8ze84",
+        "title": "Bill Gates has donated $10 billion to a new foundation that has almost no employees, and one of the two directors works at his family office; analysts say that the new organisation is set up so it can push …",
+        "excerpt": "Bill Gates reportedly gave about $10 billion to Gates Global Philanthropy, which was formed as a 501(c)(4) nonprofit. The organisation reported no employees, two directors, and $10 billion in assets, according to its 2025 tax filing. Its 2025 filing recorded …",
+        "content": "<p>Bill Gates reportedly gave about $10 billion to Gates Global Philanthropy, which was formed as a 501(c)(4) nonprofit. The organisation reported no employees, two directors, and $10 billion in assets, according to its 2025 tax filing. Its 2025 filing recorded …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137215595/137215595.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://timesofindia.indiatimes.com/technology/tech-news/bill-gates-has-donated-10-billion-to-a-new-foundation-that-has-almost-no-employees-and-one-of-the-two-directors-works-at-his-family-office-analysts-say-that-the-new-organisation-is-set-up-so-it-can-push-/articleshow/137215577.cms"
+    },
+    {
+        "id": "7y2vddrpm",
+        "title": "Should I Buy or Sell Gold in 2027? Banks See a Rebound to $5,000 After the Worst Yearly Drop Since 2013",
+        "excerpt": "Gold enters 2027 well below its record high after a 17% annual decline. Investors are weighing further rate rises against forecasts for a possible recovery and continued central-bank demand.",
+        "content": "<p>Gold enters 2027 well below its record high after a 17% annual decline. Investors are weighing further rate rises against forecasts for a possible recovery and continued central-bank demand.</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://d.ibtimes.com.au/en/full/1890872/gold.jpg?w=1600&h=900&q=88&f=ada5934e62141651c354fb9e826e52bc",
+        "date": "Jan 1, 2027",
+        "url": "https://www.ibtimes.com.au/gold-price-outlook-2027-buy-sell-1882595"
+    },
+    {
+        "id": "vj94zlq6q",
+        "title": "AI Could Trigger a Debt Crisis—and the Most Extreme Money Printing of Our Lifetimes",
+        "excerpt": "PLEASE DONATE What happens when the most deflationary technology in human history collides with the world’s most indebted country? We will find out soon, and I think most people will be blindsided. Consider this. Earlier this year, financial services company …",
+        "content": "<p>PLEASE DONATE What happens when the most deflationary technology in human history collides with the world’s most indebted country? We will find out soon, and I think most people will be blindsided. Consider this. Earlier this year, financial services company …</p>",
+        "celebrities": [],
+        "category": "Tech",
+        "image_url": "https://www.lewrockwell.com/wp-content/uploads/2026/12/word-image-75215-1-620x385.png",
+        "date": "Jan 1, 2027",
+        "url": "https://www.lewrockwell.com/2027/01/no_author/ai-could-trigger-a-debt-crisis-and-the-most-extreme-money-printing-of-our-lifetimes/"
+    },
+    {
+        "id": "97msvlgp4",
+        "title": "The National Debt Trap: Term Structure and Rollover Risk",
+        "excerpt": "PLEASE DONATE When people talk about the US national debt—now surging past $41 trillion—they usually fixate on that single headline figure. Yet, Austrian economists look past headline numbers, and here, the time structure of that debt is just as dangerous as …",
+        "content": "<p>PLEASE DONATE When people talk about the US national debt—now surging past $41 trillion—they usually fixate on that single headline figure. Yet, Austrian economists look past headline numbers, and here, the time structure of that debt is just as dangerous as …</p>",
+        "celebrities": [],
+        "category": "Business",
+        "image_url": "https://lrc-cdn.s3.amazonaws.com/assets/2021/02/LRC-share.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://www.lewrockwell.com/2027/01/mark-thornton/the-national-debt-trap-term-structure-and-rollover-risk/"
+    },
+    {
+        "id": "wphef1qlz",
+        "title": "Bigg Boss 20’s Asif Khan pens emotional note for late brother Zaid; recalls last moments before entering the show",
+        "excerpt": "Asif Khan welcomed the New Year in Nimbahera, sharing a heartfelt tribute to his late brother Zaid on Instagram. He remembered their last hug before leaving for Bigg Boss, not knowing it would be goodbye. Zaid’s jokes still make him laugh, even as grief bring…",
+        "content": "<p>Asif Khan welcomed the New Year in Nimbahera, sharing a heartfelt tribute to his late brother Zaid on Instagram. He remembered their last hug before leaving for Bigg Boss, not knowing it would be goodbye. Zaid’s jokes still make him laugh, even as grief bring…</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-137215062/137215062.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/bigg-boss-20s-asif-khan-pens-emotional-note-for-late-brother-zaid-recalls-last-moments-before-entering-the-show/articleshow/137215054.cms"
+    },
+    {
+        "id": "zl9mqb38y",
+        "title": "Best Orioles by uniform number: No. 1",
+        "excerpt": "From All-Star appearances to record-breaking double tallies, the gritty second baseman edges out Al Bumbry to launch this definitive countdown of Baltimore’s all-time numerical greats.",
+        "content": "<p>From All-Star appearances to record-breaking double tallies, the gritty second baseman edges out Al Bumbry to launch this definitive countdown of Baltimore’s all-time numerical greats.</p>",
+        "celebrities": [],
+        "category": "Breaking",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/7a5dd2598bc2e82d182142e391c68efa7f157d74467024f6398eec00ac3e25b0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Froundtable_sports_baltimore_orioles_articles_145%2Fe90708e7c97f2874f53aa7d8794d6aa5.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://roundtable.io/sports/mlb/orioles/players/best-orioles-by-uniform-number-no-1"
+    },
+    {
+        "id": "b2f7nn9hj",
+        "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+        "excerpt": "By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - US President Donald Trump said on Thursday that there was \"nothing imminent\" planned against Iran as his top security officials weighed their next steps in a conflict tha…",
+        "content": "<p>By Steve Holland, Humeyra Pamuk and Nayera Abdallah WASHINGTON/DUBAI, Dec 31 (Reuters) - US President Donald Trump said on Thursday that there was \"nothing imminent\" planned against Iran as his top security officials weighed their next steps in a conflict tha…</p>",
+        "celebrities": [],
+        "category": "World",
+        "image_url": "https://s.yimg.com/lo/mysterio/api/2b5ceafb186c555b7010d60a37a988f9b8e8761788b238ed744f25d7ecb11c31/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Feccf3567685c70d800aed002757d5031.jpg_up.jpg",
+        "date": "Jan 1, 2027",
+        "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html"
+    },
+    {
         "id": "ukydulmgm",
         "title": "Anthropic CEO Dario Amodei shares his New Year 'resolution' for the company; says: Even if it slows down AI model development, we are moving our best employees to ...",
         "excerpt": "Anthropic CEO Dario Amodei said cybersecurity will take priority in 2027, even if that slows AI model development. The company has reassigned staff to security work and plans further changes in January. Although Anthropic avoided attacks this week, Amodei sai…",
